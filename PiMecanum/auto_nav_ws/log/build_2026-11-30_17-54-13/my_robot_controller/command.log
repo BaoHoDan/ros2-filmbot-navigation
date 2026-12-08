@@ -1,0 +1,1 @@
+Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_controller -- -j4 -l4

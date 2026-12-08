@@ -1,0 +1,12 @@
+{
+  "camera_height_m": 0.35,
+  "camera_tilt_deg": 8.0,
+  "fx": 520.0,
+  "fy": 520.0,
+  "cx": 320.0,
+  "cy": 240.0,
+  "rotate_deg": 180,
+  "min_depression_deg": 2.0,
+  "min_distance_m": 0.20,
+  "max_distance_m": 12.0
+}

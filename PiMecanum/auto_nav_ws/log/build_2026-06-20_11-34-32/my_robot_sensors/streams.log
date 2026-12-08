@@ -1,0 +1,26 @@
+[0.108s] Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_sensors': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_sensors -- -j4 -l4
+[0.422s] [35m[1mConsolidate compiler generated dependencies of target imu_node[0m
+[0.676s] [ 50%] Built target uart_node
+[0.704s] [100%] Built target imu_node
+[1.561s] Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_sensors' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_sensors -- -j4 -l4
+[1.606s] Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_sensors': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_sensors
+[1.636s] -- Install configuration: ""
+[1.640s] -- Execute custom install script
+[1.641s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/lib/my_robot_sensors/imu_node
+[1.642s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/lib/my_robot_sensors/uart_node
+[1.644s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/ament_index/resource_index/package_run_dependencies/my_robot_sensors
+[1.657s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/ament_index/resource_index/parent_prefix_path/my_robot_sensors
+[1.657s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/environment/ament_prefix_path.sh
+[1.658s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/environment/ament_prefix_path.dsv
+[1.658s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/environment/path.sh
+[1.658s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/environment/path.dsv
+[1.659s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/local_setup.bash
+[1.662s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/local_setup.sh
+[1.663s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/local_setup.zsh
+[1.664s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/local_setup.dsv
+[1.667s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/package.dsv
+[1.749s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/ament_index/resource_index/packages/my_robot_sensors
+[1.750s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/cmake/my_robot_sensorsConfig.cmake
+[1.751s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/cmake/my_robot_sensorsConfig-version.cmake
+[1.753s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/package.xml
+[1.765s] Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_sensors' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_sensors

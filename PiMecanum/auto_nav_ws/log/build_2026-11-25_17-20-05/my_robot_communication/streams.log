@@ -1,0 +1,34 @@
+[0.130s] Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_communication': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_communication -- -j4 -l4
+[0.716s] [35m[1mConsolidate compiler generated dependencies of target controller_node[0m
+[0.925s] [ 16%] [32mBuilding CXX object CMakeFiles/udp_node.dir/src/udp_node.cpp.o[0m
+[1.002s] [ 33%] [32mBuilding CXX object CMakeFiles/controller_node.dir/src/controller.cpp.o[0m
+[1.047s] [ 50%] [32mBuilding CXX object CMakeFiles/tcp_node.dir/src/tcp_node.cpp.o[0m
+[98.299s] [ 66%] [32m[1mLinking CXX executable controller_node[0m
+[101.154s] [ 66%] Built target controller_node
+[140.934s] [ 83%] [32m[1mLinking CXX executable tcp_node[0m
+[141.732s] [100%] [32m[1mLinking CXX executable udp_node[0m
+[146.577s] [100%] Built target tcp_node
+[146.621s] [100%] Built target udp_node
+[146.690s] Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_communication' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_communication -- -j4 -l4
+[146.707s] Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_communication': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_communication
+[146.762s] -- Install configuration: ""
+[146.772s] -- Execute custom install script
+[146.784s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/lib/my_robot_communication/tcp_node
+[146.794s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/lib/my_robot_communication/udp_node
+[146.798s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/lib/my_robot_communication/controller_node
+[146.803s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/ament_index/resource_index/package_run_dependencies/my_robot_communication
+[146.808s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/ament_index/resource_index/parent_prefix_path/my_robot_communication
+[146.814s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/environment/ament_prefix_path.sh
+[146.818s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/environment/ament_prefix_path.dsv
+[146.822s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/environment/path.sh
+[146.826s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/environment/path.dsv
+[146.832s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/local_setup.bash
+[146.837s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/local_setup.sh
+[146.841s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/local_setup.zsh
+[146.845s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/local_setup.dsv
+[146.850s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.dsv
+[146.914s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/ament_index/resource_index/packages/my_robot_communication
+[146.918s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/cmake/my_robot_communicationConfig.cmake
+[146.922s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/cmake/my_robot_communicationConfig-version.cmake
+[146.926s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.xml
+[146.944s] Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_communication' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_communication

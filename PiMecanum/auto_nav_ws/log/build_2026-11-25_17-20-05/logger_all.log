@@ -1,0 +1,379 @@
+[0.730s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.731s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffff90331ff0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff9043f490>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff9043f490>>)
+[1.921s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.921s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.922s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.922s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.922s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.923s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.924s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/hodanbao/auto_nav_ws'
+[1.925s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.926s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.926s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.927s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.944s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.945s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.945s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.946s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.946s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[2.044s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[2.044s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[2.044s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[2.045s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[2.045s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[2.045s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[2.046s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[2.046s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[2.047s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[2.047s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[2.048s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[2.050s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[2.050s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[2.050s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[2.051s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[2.051s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[2.051s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[2.052s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[2.052s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[2.052s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[2.052s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[2.052s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[2.053s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[2.053s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[2.054s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[2.054s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[2.054s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[2.054s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[2.055s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_communication) by extensions ['ignore', 'ignore_ament_install']
+[2.056s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_communication) by extension 'ignore'
+[2.056s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_communication) by extension 'ignore_ament_install'
+[2.056s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_communication) by extensions ['colcon_pkg']
+[2.056s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_communication) by extension 'colcon_pkg'
+[2.057s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_communication) by extensions ['colcon_meta']
+[2.057s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_communication) by extension 'colcon_meta'
+[2.057s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_communication) by extensions ['ros']
+[2.057s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_communication) by extension 'ros'
+[2.076s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_communication' with type 'ros.ament_cmake' and name 'my_robot_communication'
+[2.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['ignore', 'ignore_ament_install']
+[2.077s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'ignore'
+[2.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'ignore_ament_install'
+[2.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['colcon_pkg']
+[2.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'colcon_pkg'
+[2.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['colcon_meta']
+[2.078s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'colcon_meta'
+[2.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extensions ['ros']
+[2.079s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_controller) by extension 'ros'
+[2.085s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_controller' with type 'ros.ament_cmake' and name 'my_robot_controller'
+[2.086s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_sensors) by extensions ['ignore', 'ignore_ament_install']
+[2.086s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_sensors) by extension 'ignore'
+[2.087s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_sensors) by extension 'ignore_ament_install'
+[2.087s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_sensors) by extensions ['colcon_pkg']
+[2.088s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_sensors) by extension 'colcon_pkg'
+[2.088s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_sensors) by extensions ['colcon_meta']
+[2.088s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_sensors) by extension 'colcon_meta'
+[2.089s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_sensors) by extensions ['ros']
+[2.089s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_sensors) by extension 'ros'
+[2.095s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_sensors' with type 'ros.ament_cmake' and name 'my_robot_sensors'
+[2.096s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_vision) by extensions ['ignore', 'ignore_ament_install']
+[2.096s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_vision) by extension 'ignore'
+[2.097s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_vision) by extension 'ignore_ament_install'
+[2.097s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_vision) by extensions ['colcon_pkg']
+[2.097s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_vision) by extension 'colcon_pkg'
+[2.097s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_vision) by extensions ['colcon_meta']
+[2.098s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_vision) by extension 'colcon_meta'
+[2.098s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_vision) by extensions ['ros']
+[2.098s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_vision) by extension 'ros'
+[2.108s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_vision' with type 'ros.ament_cmake' and name 'my_robot_vision'
+[2.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[2.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ignore'
+[2.110s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ignore_ament_install'
+[2.110s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['colcon_pkg']
+[2.111s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'colcon_pkg'
+[2.111s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['colcon_meta']
+[2.111s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'colcon_meta'
+[2.111s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['ros']
+[2.111s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ros'
+[2.116s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_bringup' with type 'ros.ament_python' and name 'robot_bringup'
+[2.117s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[2.117s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[2.117s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[2.117s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[2.117s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.264s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.264s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.286s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 187 installed packages in /opt/ros/humble
+[2.291s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.474s] Level 5:colcon.colcon_core.verb:set package 'my_robot_communication' build argument 'cmake_args' from command line to 'None'
+[2.474s] Level 5:colcon.colcon_core.verb:set package 'my_robot_communication' build argument 'cmake_target' from command line to 'None'
+[2.475s] Level 5:colcon.colcon_core.verb:set package 'my_robot_communication' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.475s] Level 5:colcon.colcon_core.verb:set package 'my_robot_communication' build argument 'cmake_clean_cache' from command line to 'False'
+[2.475s] Level 5:colcon.colcon_core.verb:set package 'my_robot_communication' build argument 'cmake_clean_first' from command line to 'False'
+[2.475s] Level 5:colcon.colcon_core.verb:set package 'my_robot_communication' build argument 'cmake_force_configure' from command line to 'False'
+[2.475s] Level 5:colcon.colcon_core.verb:set package 'my_robot_communication' build argument 'ament_cmake_args' from command line to 'None'
+[2.475s] Level 5:colcon.colcon_core.verb:set package 'my_robot_communication' build argument 'catkin_cmake_args' from command line to 'None'
+[2.475s] Level 5:colcon.colcon_core.verb:set package 'my_robot_communication' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.475s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_communication' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hodanbao/auto_nav_ws/build/my_robot_communication', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hodanbao/auto_nav_ws/install/my_robot_communication', 'merge_install': False, 'path': '/home/hodanbao/auto_nav_ws/src/my_robot_communication', 'symlink_install': False, 'test_result_base': None}
+[2.477s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_args' from command line to 'None'
+[2.477s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_target' from command line to 'None'
+[2.477s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.478s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[2.478s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_clean_first' from command line to 'False'
+[2.478s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'cmake_force_configure' from command line to 'False'
+[2.478s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'ament_cmake_args' from command line to 'None'
+[2.478s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[2.478s] Level 5:colcon.colcon_core.verb:set package 'my_robot_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.479s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hodanbao/auto_nav_ws/build/my_robot_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hodanbao/auto_nav_ws/install/my_robot_controller', 'merge_install': False, 'path': '/home/hodanbao/auto_nav_ws/src/my_robot_controller', 'symlink_install': False, 'test_result_base': None}
+[2.480s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sensors' build argument 'cmake_args' from command line to 'None'
+[2.481s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sensors' build argument 'cmake_target' from command line to 'None'
+[2.481s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sensors' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.481s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sensors' build argument 'cmake_clean_cache' from command line to 'False'
+[2.481s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sensors' build argument 'cmake_clean_first' from command line to 'False'
+[2.481s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sensors' build argument 'cmake_force_configure' from command line to 'False'
+[2.481s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sensors' build argument 'ament_cmake_args' from command line to 'None'
+[2.481s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sensors' build argument 'catkin_cmake_args' from command line to 'None'
+[2.481s] Level 5:colcon.colcon_core.verb:set package 'my_robot_sensors' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.481s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_sensors' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hodanbao/auto_nav_ws/build/my_robot_sensors', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hodanbao/auto_nav_ws/install/my_robot_sensors', 'merge_install': False, 'path': '/home/hodanbao/auto_nav_ws/src/my_robot_sensors', 'symlink_install': False, 'test_result_base': None}
+[2.483s] Level 5:colcon.colcon_core.verb:set package 'my_robot_vision' build argument 'cmake_args' from command line to 'None'
+[2.483s] Level 5:colcon.colcon_core.verb:set package 'my_robot_vision' build argument 'cmake_target' from command line to 'None'
+[2.483s] Level 5:colcon.colcon_core.verb:set package 'my_robot_vision' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.483s] Level 5:colcon.colcon_core.verb:set package 'my_robot_vision' build argument 'cmake_clean_cache' from command line to 'False'
+[2.484s] Level 5:colcon.colcon_core.verb:set package 'my_robot_vision' build argument 'cmake_clean_first' from command line to 'False'
+[2.484s] Level 5:colcon.colcon_core.verb:set package 'my_robot_vision' build argument 'cmake_force_configure' from command line to 'False'
+[2.484s] Level 5:colcon.colcon_core.verb:set package 'my_robot_vision' build argument 'ament_cmake_args' from command line to 'None'
+[2.484s] Level 5:colcon.colcon_core.verb:set package 'my_robot_vision' build argument 'catkin_cmake_args' from command line to 'None'
+[2.484s] Level 5:colcon.colcon_core.verb:set package 'my_robot_vision' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.484s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_vision' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hodanbao/auto_nav_ws/build/my_robot_vision', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hodanbao/auto_nav_ws/install/my_robot_vision', 'merge_install': False, 'path': '/home/hodanbao/auto_nav_ws/src/my_robot_vision', 'symlink_install': False, 'test_result_base': None}
+[2.486s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_args' from command line to 'None'
+[2.486s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_target' from command line to 'None'
+[2.486s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.486s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[2.486s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[2.486s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[2.486s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[2.487s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[2.487s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.487s] DEBUG:colcon.colcon_core.verb:Building package 'robot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/hodanbao/auto_nav_ws/build/robot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/hodanbao/auto_nav_ws/install/robot_bringup', 'merge_install': False, 'path': '/home/hodanbao/auto_nav_ws/src/robot_bringup', 'symlink_install': False, 'test_result_base': None}
+[2.488s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.492s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.494s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hodanbao/auto_nav_ws/src/my_robot_communication' with build type 'ament_cmake'
+[2.495s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hodanbao/auto_nav_ws/src/my_robot_communication'
+[2.519s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.521s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.521s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.539s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hodanbao/auto_nav_ws/src/my_robot_controller' with build type 'ament_cmake'
+[2.540s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hodanbao/auto_nav_ws/src/my_robot_controller'
+[2.541s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.542s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.557s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hodanbao/auto_nav_ws/src/my_robot_sensors' with build type 'ament_cmake'
+[2.558s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hodanbao/auto_nav_ws/src/my_robot_sensors'
+[2.560s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.560s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.576s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/hodanbao/auto_nav_ws/src/my_robot_vision' with build type 'ament_cmake'
+[2.576s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/hodanbao/auto_nav_ws/src/my_robot_vision'
+[2.578s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.579s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.626s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_communication': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_communication -- -j4 -l4
+[2.651s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_controller -- -j4 -l4
+[2.676s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_sensors': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_sensors -- -j4 -l4
+[2.717s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_vision': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_vision -- -j4 -l4
+[74.463s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_vision' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_vision -- -j4 -l4
+[74.666s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_vision': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_vision
+[74.906s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_vision)
+[74.910s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_vision' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_vision
+[74.992s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_vision' for CMake module files
+[75.010s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_vision' for CMake config files
+[75.016s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_vision', 'cmake_prefix_path')
+[75.024s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/hook/cmake_prefix_path.ps1'
+[75.063s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/hook/cmake_prefix_path.dsv'
+[75.084s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/hook/cmake_prefix_path.sh'
+[75.102s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_vision/lib'
+[75.112s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_vision/bin'
+[75.115s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_vision/lib/pkgconfig/my_robot_vision.pc'
+[75.126s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_vision/lib/python3.10/site-packages'
+[75.131s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_vision/bin'
+[75.146s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/package.ps1'
+[75.161s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/package.dsv'
+[75.175s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/package.sh'
+[75.189s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/package.bash'
+[75.203s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/package.zsh'
+[75.225s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/colcon-core/packages/my_robot_vision)
+[75.245s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_vision)
+[75.271s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_vision' for CMake module files
+[75.279s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_vision' for CMake config files
+[75.282s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_vision', 'cmake_prefix_path')
+[75.316s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/hook/cmake_prefix_path.ps1'
+[75.344s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/hook/cmake_prefix_path.dsv'
+[75.350s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/hook/cmake_prefix_path.sh'
+[75.360s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_vision/lib'
+[75.370s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_vision/bin'
+[75.371s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_vision/lib/pkgconfig/my_robot_vision.pc'
+[75.375s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_vision/lib/python3.10/site-packages'
+[75.377s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_vision/bin'
+[75.384s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/package.ps1'
+[75.405s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/package.dsv'
+[75.414s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/package.sh'
+[75.428s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/package.bash'
+[75.435s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/package.zsh'
+[75.448s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hodanbao/auto_nav_ws/install/my_robot_vision/share/colcon-core/packages/my_robot_vision)
+[75.452s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/hodanbao/auto_nav_ws/src/robot_bringup' with build type 'ament_python'
+[75.461s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_bringup', 'ament_prefix_path')
+[75.483s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup/hook/ament_prefix_path.ps1'
+[75.503s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup/hook/ament_prefix_path.dsv'
+[75.525s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup/hook/ament_prefix_path.sh'
+[75.575s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[75.576s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[80.101s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/hodanbao/auto_nav_ws/src/robot_bringup'
+[80.103s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[80.104s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[89.899s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hodanbao/auto_nav_ws/src/robot_bringup': PYTHONPATH=/home/hodanbao/auto_nav_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_bringup build --build-base /home/hodanbao/auto_nav_ws/build/robot_bringup/build install --record /home/hodanbao/auto_nav_ws/build/robot_bringup/install.log --single-version-externally-managed install_data
+[97.653s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/robot_bringup' for CMake module files
+[97.657s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hodanbao/auto_nav_ws/src/robot_bringup' returned '0': PYTHONPATH=/home/hodanbao/auto_nav_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_bringup build --build-base /home/hodanbao/auto_nav_ws/build/robot_bringup/build install --record /home/hodanbao/auto_nav_ws/build/robot_bringup/install.log --single-version-externally-managed install_data
+[97.675s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/robot_bringup' for CMake config files
+[97.725s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/robot_bringup/lib'
+[97.735s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/robot_bringup/bin'
+[97.743s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/pkgconfig/robot_bringup.pc'
+[97.749s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages'
+[97.753s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_bringup', 'pythonpath')
+[97.755s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup/hook/pythonpath.ps1'
+[97.773s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup/hook/pythonpath.dsv'
+[97.785s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup/hook/pythonpath.sh'
+[97.811s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/robot_bringup/bin'
+[97.821s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_bringup)
+[97.837s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup/package.ps1'
+[97.897s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup/package.dsv'
+[97.920s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup/package.sh'
+[97.931s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup/package.bash'
+[97.941s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup/package.zsh'
+[97.949s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hodanbao/auto_nav_ws/install/robot_bringup/share/colcon-core/packages/robot_bringup)
+[149.187s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_communication' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_communication -- -j4 -l4
+[149.204s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_communication': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_communication
+[149.435s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_communication)
+[149.437s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_communication' for CMake module files
+[149.441s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_communication' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_communication
+[149.445s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_communication' for CMake config files
+[149.449s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_communication', 'cmake_prefix_path')
+[149.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/hook/cmake_prefix_path.ps1'
+[149.457s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/hook/cmake_prefix_path.dsv'
+[149.466s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/hook/cmake_prefix_path.sh'
+[149.473s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_communication/lib'
+[149.474s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_communication/bin'
+[149.477s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_communication/lib/pkgconfig/my_robot_communication.pc'
+[149.479s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_communication/lib/python3.10/site-packages'
+[149.482s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_communication/bin'
+[149.485s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.ps1'
+[149.491s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.dsv'
+[149.497s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.sh'
+[149.502s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.bash'
+[149.507s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.zsh'
+[149.511s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/colcon-core/packages/my_robot_communication)
+[149.518s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_communication)
+[149.520s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_communication' for CMake module files
+[149.526s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_communication' for CMake config files
+[149.530s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_communication', 'cmake_prefix_path')
+[149.532s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/hook/cmake_prefix_path.ps1'
+[149.537s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/hook/cmake_prefix_path.dsv'
+[149.542s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/hook/cmake_prefix_path.sh'
+[149.548s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_communication/lib'
+[149.550s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_communication/bin'
+[149.551s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_communication/lib/pkgconfig/my_robot_communication.pc'
+[149.554s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_communication/lib/python3.10/site-packages'
+[149.556s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_communication/bin'
+[149.559s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.ps1'
+[149.566s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.dsv'
+[149.572s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.sh'
+[149.579s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.bash'
+[149.584s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.zsh'
+[149.590s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hodanbao/auto_nav_ws/install/my_robot_communication/share/colcon-core/packages/my_robot_communication)
+[160.548s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_sensors' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_sensors -- -j4 -l4
+[160.564s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_sensors': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_sensors
+[160.705s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_sensors)
+[160.708s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_sensors' for CMake module files
+[160.714s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_sensors' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_sensors
+[160.715s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_sensors' for CMake config files
+[160.718s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_sensors', 'cmake_prefix_path')
+[160.720s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/hook/cmake_prefix_path.ps1'
+[160.723s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/hook/cmake_prefix_path.dsv'
+[160.729s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/hook/cmake_prefix_path.sh'
+[160.735s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/lib'
+[160.736s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/bin'
+[160.737s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/lib/pkgconfig/my_robot_sensors.pc'
+[160.738s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/lib/python3.10/site-packages'
+[160.740s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/bin'
+[160.743s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/package.ps1'
+[160.749s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/package.dsv'
+[160.754s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/package.sh'
+[160.758s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/package.bash'
+[160.762s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/package.zsh'
+[160.766s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/colcon-core/packages/my_robot_sensors)
+[160.773s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_sensors)
+[160.775s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_sensors' for CMake module files
+[160.779s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_sensors' for CMake config files
+[160.782s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_sensors', 'cmake_prefix_path')
+[160.784s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/hook/cmake_prefix_path.ps1'
+[160.788s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/hook/cmake_prefix_path.dsv'
+[160.793s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/hook/cmake_prefix_path.sh'
+[160.798s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/lib'
+[160.799s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/bin'
+[160.800s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/lib/pkgconfig/my_robot_sensors.pc'
+[160.801s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/lib/python3.10/site-packages'
+[160.804s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/bin'
+[160.809s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/package.ps1'
+[160.816s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/package.dsv'
+[160.820s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/package.sh'
+[160.824s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/package.bash'
+[160.828s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/package.zsh'
+[160.834s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/colcon-core/packages/my_robot_sensors)
+[178.762s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_controller -- -j4 -l4
+[178.777s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_controller
+[178.872s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_controller)
+[178.873s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_controller' for CMake module files
+[178.875s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_controller
+[178.878s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_controller' for CMake config files
+[178.880s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_controller', 'cmake_prefix_path')
+[178.881s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/hook/cmake_prefix_path.ps1'
+[178.884s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/hook/cmake_prefix_path.dsv'
+[178.886s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/hook/cmake_prefix_path.sh'
+[178.890s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_controller/lib'
+[178.890s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_controller/bin'
+[178.891s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_controller/lib/pkgconfig/my_robot_controller.pc'
+[178.892s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_controller/lib/python3.10/site-packages'
+[178.894s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_controller/bin'
+[178.895s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/package.ps1'
+[178.898s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/package.dsv'
+[178.900s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/package.sh'
+[178.903s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/package.bash'
+[178.905s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/package.zsh'
+[178.907s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/colcon-core/packages/my_robot_controller)
+[178.910s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_controller)
+[178.911s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_controller' for CMake module files
+[178.914s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_controller' for CMake config files
+[178.916s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_controller', 'cmake_prefix_path')
+[178.917s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/hook/cmake_prefix_path.ps1'
+[178.919s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/hook/cmake_prefix_path.dsv'
+[178.921s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/hook/cmake_prefix_path.sh'
+[178.924s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_controller/lib'
+[178.924s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_controller/bin'
+[178.924s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_controller/lib/pkgconfig/my_robot_controller.pc'
+[178.925s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_controller/lib/python3.10/site-packages'
+[178.927s] Level 1:colcon.colcon_core.environment:checking '/home/hodanbao/auto_nav_ws/install/my_robot_controller/bin'
+[178.929s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/package.ps1'
+[178.932s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/package.dsv'
+[178.934s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/package.sh'
+[178.937s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/package.bash'
+[178.939s] INFO:colcon.colcon_core.shell:Creating package script '/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/package.zsh'
+[178.941s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/colcon-core/packages/my_robot_controller)
+[178.943s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[178.944s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[178.945s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[178.945s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[178.949s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[178.950s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hodanbao/auto_nav_ws/install/local_setup.ps1'
+[178.956s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hodanbao/auto_nav_ws/install/_local_setup_util_ps1.py'
+[178.964s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hodanbao/auto_nav_ws/install/setup.ps1'
+[178.970s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hodanbao/auto_nav_ws/install/local_setup.sh'
+[178.974s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/hodanbao/auto_nav_ws/install/_local_setup_util_sh.py'
+[178.977s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hodanbao/auto_nav_ws/install/setup.sh'
+[178.982s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hodanbao/auto_nav_ws/install/local_setup.bash'
+[178.985s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hodanbao/auto_nav_ws/install/setup.bash'
+[178.990s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/hodanbao/auto_nav_ws/install/local_setup.zsh'
+[178.995s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/hodanbao/auto_nav_ws/install/setup.zsh'

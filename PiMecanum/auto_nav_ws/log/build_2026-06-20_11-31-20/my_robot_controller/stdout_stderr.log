@@ -1,0 +1,23 @@
+[35m[1mConsolidate compiler generated dependencies of target robot_main_controller[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/robot_main_controller.dir/src/robot_controller.cpp.o[0m
+[ 75%] Built target ekf_fusion_node
+[01m[K/home/hodanbao/auto_nav_ws/src/my_robot_controller/src/robot_controller.cpp:[m[K In member function ‘[01m[Kvoid RobotMainController::control_loop()[m[K’:
+[01m[K/home/hodanbao/auto_nav_ws/src/my_robot_controller/src/robot_controller.cpp:266:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kis_calib_started[m[K’ was not declared in this scope; did you mean ‘[01m[Kimu_calib_status[m[K’?
+  266 |             if (![01;31m[Kis_calib_started[m[K) {
+      |                  [01;31m[K^~~~~~~~~~~~~~~~[m[K
+      |                  [32m[Kimu_calib_status[m[K
+[01m[K/home/hodanbao/auto_nav_ws/src/my_robot_controller/src/robot_controller.cpp:268:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kcalib_accumulated_yaw[m[K’ was not declared in this scope
+  268 |                 [01;31m[Kcalib_accumulated_yaw[m[K = 0.0;
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/hodanbao/auto_nav_ws/src/my_robot_controller/src/robot_controller.cpp:269:17:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_calib_yaw[m[K’ was not declared in this scope
+  269 |                 [01;31m[Klast_calib_yaw[m[K = current_yaw;
+      |                 [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/hodanbao/auto_nav_ws/src/my_robot_controller/src/robot_controller.cpp:273:57:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_calib_yaw[m[K’ was not declared in this scope
+  273 |             double dyaw = normalize_angle(current_yaw - [01;31m[Klast_calib_yaw[m[K);
+      |                                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/hodanbao/auto_nav_ws/src/my_robot_controller/src/robot_controller.cpp:274:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kcalib_accumulated_yaw[m[K’ was not declared in this scope
+  274 |             [01;31m[Kcalib_accumulated_yaw[m[K += dyaw;
+      |             [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/robot_main_controller.dir/build.make:76: CMakeFiles/robot_main_controller.dir/src/robot_controller.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/robot_main_controller.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

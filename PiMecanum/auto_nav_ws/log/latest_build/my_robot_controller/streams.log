@@ -1,0 +1,72 @@
+[0.070s] Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hodanbao/auto_nav_ws/src/my_robot_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hodanbao/auto_nav_ws/install/my_robot_controller
+[0.982s] -- The C compiler identification is GNU 11.4.0
+[1.854s] -- The CXX compiler identification is GNU 11.4.0
+[1.909s] -- Detecting C compiler ABI info
+[2.282s] -- Detecting C compiler ABI info - done
+[2.312s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.316s] -- Detecting C compile features
+[2.319s] -- Detecting C compile features - done
+[2.338s] -- Detecting CXX compiler ABI info
+[2.713s] -- Detecting CXX compiler ABI info - done
+[2.744s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.745s] -- Detecting CXX compile features
+[2.746s] -- Detecting CXX compile features - done
+[2.786s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.539s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.877s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.177s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[4.548s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.600s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.674s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.775s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.906s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.257s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[5.283s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.875s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[6.053s] -- Found FastRTPS: /opt/ros/humble/include  
+[6.333s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.412s] -- Looking for pthread.h
+[6.798s] -- Looking for pthread.h - found
+[6.802s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[7.163s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[7.170s] -- Found Threads: TRUE  
+[7.515s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[7.712s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[7.913s] -- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+[8.016s] -- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[8.157s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[8.165s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[8.166s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[9.137s] -- Configuring done
+[9.245s] -- Generating done
+[9.273s] -- Build files have been written to: /home/hodanbao/auto_nav_ws/build/my_robot_controller
+[9.318s] Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/hodanbao/auto_nav_ws/src/my_robot_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hodanbao/auto_nav_ws/install/my_robot_controller
+[9.330s] Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_controller -- -j4 -l4
+[9.546s] [ 25%] [32mBuilding CXX object CMakeFiles/ekf_fusion_node.dir/src/ekf_fusion_node.cpp.o[0m
+[9.555s] [ 50%] [32mBuilding CXX object CMakeFiles/robot_main_controller.dir/src/robot_controller.cpp.o[0m
+[72.173s] [ 75%] [32m[1mLinking CXX executable ekf_fusion_node[0m
+[75.659s] [100%] [32m[1mLinking CXX executable robot_main_controller[0m
+[76.227s] [100%] Built target ekf_fusion_node
+[79.536s] [100%] Built target robot_main_controller
+[79.579s] Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_controller -- -j4 -l4
+[79.617s] Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_controller
+[79.646s] -- Install configuration: ""
+[79.648s] -- Execute custom install script
+[79.650s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/lib/my_robot_controller/ekf_fusion_node
+[79.681s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/lib/my_robot_controller/robot_main_controller
+[79.713s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/ament_index/resource_index/package_run_dependencies/my_robot_controller
+[79.745s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/ament_index/resource_index/parent_prefix_path/my_robot_controller
+[79.776s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/environment/ament_prefix_path.sh
+[79.808s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/environment/ament_prefix_path.dsv
+[79.839s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/environment/path.sh
+[79.870s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/environment/path.dsv
+[79.902s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/local_setup.bash
+[79.933s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/local_setup.sh
+[79.964s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/local_setup.zsh
+[79.995s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/local_setup.dsv
+[80.027s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/package.dsv
+[80.058s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/ament_index/resource_index/packages/my_robot_controller
+[80.090s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/cmake/my_robot_controllerConfig.cmake
+[80.122s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/cmake/my_robot_controllerConfig-version.cmake
+[80.154s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/package.xml
+[80.190s] Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_controller

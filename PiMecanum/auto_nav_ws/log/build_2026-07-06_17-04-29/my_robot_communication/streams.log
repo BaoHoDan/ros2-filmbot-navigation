@@ -1,0 +1,11 @@
+[0.149s] Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_communication': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hodanbao/auto_nav_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_communication -- -j4 -l4
+[0.533s] [ 50%] Built target tcp_node
+[0.563s] [ 75%] [32mBuilding CXX object CMakeFiles/udp_node.dir/src/udp_node.cpp.o[0m
+[2.232s] [01m[K/home/hodanbao/auto_nav_ws/src/my_robot_communication/src/udp_node.cpp:11:10:[m[K [01;31m[Kfatal error: [m[Kstd_srvs/srv/trigger.hpp: No such file or directory
+[2.233s]    11 | #include [01;31m[K<std_srvs/srv/trigger.hpp>[m[K
+[2.233s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.234s] compilation terminated.
+[2.251s] gmake[2]: *** [CMakeFiles/udp_node.dir/build.make:76: CMakeFiles/udp_node.dir/src/udp_node.cpp.o] Error 1
+[2.252s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/udp_node.dir/all] Error 2
+[2.252s] gmake: *** [Makefile:146: all] Error 2
+[2.468s] Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_communication' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/hodanbao/auto_nav_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_communication -- -j4 -l4

@@ -1,0 +1,106 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-c1c018b6c3eaeb5f282c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "my_robot_vision",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "my_robot_vision_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-my_robot_vision_uninstall-8d3b6f9b0bfc44693cc8.json",
+					"name" : "my_robot_vision_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "person_follow_p_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-person_follow_p_node-254baf1a0f4466d603e9.json",
+					"name" : "person_follow_p_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "person_orbit_360_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-person_orbit_360_node-d1a462193ad4dc9d7e30.json",
+					"name" : "person_orbit_360_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "phone_camera_control_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-phone_camera_control_node-32c7ae28885d8a1c8f1e.json",
+					"name" : "phone_camera_control_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "udp_webcam_sender_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-udp_webcam_sender_node-edabeb8ed48b1137acdc.json",
+					"name" : "udp_webcam_sender_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-1f87849c03797a6c0969.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/hodanbao/auto_nav_ws/build/my_robot_vision",
+		"source" : "/home/hodanbao/auto_nav_ws/src/my_robot_vision"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

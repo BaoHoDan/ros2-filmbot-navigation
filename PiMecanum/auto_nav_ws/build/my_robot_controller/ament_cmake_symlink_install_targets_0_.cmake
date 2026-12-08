@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/hodanbao/auto_nav_ws/build/my_robot_controller/ekf_fusion_node" "/home/hodanbao/auto_nav_ws/build/my_robot_controller/robot_main_controller" "TARGETS" "ekf_fusion_node" "robot_main_controller" "DESTINATION" "lib/my_robot_controller")

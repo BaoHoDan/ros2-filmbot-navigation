@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/hodanbao/auto_nav_ws/build/my_robot_sensors/imu_node" "/home/hodanbao/auto_nav_ws/build/my_robot_sensors/uart_node" "/home/hodanbao/auto_nav_ws/build/my_robot_sensors/camera_udp_node" "TARGETS" "imu_node" "uart_node" "camera_udp_node" "DESTINATION" "lib/my_robot_sensors")

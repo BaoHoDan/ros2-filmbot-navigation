@@ -1,0 +1,4 @@
+[35m[1mConsolidate compiler generated dependencies of target uart_node[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/uart_node.dir/src/uart_node.cpp.o[0m
+[ 50%] Built target camera_udp_node
+[ 83%] Built target imu_node

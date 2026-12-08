@@ -1,0 +1,5 @@
+[0.130s] Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_sensors': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_sensors -- -j4 -l4
+[0.631s] [35m[1mConsolidate compiler generated dependencies of target uart_node[0m
+[0.929s] [ 16%] [32mBuilding CXX object CMakeFiles/uart_node.dir/src/uart_node.cpp.o[0m
+[1.137s] [ 50%] Built target camera_udp_node
+[1.248s] [ 83%] Built target imu_node

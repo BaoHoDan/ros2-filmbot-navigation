@@ -1,0 +1,20 @@
+[14.440s] Invoking command in '/home/hodanbao/auto_nav_ws/src/robot_bringup': PYTHONPATH=/home/hodanbao/auto_nav_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_bringup build --build-base /home/hodanbao/auto_nav_ws/build/robot_bringup/build install --record /home/hodanbao/auto_nav_ws/build/robot_bringup/install.log --single-version-externally-managed install_data
+[21.131s] running egg_info
+[21.165s] writing ../../build/robot_bringup/robot_bringup.egg-info/PKG-INFO
+[21.174s] writing dependency_links to ../../build/robot_bringup/robot_bringup.egg-info/dependency_links.txt
+[21.178s] writing entry points to ../../build/robot_bringup/robot_bringup.egg-info/entry_points.txt
+[21.181s] writing requirements to ../../build/robot_bringup/robot_bringup.egg-info/requires.txt
+[21.186s] writing top-level names to ../../build/robot_bringup/robot_bringup.egg-info/top_level.txt
+[21.215s] reading manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'
+[21.235s] writing manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'
+[21.254s] running build
+[21.255s] running build_py
+[21.258s] running install
+[21.258s] running install_lib
+[21.291s] running install_data
+[21.292s] running install_egg_info
+[21.352s] removing '/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages/robot_bringup-0.0.0-py3.10.egg-info' (and everything under it)
+[21.355s] Copying ../../build/robot_bringup/robot_bringup.egg-info to /home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages/robot_bringup-0.0.0-py3.10.egg-info
+[21.421s] running install_scripts
+[21.900s] writing list of installed files to '/home/hodanbao/auto_nav_ws/build/robot_bringup/install.log'
+[22.197s] Invoked command in '/home/hodanbao/auto_nav_ws/src/robot_bringup' returned '0': PYTHONPATH=/home/hodanbao/auto_nav_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_bringup build --build-base /home/hodanbao/auto_nav_ws/build/robot_bringup/build install --record /home/hodanbao/auto_nav_ws/build/robot_bringup/install.log --single-version-externally-managed install_data

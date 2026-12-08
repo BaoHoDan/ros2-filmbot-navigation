@@ -1,0 +1,13 @@
+/home/hodanbao/auto_nav_ws/build/my_robot_vision/CMakeFiles/uninstall.dir
+/home/hodanbao/auto_nav_ws/build/my_robot_vision/CMakeFiles/my_robot_vision_uninstall.dir
+/home/hodanbao/auto_nav_ws/build/my_robot_vision/CMakeFiles/phone_camera_control_node.dir
+/home/hodanbao/auto_nav_ws/build/my_robot_vision/CMakeFiles/person_orbit_360_node.dir
+/home/hodanbao/auto_nav_ws/build/my_robot_vision/CMakeFiles/udp_webcam_sender_node.dir
+/home/hodanbao/auto_nav_ws/build/my_robot_vision/CMakeFiles/person_follow_p_node.dir
+/home/hodanbao/auto_nav_ws/build/my_robot_vision/CMakeFiles/test.dir
+/home/hodanbao/auto_nav_ws/build/my_robot_vision/CMakeFiles/edit_cache.dir
+/home/hodanbao/auto_nav_ws/build/my_robot_vision/CMakeFiles/rebuild_cache.dir
+/home/hodanbao/auto_nav_ws/build/my_robot_vision/CMakeFiles/list_install_components.dir
+/home/hodanbao/auto_nav_ws/build/my_robot_vision/CMakeFiles/install.dir
+/home/hodanbao/auto_nav_ws/build/my_robot_vision/CMakeFiles/install/local.dir
+/home/hodanbao/auto_nav_ws/build/my_robot_vision/CMakeFiles/install/strip.dir

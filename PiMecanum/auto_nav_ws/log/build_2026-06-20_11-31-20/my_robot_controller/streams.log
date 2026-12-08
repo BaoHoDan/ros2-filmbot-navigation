@@ -1,0 +1,25 @@
+[0.112s] Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_controller -- -j4 -l4
+[0.692s] [35m[1mConsolidate compiler generated dependencies of target robot_main_controller[0m
+[0.887s] [ 25%] [32mBuilding CXX object CMakeFiles/robot_main_controller.dir/src/robot_controller.cpp.o[0m
+[0.909s] [ 75%] Built target ekf_fusion_node
+[14.766s] [01m[K/home/hodanbao/auto_nav_ws/src/my_robot_controller/src/robot_controller.cpp:[m[K In member function ‘[01m[Kvoid RobotMainController::control_loop()[m[K’:
+[14.767s] [01m[K/home/hodanbao/auto_nav_ws/src/my_robot_controller/src/robot_controller.cpp:266:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kis_calib_started[m[K’ was not declared in this scope; did you mean ‘[01m[Kimu_calib_status[m[K’?
+[14.768s]   266 |             if (![01;31m[Kis_calib_started[m[K) {
+[14.768s]       |                  [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[14.769s]       |                  [32m[Kimu_calib_status[m[K
+[14.814s] [01m[K/home/hodanbao/auto_nav_ws/src/my_robot_controller/src/robot_controller.cpp:268:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kcalib_accumulated_yaw[m[K’ was not declared in this scope
+[14.815s]   268 |                 [01;31m[Kcalib_accumulated_yaw[m[K = 0.0;
+[14.815s]       |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[14.855s] [01m[K/home/hodanbao/auto_nav_ws/src/my_robot_controller/src/robot_controller.cpp:269:17:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_calib_yaw[m[K’ was not declared in this scope
+[14.855s]   269 |                 [01;31m[Klast_calib_yaw[m[K = current_yaw;
+[14.856s]       |                 [01;31m[K^~~~~~~~~~~~~~[m[K
+[14.890s] [01m[K/home/hodanbao/auto_nav_ws/src/my_robot_controller/src/robot_controller.cpp:273:57:[m[K [01;31m[Kerror: [m[K‘[01m[Klast_calib_yaw[m[K’ was not declared in this scope
+[14.891s]   273 |             double dyaw = normalize_angle(current_yaw - [01;31m[Klast_calib_yaw[m[K);
+[14.892s]       |                                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+[14.938s] [01m[K/home/hodanbao/auto_nav_ws/src/my_robot_controller/src/robot_controller.cpp:274:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kcalib_accumulated_yaw[m[K’ was not declared in this scope
+[14.939s]   274 |             [01;31m[Kcalib_accumulated_yaw[m[K += dyaw;
+[14.940s]       |             [01;31m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[32.091s] gmake[2]: *** [CMakeFiles/robot_main_controller.dir/build.make:76: CMakeFiles/robot_main_controller.dir/src/robot_controller.cpp.o] Error 1
+[32.092s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/robot_main_controller.dir/all] Error 2
+[32.093s] gmake: *** [Makefile:146: all] Error 2
+[32.100s] Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_controller' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_controller -- -j4 -l4

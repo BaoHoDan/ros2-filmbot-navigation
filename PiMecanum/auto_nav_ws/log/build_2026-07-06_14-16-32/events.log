@@ -1,0 +1,350 @@
+[0.000000] (-) TimerEvent: {}
+[0.001755] (-) JobUnselected: {'identifier': 'my_robot_communication'}
+[0.002315] (-) JobUnselected: {'identifier': 'my_robot_controller'}
+[0.002769] (-) JobUnselected: {'identifier': 'my_robot_sensors'}
+[0.002953] (-) JobUnselected: {'identifier': 'robot_bringup'}
+[0.003236] (my_robot_vision) JobQueued: {'identifier': 'my_robot_vision', 'dependencies': OrderedDict()}
+[0.003414] (my_robot_vision) JobStarted: {'identifier': 'my_robot_vision'}
+[0.052272] (my_robot_vision) JobProgress: {'identifier': 'my_robot_vision', 'progress': 'cmake'}
+[0.054785] (my_robot_vision) Command: {'cmd': ['/usr/bin/cmake', '/home/hodanbao/auto_nav_ws/src/my_robot_vision', '-DCMAKE_INSTALL_PREFIX=/home/hodanbao/auto_nav_ws/install/my_robot_vision'], 'cwd': '/home/hodanbao/auto_nav_ws/build/my_robot_vision', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hodanbao'), ('SSH_CLIENT', '192.168.2.77 61769 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/hodanbao/.vscode-server/cli/servers/Stable-4fe60c8b1cdac1c4c174f2fb180d0d758272d713/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/hodanbao/.vscode-server/cli/servers/Stable-4fe60c8b1cdac1c4c174f2fb180d0d758272d713/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hodanbao'), ('OLDPWD', '/home/hodanbao/auto_nav_ws/src'), ('TERM_PROGRAM_VERSION', '1.127.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-a3df4850-b3d0-449d-b6c2-8ba13a9395af.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/hodanbao/.vscode-server/cli/servers/Stable-4fe60c8b1cdac1c4c174f2fb180d0d758272d713/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/hodanbao/.vscode-server/cli/servers/Stable-4fe60c8b1cdac1c4c174f2fb180d0d758272d713/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hodanbao'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/hodanbao/.vscode-server/cli/servers/Stable-4fe60c8b1cdac1c4c174f2fb180d0d758272d713/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e84f5a4fc.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/hodanbao/auto_nav_ws/build/my_robot_vision'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '8be1466d5223dfd63c9ecc60109e225c'), ('SSH_CONNECTION', '192.168.2.77 61769 192.168.2.93 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099167] (-) TimerEvent: {}
+[0.199878] (-) TimerEvent: {}
+[0.300775] (-) TimerEvent: {}
+[0.401746] (-) TimerEvent: {}
+[0.503231] (-) TimerEvent: {}
+[0.604444] (-) TimerEvent: {}
+[0.705577] (-) TimerEvent: {}
+[0.806658] (-) TimerEvent: {}
+[0.907668] (-) TimerEvent: {}
+[0.992590] (my_robot_vision) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[1.007865] (-) TimerEvent: {}
+[1.108862] (-) TimerEvent: {}
+[1.209886] (-) TimerEvent: {}
+[1.311119] (-) TimerEvent: {}
+[1.412111] (-) TimerEvent: {}
+[1.513222] (-) TimerEvent: {}
+[1.614371] (-) TimerEvent: {}
+[1.715207] (-) TimerEvent: {}
+[1.747955] (my_robot_vision) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.801560] (my_robot_vision) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.815400] (-) TimerEvent: {}
+[1.916217] (-) TimerEvent: {}
+[2.016998] (-) TimerEvent: {}
+[2.118065] (-) TimerEvent: {}
+[2.174963] (my_robot_vision) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.203189] (my_robot_vision) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.206832] (my_robot_vision) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.209822] (my_robot_vision) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.218193] (-) TimerEvent: {}
+[2.227000] (my_robot_vision) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.318422] (-) TimerEvent: {}
+[2.419250] (-) TimerEvent: {}
+[2.520081] (-) TimerEvent: {}
+[2.620821] (-) TimerEvent: {}
+[2.653909] (my_robot_vision) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.680961] (my_robot_vision) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.681992] (my_robot_vision) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.683916] (my_robot_vision) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.721038] (-) TimerEvent: {}
+[2.721865] (my_robot_vision) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.821215] (-) TimerEvent: {}
+[2.922105] (-) TimerEvent: {}
+[3.023113] (-) TimerEvent: {}
+[3.124290] (-) TimerEvent: {}
+[3.225328] (-) TimerEvent: {}
+[3.326273] (-) TimerEvent: {}
+[3.427050] (-) TimerEvent: {}
+[3.465744] (my_robot_vision) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[3.527282] (-) TimerEvent: {}
+[3.628045] (-) TimerEvent: {}
+[3.728731] (-) TimerEvent: {}
+[3.829538] (-) TimerEvent: {}
+[3.930259] (-) TimerEvent: {}
+[4.031070] (-) TimerEvent: {}
+[4.071698] (my_robot_vision) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[4.131262] (-) TimerEvent: {}
+[4.232017] (-) TimerEvent: {}
+[4.332771] (-) TimerEvent: {}
+[4.433515] (-) TimerEvent: {}
+[4.438744] (my_robot_vision) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[4.485862] (my_robot_vision) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[4.533746] (-) TimerEvent: {}
+[4.555075] (my_robot_vision) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[4.633869] (-) TimerEvent: {}
+[4.649610] (my_robot_vision) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.734071] (-) TimerEvent: {}
+[4.771117] (my_robot_vision) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.834263] (-) TimerEvent: {}
+[4.935049] (-) TimerEvent: {}
+[5.035864] (-) TimerEvent: {}
+[5.117066] (my_robot_vision) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[5.136054] (-) TimerEvent: {}
+[5.142622] (my_robot_vision) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[5.236233] (-) TimerEvent: {}
+[5.336960] (-) TimerEvent: {}
+[5.437699] (-) TimerEvent: {}
+[5.538539] (-) TimerEvent: {}
+[5.639353] (-) TimerEvent: {}
+[5.690947] (my_robot_vision) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[5.739585] (-) TimerEvent: {}
+[5.840285] (-) TimerEvent: {}
+[5.863137] (my_robot_vision) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[5.940469] (-) TimerEvent: {}
+[6.041172] (-) TimerEvent: {}
+[6.135974] (my_robot_vision) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[6.141335] (-) TimerEvent: {}
+[6.218506] (my_robot_vision) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[6.241514] (-) TimerEvent: {}
+[6.342203] (-) TimerEvent: {}
+[6.443040] (-) TimerEvent: {}
+[6.543980] (-) TimerEvent: {}
+[6.599700] (my_robot_vision) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[6.601988] (my_robot_vision) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[6.644191] (-) TimerEvent: {}
+[6.745000] (-) TimerEvent: {}
+[6.845905] (-) TimerEvent: {}
+[6.946867] (-) TimerEvent: {}
+[6.956460] (my_robot_vision) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[6.961289] (my_robot_vision) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[7.047075] (-) TimerEvent: {}
+[7.147842] (-) TimerEvent: {}
+[7.248733] (-) TimerEvent: {}
+[7.332473] (my_robot_vision) StdoutLine: {'line': b'-- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[7.348928] (-) TimerEvent: {}
+[7.449777] (-) TimerEvent: {}
+[7.550794] (-) TimerEvent: {}
+[7.652111] (-) TimerEvent: {}
+[7.752953] (-) TimerEvent: {}
+[7.784761] (my_robot_vision) StdoutLine: {'line': b'-- Found CURL: /usr/lib/aarch64-linux-gnu/libcurl.so (found version "7.81.0")  \n'}
+[7.853135] (-) TimerEvent: {}
+[7.953899] (-) TimerEvent: {}
+[8.054789] (-) TimerEvent: {}
+[8.105233] (my_robot_vision) StdoutLine: {'line': b'-- Configuring done\n'}
+[8.154963] (-) TimerEvent: {}
+[8.163463] (my_robot_vision) StdoutLine: {'line': b'-- Generating done\n'}
+[8.178276] (my_robot_vision) StdoutLine: {'line': b'-- Build files have been written to: /home/hodanbao/auto_nav_ws/build/my_robot_vision\n'}
+[8.213387] (my_robot_vision) CommandEnded: {'returncode': 0}
+[8.215266] (my_robot_vision) JobProgress: {'identifier': 'my_robot_vision', 'progress': 'build'}
+[8.220405] (my_robot_vision) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hodanbao/auto_nav_ws/build/my_robot_vision', '--', '-j4', '-l4'], 'cwd': '/home/hodanbao/auto_nav_ws/build/my_robot_vision', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hodanbao'), ('SSH_CLIENT', '192.168.2.77 61769 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/hodanbao/.vscode-server/cli/servers/Stable-4fe60c8b1cdac1c4c174f2fb180d0d758272d713/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/hodanbao/.vscode-server/cli/servers/Stable-4fe60c8b1cdac1c4c174f2fb180d0d758272d713/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hodanbao'), ('OLDPWD', '/home/hodanbao/auto_nav_ws/src'), ('TERM_PROGRAM_VERSION', '1.127.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-a3df4850-b3d0-449d-b6c2-8ba13a9395af.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/hodanbao/.vscode-server/cli/servers/Stable-4fe60c8b1cdac1c4c174f2fb180d0d758272d713/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/hodanbao/.vscode-server/cli/servers/Stable-4fe60c8b1cdac1c4c174f2fb180d0d758272d713/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hodanbao'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/hodanbao/.vscode-server/cli/servers/Stable-4fe60c8b1cdac1c4c174f2fb180d0d758272d713/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e84f5a4fc.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/hodanbao/auto_nav_ws/build/my_robot_vision'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '8be1466d5223dfd63c9ecc60109e225c'), ('SSH_CONNECTION', '192.168.2.77 61769 192.168.2.93 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[8.255184] (-) TimerEvent: {}
+[8.355970] (-) TimerEvent: {}
+[8.433597] (my_robot_vision) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/control_node.dir/src/phone_camera_control_node.cpp.o\x1b[0m\n'}
+[8.456190] (-) TimerEvent: {}
+[8.556967] (-) TimerEvent: {}
+[8.657671] (-) TimerEvent: {}
+[8.758475] (-) TimerEvent: {}
+[8.859201] (-) TimerEvent: {}
+[8.959954] (-) TimerEvent: {}
+[9.060704] (-) TimerEvent: {}
+[9.161579] (-) TimerEvent: {}
+[9.262472] (-) TimerEvent: {}
+[9.363617] (-) TimerEvent: {}
+[9.464521] (-) TimerEvent: {}
+[9.565277] (-) TimerEvent: {}
+[9.666069] (-) TimerEvent: {}
+[9.766831] (-) TimerEvent: {}
+[9.867687] (-) TimerEvent: {}
+[9.968402] (-) TimerEvent: {}
+[10.069144] (-) TimerEvent: {}
+[10.169910] (-) TimerEvent: {}
+[10.270674] (-) TimerEvent: {}
+[10.371428] (-) TimerEvent: {}
+[10.472225] (-) TimerEvent: {}
+[10.572934] (-) TimerEvent: {}
+[10.673659] (-) TimerEvent: {}
+[10.774492] (-) TimerEvent: {}
+[10.875324] (-) TimerEvent: {}
+[10.976122] (-) TimerEvent: {}
+[11.076911] (-) TimerEvent: {}
+[11.177733] (-) TimerEvent: {}
+[11.278503] (-) TimerEvent: {}
+[11.379298] (-) TimerEvent: {}
+[11.480108] (-) TimerEvent: {}
+[11.580993] (-) TimerEvent: {}
+[11.681906] (-) TimerEvent: {}
+[11.782786] (-) TimerEvent: {}
+[11.883726] (-) TimerEvent: {}
+[11.984495] (-) TimerEvent: {}
+[12.085288] (-) TimerEvent: {}
+[12.186174] (-) TimerEvent: {}
+[12.286954] (-) TimerEvent: {}
+[12.388163] (-) TimerEvent: {}
+[12.489069] (-) TimerEvent: {}
+[12.589851] (-) TimerEvent: {}
+[12.690772] (-) TimerEvent: {}
+[12.791585] (-) TimerEvent: {}
+[12.892369] (-) TimerEvent: {}
+[12.993201] (-) TimerEvent: {}
+[13.094128] (-) TimerEvent: {}
+[13.195064] (-) TimerEvent: {}
+[13.295869] (-) TimerEvent: {}
+[13.396667] (-) TimerEvent: {}
+[13.497529] (-) TimerEvent: {}
+[13.598300] (-) TimerEvent: {}
+[13.699076] (-) TimerEvent: {}
+[13.799925] (-) TimerEvent: {}
+[13.900696] (-) TimerEvent: {}
+[14.001499] (-) TimerEvent: {}
+[14.102332] (-) TimerEvent: {}
+[14.203302] (-) TimerEvent: {}
+[14.304152] (-) TimerEvent: {}
+[14.405112] (-) TimerEvent: {}
+[14.505969] (-) TimerEvent: {}
+[14.606758] (-) TimerEvent: {}
+[14.707590] (-) TimerEvent: {}
+[14.808337] (-) TimerEvent: {}
+[14.909098] (-) TimerEvent: {}
+[15.009916] (-) TimerEvent: {}
+[15.110719] (-) TimerEvent: {}
+[15.211552] (-) TimerEvent: {}
+[15.312347] (-) TimerEvent: {}
+[15.413122] (-) TimerEvent: {}
+[15.513912] (-) TimerEvent: {}
+[15.614696] (-) TimerEvent: {}
+[15.715488] (-) TimerEvent: {}
+[15.816307] (-) TimerEvent: {}
+[15.917090] (-) TimerEvent: {}
+[16.017895] (-) TimerEvent: {}
+[16.118702] (-) TimerEvent: {}
+[16.219509] (-) TimerEvent: {}
+[16.320345] (-) TimerEvent: {}
+[16.421316] (-) TimerEvent: {}
+[16.522148] (-) TimerEvent: {}
+[16.622928] (-) TimerEvent: {}
+[16.723737] (-) TimerEvent: {}
+[16.824522] (-) TimerEvent: {}
+[16.925313] (-) TimerEvent: {}
+[17.026108] (-) TimerEvent: {}
+[17.126918] (-) TimerEvent: {}
+[17.227721] (-) TimerEvent: {}
+[17.328631] (-) TimerEvent: {}
+[17.429450] (-) TimerEvent: {}
+[17.530215] (-) TimerEvent: {}
+[17.631019] (-) TimerEvent: {}
+[17.731854] (-) TimerEvent: {}
+[17.832652] (-) TimerEvent: {}
+[17.933450] (-) TimerEvent: {}
+[18.034310] (-) TimerEvent: {}
+[18.136096] (-) TimerEvent: {}
+[18.236919] (-) TimerEvent: {}
+[18.337773] (-) TimerEvent: {}
+[18.438639] (-) TimerEvent: {}
+[18.539458] (-) TimerEvent: {}
+[18.640307] (-) TimerEvent: {}
+[18.741120] (-) TimerEvent: {}
+[18.841947] (-) TimerEvent: {}
+[18.942769] (-) TimerEvent: {}
+[19.043629] (-) TimerEvent: {}
+[19.103871] (my_robot_vision) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[19.104899] (my_robot_vision) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[19.105596] (my_robot_vision) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[19.106199] (my_robot_vision) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[19.106833] (my_robot_vision) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[19.107655] (my_robot_vision) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[19.109240] (my_robot_vision) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[19.110285] (my_robot_vision) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[19.111071] (my_robot_vision) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[19.114384] (my_robot_vision) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[19.115133] (my_robot_vision) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[19.116039] (my_robot_vision) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/hodanbao/auto_nav_ws/src/my_robot_vision/src/phone_camera_control_node.cpp:1\x1b[m\x1b[K:\n'}
+[19.116764] (my_robot_vision) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hodanbao/auto_nav_ws/src/my_robot_vision/src/phone_camera_control_node.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KPhoneCameraControlNode::PhoneCameraControlNode()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[19.117431] (my_robot_vision) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hodanbao/auto_nav_ws/src/my_robot_vision/src/phone_camera_control_node.cpp:33:41:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kformat \xe2\x80\x98\x1b[01m\x1b[K%d\x1b[m\x1b[K\xe2\x80\x99 expects argument of type \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99, but argument 6 has type \xe2\x80\x98\x1b[01m\x1b[Kint64_t\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=\x07-Wformat=\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[19.118183] (my_robot_vision) StderrLine: {'line': b'   33 |         RCLCPP_INFO(this->get_logger(), \x1b[01;35m\x1b[K"M\xe1\xbb\xa5c ti\xc3\xaau: http://%s:%d"\x1b[m\x1b[K,\n'}
+[19.118849] (my_robot_vision) StderrLine: {'line': b'      |                                         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[19.119478] (my_robot_vision) StderrLine: {'line': b'   34 |                     this->get_parameter("camera_ip").as_string().c_str(),\n'}
+[19.120236] (my_robot_vision) StderrLine: {'line': b'   35 |                     \x1b[32m\x1b[Kthis->get_parameter("camera_port").as_int()\x1b[m\x1b[K);\n'}
+[19.120888] (my_robot_vision) StderrLine: {'line': b'      |                     \x1b[32m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[19.121536] (my_robot_vision) StderrLine: {'line': b'      |                                                              \x1b[32m\x1b[K|\x1b[m\x1b[K\n'}
+[19.122114] (my_robot_vision) StderrLine: {'line': b'      |                                                              \x1b[32m\x1b[Kint64_t {aka long int}\x1b[m\x1b[K\n'}
+[19.122674] (my_robot_vision) StderrLine: {'line': b'\x1b[01m\x1b[K/home/hodanbao/auto_nav_ws/src/my_robot_vision/src/phone_camera_control_node.cpp:33:63:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kformat string is defined here\n'}
+[19.123257] (my_robot_vision) StderrLine: {'line': b'   33 |         RCLCPP_INFO(this->get_logger(), "M\xe1\xbb\xa5c ti\xc3\xaau: http://%s:\x1b[01;36m\x1b[K%d\x1b[m\x1b[K",\n'}
+[19.124076] (my_robot_vision) StderrLine: {'line': b'      |                                                              \x1b[01;36m\x1b[K~^\x1b[m\x1b[K\n'}
+[19.124745] (my_robot_vision) StderrLine: {'line': b'      |                                                               \x1b[01;36m\x1b[K|\x1b[m\x1b[K\n'}
+[19.125359] (my_robot_vision) StderrLine: {'line': b'      |                                                               \x1b[01;36m\x1b[Kint\x1b[m\x1b[K\n'}
+[19.125941] (my_robot_vision) StderrLine: {'line': b'      |                                                              \x1b[32m\x1b[K%ld\x1b[m\x1b[K\n'}
+[19.143768] (-) TimerEvent: {}
+[19.244699] (-) TimerEvent: {}
+[19.345494] (-) TimerEvent: {}
+[19.446331] (-) TimerEvent: {}
+[19.547117] (-) TimerEvent: {}
+[19.647960] (-) TimerEvent: {}
+[19.748764] (-) TimerEvent: {}
+[19.849548] (-) TimerEvent: {}
+[19.950338] (-) TimerEvent: {}
+[20.051140] (-) TimerEvent: {}
+[20.151942] (-) TimerEvent: {}
+[20.252737] (-) TimerEvent: {}
+[20.353531] (-) TimerEvent: {}
+[20.454339] (-) TimerEvent: {}
+[20.555114] (-) TimerEvent: {}
+[20.655946] (-) TimerEvent: {}
+[20.756733] (-) TimerEvent: {}
+[20.857536] (-) TimerEvent: {}
+[20.958325] (-) TimerEvent: {}
+[21.059129] (-) TimerEvent: {}
+[21.159881] (-) TimerEvent: {}
+[21.260603] (-) TimerEvent: {}
+[21.361434] (-) TimerEvent: {}
+[21.462300] (-) TimerEvent: {}
+[21.563080] (-) TimerEvent: {}
+[21.663919] (-) TimerEvent: {}
+[21.764788] (-) TimerEvent: {}
+[21.865606] (-) TimerEvent: {}
+[21.966483] (-) TimerEvent: {}
+[22.067272] (-) TimerEvent: {}
+[22.168087] (-) TimerEvent: {}
+[22.268888] (-) TimerEvent: {}
+[22.369651] (-) TimerEvent: {}
+[22.470442] (-) TimerEvent: {}
+[22.571224] (-) TimerEvent: {}
+[22.672065] (-) TimerEvent: {}
+[22.772858] (-) TimerEvent: {}
+[22.873641] (-) TimerEvent: {}
+[22.974407] (-) TimerEvent: {}
+[23.075335] (-) TimerEvent: {}
+[23.176187] (-) TimerEvent: {}
+[23.277048] (-) TimerEvent: {}
+[23.378001] (-) TimerEvent: {}
+[23.478777] (-) TimerEvent: {}
+[23.579591] (-) TimerEvent: {}
+[23.680370] (-) TimerEvent: {}
+[23.781214] (-) TimerEvent: {}
+[23.803334] (my_robot_vision) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable control_node\x1b[0m\n'}
+[23.881456] (-) TimerEvent: {}
+[23.982298] (-) TimerEvent: {}
+[24.083225] (-) TimerEvent: {}
+[24.184371] (-) TimerEvent: {}
+[24.285473] (-) TimerEvent: {}
+[24.386497] (-) TimerEvent: {}
+[24.487418] (-) TimerEvent: {}
+[24.588257] (-) TimerEvent: {}
+[24.689052] (-) TimerEvent: {}
+[24.789898] (-) TimerEvent: {}
+[24.849034] (my_robot_vision) StdoutLine: {'line': b'[100%] Built target control_node\n'}
+[24.886575] (my_robot_vision) CommandEnded: {'returncode': 0}
+[24.889032] (my_robot_vision) JobProgress: {'identifier': 'my_robot_vision', 'progress': 'install'}
+[24.891445] (-) TimerEvent: {}
+[24.925242] (my_robot_vision) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hodanbao/auto_nav_ws/build/my_robot_vision'], 'cwd': '/home/hodanbao/auto_nav_ws/build/my_robot_vision', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hodanbao'), ('SSH_CLIENT', '192.168.2.77 61769 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/hodanbao/.vscode-server/cli/servers/Stable-4fe60c8b1cdac1c4c174f2fb180d0d758272d713/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/hodanbao/.vscode-server/cli/servers/Stable-4fe60c8b1cdac1c4c174f2fb180d0d758272d713/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hodanbao'), ('OLDPWD', '/home/hodanbao/auto_nav_ws/src'), ('TERM_PROGRAM_VERSION', '1.127.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-a3df4850-b3d0-449d-b6c2-8ba13a9395af.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/hodanbao/.vscode-server/cli/servers/Stable-4fe60c8b1cdac1c4c174f2fb180d0d758272d713/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/hodanbao/.vscode-server/cli/servers/Stable-4fe60c8b1cdac1c4c174f2fb180d0d758272d713/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hodanbao'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/hodanbao/.vscode-server/cli/servers/Stable-4fe60c8b1cdac1c4c174f2fb180d0d758272d713/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e84f5a4fc.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/hodanbao/auto_nav_ws/build/my_robot_vision'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '8be1466d5223dfd63c9ecc60109e225c'), ('SSH_CONNECTION', '192.168.2.77 61769 192.168.2.93 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[24.951442] (my_robot_vision) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[24.952545] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/lib/my_robot_vision/control_node\n'}
+[24.959695] (my_robot_vision) StdoutLine: {'line': b'-- Set runtime path of "/home/hodanbao/auto_nav_ws/install/my_robot_vision/lib/my_robot_vision/control_node" to ""\n'}
+[24.960668] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/ament_index/resource_index/package_run_dependencies/my_robot_vision\n'}
+[24.962615] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/ament_index/resource_index/parent_prefix_path/my_robot_vision\n'}
+[24.964382] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/environment/ament_prefix_path.sh\n'}
+[24.965566] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/environment/ament_prefix_path.dsv\n'}
+[24.966775] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/environment/path.sh\n'}
+[24.967955] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/environment/path.dsv\n'}
+[24.969139] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/local_setup.bash\n'}
+[24.970802] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/local_setup.sh\n'}
+[24.972022] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/local_setup.zsh\n'}
+[24.973453] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/local_setup.dsv\n'}
+[24.974893] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/package.dsv\n'}
+[24.976669] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/ament_index/resource_index/packages/my_robot_vision\n'}
+[24.978249] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/cmake/my_robot_visionConfig.cmake\n'}
+[24.979333] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/cmake/my_robot_visionConfig-version.cmake\n'}
+[24.980646] (my_robot_vision) StdoutLine: {'line': b'-- Installing: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/package.xml\n'}
+[24.986187] (my_robot_vision) CommandEnded: {'returncode': 0}
+[24.991653] (-) TimerEvent: {}
+[25.092446] (-) TimerEvent: {}
+[25.102219] (my_robot_vision) JobEnded: {'identifier': 'my_robot_vision', 'rc': 0}
+[25.105234] (-) EventReactorShutdown: {}

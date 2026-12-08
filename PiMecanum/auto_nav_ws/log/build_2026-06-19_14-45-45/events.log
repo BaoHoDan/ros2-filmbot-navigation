@@ -1,0 +1,728 @@
+[0.000000] (-) TimerEvent: {}
+[0.000670] (my_robot_communication) JobQueued: {'identifier': 'my_robot_communication', 'dependencies': OrderedDict()}
+[0.001370] (my_robot_controller) JobQueued: {'identifier': 'my_robot_controller', 'dependencies': OrderedDict()}
+[0.002551] (my_robot_sensors) JobQueued: {'identifier': 'my_robot_sensors', 'dependencies': OrderedDict()}
+[0.003176] (robot_bringup) JobQueued: {'identifier': 'robot_bringup', 'dependencies': OrderedDict()}
+[0.003687] (my_robot_communication) JobStarted: {'identifier': 'my_robot_communication'}
+[0.066570] (my_robot_controller) JobStarted: {'identifier': 'my_robot_controller'}
+[0.087177] (my_robot_sensors) JobStarted: {'identifier': 'my_robot_sensors'}
+[0.098967] (-) TimerEvent: {}
+[0.108310] (robot_bringup) JobStarted: {'identifier': 'robot_bringup'}
+[0.145146] (my_robot_communication) JobProgress: {'identifier': 'my_robot_communication', 'progress': 'cmake'}
+[0.148179] (my_robot_communication) JobProgress: {'identifier': 'my_robot_communication', 'progress': 'build'}
+[0.150780] (my_robot_communication) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hodanbao/auto_nav_ws/build/my_robot_communication', '--', '-j4', '-l4'], 'cwd': '/home/hodanbao/auto_nav_ws/build/my_robot_communication', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hodanbao'), ('SSH_CLIENT', '192.168.2.77 62723 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hodanbao'), ('TERM_PROGRAM_VERSION', '1.124.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-c22ef996-914d-4b52-9d7b-9cfcb26c06a5.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hodanbao'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e84f5a4fc.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install/robot_bringup:/home/hodanbao/auto_nav_ws/install/my_robot_sensors:/home/hodanbao/auto_nav_ws/install/my_robot_controller:/home/hodanbao/auto_nav_ws/install/my_robot_communication:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/hodanbao/auto_nav_ws/build/my_robot_communication'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '8be1466d5223dfd63c9ecc60109e225c'), ('SSH_CONNECTION', '192.168.2.77 62723 192.168.2.93 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install/my_robot_sensors:/home/hodanbao/auto_nav_ws/install/my_robot_controller:/home/hodanbao/auto_nav_ws/install/my_robot_communication:/home/hodanbao/auto_nav_ws/install/robot_bringup:/opt/ros/humble')]), 'shell': False}
+[0.164426] (my_robot_controller) JobProgress: {'identifier': 'my_robot_controller', 'progress': 'cmake'}
+[0.167816] (my_robot_controller) JobProgress: {'identifier': 'my_robot_controller', 'progress': 'build'}
+[0.175295] (my_robot_controller) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hodanbao/auto_nav_ws/build/my_robot_controller', '--', '-j4', '-l4'], 'cwd': '/home/hodanbao/auto_nav_ws/build/my_robot_controller', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hodanbao'), ('SSH_CLIENT', '192.168.2.77 62723 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hodanbao'), ('TERM_PROGRAM_VERSION', '1.124.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-c22ef996-914d-4b52-9d7b-9cfcb26c06a5.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hodanbao'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e84f5a4fc.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install/robot_bringup:/home/hodanbao/auto_nav_ws/install/my_robot_sensors:/home/hodanbao/auto_nav_ws/install/my_robot_controller:/home/hodanbao/auto_nav_ws/install/my_robot_communication:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/hodanbao/auto_nav_ws/build/my_robot_controller'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '8be1466d5223dfd63c9ecc60109e225c'), ('SSH_CONNECTION', '192.168.2.77 62723 192.168.2.93 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install/my_robot_sensors:/home/hodanbao/auto_nav_ws/install/my_robot_controller:/home/hodanbao/auto_nav_ws/install/my_robot_communication:/home/hodanbao/auto_nav_ws/install/robot_bringup:/opt/ros/humble')]), 'shell': False}
+[0.185333] (my_robot_sensors) JobProgress: {'identifier': 'my_robot_sensors', 'progress': 'cmake'}
+[0.192748] (my_robot_sensors) JobProgress: {'identifier': 'my_robot_sensors', 'progress': 'build'}
+[0.193030] (my_robot_sensors) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hodanbao/auto_nav_ws/build/my_robot_sensors', '--', '-j4', '-l4'], 'cwd': '/home/hodanbao/auto_nav_ws/build/my_robot_sensors', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hodanbao'), ('SSH_CLIENT', '192.168.2.77 62723 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hodanbao'), ('TERM_PROGRAM_VERSION', '1.124.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-c22ef996-914d-4b52-9d7b-9cfcb26c06a5.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hodanbao'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e84f5a4fc.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install/robot_bringup:/home/hodanbao/auto_nav_ws/install/my_robot_sensors:/home/hodanbao/auto_nav_ws/install/my_robot_controller:/home/hodanbao/auto_nav_ws/install/my_robot_communication:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/hodanbao/auto_nav_ws/build/my_robot_sensors'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '8be1466d5223dfd63c9ecc60109e225c'), ('SSH_CONNECTION', '192.168.2.77 62723 192.168.2.93 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install/my_robot_sensors:/home/hodanbao/auto_nav_ws/install/my_robot_controller:/home/hodanbao/auto_nav_ws/install/my_robot_communication:/home/hodanbao/auto_nav_ws/install/robot_bringup:/opt/ros/humble')]), 'shell': False}
+[0.200531] (-) TimerEvent: {}
+[0.302141] (-) TimerEvent: {}
+[0.403284] (-) TimerEvent: {}
+[0.504798] (-) TimerEvent: {}
+[0.509430] (my_robot_communication) StdoutLine: {'line': b'[ 50%] Built target udp_node\n'}
+[0.557187] (my_robot_communication) StdoutLine: {'line': b'[100%] Built target tcp_node\n'}
+[0.569353] (my_robot_sensors) StdoutLine: {'line': b'[ 50%] Built target uart_node\n'}
+[0.578516] (my_robot_sensors) StdoutLine: {'line': b'[100%] Built target imu_node\n'}
+[0.594526] (my_robot_controller) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/robot_main_controller.dir/src/robot_controller.cpp.o\x1b[0m\n'}
+[0.598191] (my_robot_controller) StdoutLine: {'line': b'[ 75%] Built target ekf_fusion_node\n'}
+[0.605061] (-) TimerEvent: {}
+[0.707003] (-) TimerEvent: {}
+[0.808136] (-) TimerEvent: {}
+[0.908904] (-) TimerEvent: {}
+[1.009662] (-) TimerEvent: {}
+[1.110667] (-) TimerEvent: {}
+[1.211511] (-) TimerEvent: {}
+[1.312342] (-) TimerEvent: {}
+[1.413124] (-) TimerEvent: {}
+[1.486946] (my_robot_communication) CommandEnded: {'returncode': 0}
+[1.489970] (my_robot_communication) JobProgress: {'identifier': 'my_robot_communication', 'progress': 'install'}
+[1.513369] (-) TimerEvent: {}
+[1.526493] (my_robot_communication) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hodanbao/auto_nav_ws/build/my_robot_communication'], 'cwd': '/home/hodanbao/auto_nav_ws/build/my_robot_communication', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hodanbao'), ('SSH_CLIENT', '192.168.2.77 62723 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hodanbao'), ('TERM_PROGRAM_VERSION', '1.124.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-c22ef996-914d-4b52-9d7b-9cfcb26c06a5.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hodanbao'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e84f5a4fc.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install/robot_bringup:/home/hodanbao/auto_nav_ws/install/my_robot_sensors:/home/hodanbao/auto_nav_ws/install/my_robot_controller:/home/hodanbao/auto_nav_ws/install/my_robot_communication:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/hodanbao/auto_nav_ws/build/my_robot_communication'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '8be1466d5223dfd63c9ecc60109e225c'), ('SSH_CONNECTION', '192.168.2.77 62723 192.168.2.93 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install/my_robot_sensors:/home/hodanbao/auto_nav_ws/install/my_robot_controller:/home/hodanbao/auto_nav_ws/install/my_robot_communication:/home/hodanbao/auto_nav_ws/install/robot_bringup:/opt/ros/humble')]), 'shell': False}
+[1.528670] (my_robot_sensors) CommandEnded: {'returncode': 0}
+[1.531564] (my_robot_sensors) JobProgress: {'identifier': 'my_robot_sensors', 'progress': 'install'}
+[1.535854] (my_robot_sensors) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hodanbao/auto_nav_ws/build/my_robot_sensors'], 'cwd': '/home/hodanbao/auto_nav_ws/build/my_robot_sensors', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hodanbao'), ('SSH_CLIENT', '192.168.2.77 62723 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hodanbao'), ('TERM_PROGRAM_VERSION', '1.124.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-c22ef996-914d-4b52-9d7b-9cfcb26c06a5.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hodanbao'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e84f5a4fc.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install/robot_bringup:/home/hodanbao/auto_nav_ws/install/my_robot_sensors:/home/hodanbao/auto_nav_ws/install/my_robot_controller:/home/hodanbao/auto_nav_ws/install/my_robot_communication:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/hodanbao/auto_nav_ws/build/my_robot_sensors'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '8be1466d5223dfd63c9ecc60109e225c'), ('SSH_CONNECTION', '192.168.2.77 62723 192.168.2.93 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install/my_robot_sensors:/home/hodanbao/auto_nav_ws/install/my_robot_controller:/home/hodanbao/auto_nav_ws/install/my_robot_communication:/home/hodanbao/auto_nav_ws/install/robot_bringup:/opt/ros/humble')]), 'shell': False}
+[1.556215] (my_robot_communication) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.567696] (my_robot_communication) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[1.569078] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/lib/my_robot_communication/tcp_node\n'}
+[1.570348] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/lib/my_robot_communication/udp_node\n'}
+[1.572090] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/ament_index/resource_index/package_run_dependencies/my_robot_communication\n'}
+[1.572715] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/ament_index/resource_index/parent_prefix_path/my_robot_communication\n'}
+[1.573284] (my_robot_sensors) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.574058] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/environment/ament_prefix_path.sh\n'}
+[1.576150] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/environment/ament_prefix_path.dsv\n'}
+[1.580260] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/environment/path.sh\n'}
+[1.590491] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/environment/path.dsv\n'}
+[1.593278] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/local_setup.bash\n'}
+[1.595921] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/local_setup.sh\n'}
+[1.598037] (my_robot_sensors) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[1.601188] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/local_setup.zsh\n'}
+[1.603422] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/local_setup.dsv\n'}
+[1.605611] (my_robot_communication) StdoutLine: {'line': b'-- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.dsv\n'}
+[1.608442] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/lib/my_robot_sensors/imu_node\n'}
+[1.610684] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/lib/my_robot_sensors/uart_node\n'}
+[1.613099] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/ament_index/resource_index/package_run_dependencies/my_robot_sensors\n'}
+[1.614992] (-) TimerEvent: {}
+[1.616059] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/ament_index/resource_index/parent_prefix_path/my_robot_sensors\n'}
+[1.619660] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/environment/ament_prefix_path.sh\n'}
+[1.622555] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/environment/ament_prefix_path.dsv\n'}
+[1.626481] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/environment/path.sh\n'}
+[1.629385] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/environment/path.dsv\n'}
+[1.632587] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/local_setup.bash\n'}
+[1.650707] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/local_setup.sh\n'}
+[1.653747] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/local_setup.zsh\n'}
+[1.660811] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/local_setup.dsv\n'}
+[1.661763] (my_robot_sensors) StdoutLine: {'line': b'-- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/package.dsv\n'}
+[1.662652] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/ament_index/resource_index/packages/my_robot_communication\n'}
+[1.664318] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/cmake/my_robot_communicationConfig.cmake\n'}
+[1.665166] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/cmake/my_robot_communicationConfig-version.cmake\n'}
+[1.665867] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.xml\n'}
+[1.666526] (my_robot_communication) CommandEnded: {'returncode': 0}
+[1.668049] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/ament_index/resource_index/packages/my_robot_sensors\n'}
+[1.668801] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/cmake/my_robot_sensorsConfig.cmake\n'}
+[1.669462] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/cmake/my_robot_sensorsConfig-version.cmake\n'}
+[1.670247] (my_robot_sensors) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_sensors/share/my_robot_sensors/package.xml\n'}
+[1.715840] (-) TimerEvent: {}
+[1.757688] (my_robot_communication) JobEnded: {'identifier': 'my_robot_communication', 'rc': 0}
+[1.762825] (my_robot_sensors) CommandEnded: {'returncode': 0}
+[1.816343] (-) TimerEvent: {}
+[1.862604] (my_robot_sensors) JobEnded: {'identifier': 'my_robot_sensors', 'rc': 0}
+[1.916533] (-) TimerEvent: {}
+[2.017213] (-) TimerEvent: {}
+[2.117971] (-) TimerEvent: {}
+[2.218667] (-) TimerEvent: {}
+[2.319422] (-) TimerEvent: {}
+[2.420167] (-) TimerEvent: {}
+[2.520916] (-) TimerEvent: {}
+[2.621753] (-) TimerEvent: {}
+[2.722482] (-) TimerEvent: {}
+[2.823296] (-) TimerEvent: {}
+[2.924143] (-) TimerEvent: {}
+[3.025641] (-) TimerEvent: {}
+[3.127326] (-) TimerEvent: {}
+[3.149166] (robot_bringup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/robot_bringup', 'build', '--build-base', '/home/hodanbao/auto_nav_ws/build/robot_bringup/build', 'install', '--record', '/home/hodanbao/auto_nav_ws/build/robot_bringup/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/hodanbao/auto_nav_ws/src/robot_bringup', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'hodanbao', 'SSH_CLIENT': '192.168.2.77 62723 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'BROWSER': '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/helpers/browser.sh', 'MOTD_SHOWN': 'pam', 'HOME': '/home/hodanbao', 'TERM_PROGRAM_VERSION': '1.124.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-c22ef996-914d-4b52-9d7b-9cfcb26c06a5.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/node', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'COLCON_PREFIX_PATH': '/home/hodanbao/auto_nav_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'hodanbao', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '3', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-3e84f5a4fc.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/hodanbao/auto_nav_ws/install/robot_bringup:/home/hodanbao/auto_nav_ws/install/my_robot_sensors:/home/hodanbao/auto_nav_ws/install/my_robot_controller:/home/hodanbao/auto_nav_ws/install/my_robot_communication:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/hodanbao/auto_nav_ws/build/robot_bringup', 'LC_ALL': 'en_US.UTF-8', 'COPILOT_DEBUG_NONCE': '8be1466d5223dfd63c9ecc60109e225c', 'SSH_CONNECTION': '192.168.2.77 62723 192.168.2.93 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/hodanbao/auto_nav_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/hodanbao/auto_nav_ws/install/my_robot_sensors:/home/hodanbao/auto_nav_ws/install/my_robot_controller:/home/hodanbao/auto_nav_ws/install/my_robot_communication'}, 'shell': False}
+[3.227479] (-) TimerEvent: {}
+[3.328297] (-) TimerEvent: {}
+[3.429174] (-) TimerEvent: {}
+[3.530001] (-) TimerEvent: {}
+[3.630721] (-) TimerEvent: {}
+[3.731543] (-) TimerEvent: {}
+[3.832450] (-) TimerEvent: {}
+[3.933280] (-) TimerEvent: {}
+[4.034200] (-) TimerEvent: {}
+[4.135048] (-) TimerEvent: {}
+[4.236140] (-) TimerEvent: {}
+[4.272270] (robot_bringup) StdoutLine: {'line': b'running egg_info\n'}
+[4.275604] (robot_bringup) StdoutLine: {'line': b'writing ../../build/robot_bringup/robot_bringup.egg-info/PKG-INFO\n'}
+[4.277517] (robot_bringup) StdoutLine: {'line': b'writing dependency_links to ../../build/robot_bringup/robot_bringup.egg-info/dependency_links.txt\n'}
+[4.278664] (robot_bringup) StdoutLine: {'line': b'writing entry points to ../../build/robot_bringup/robot_bringup.egg-info/entry_points.txt\n'}
+[4.280096] (robot_bringup) StdoutLine: {'line': b'writing requirements to ../../build/robot_bringup/robot_bringup.egg-info/requires.txt\n'}
+[4.281018] (robot_bringup) StdoutLine: {'line': b'writing top-level names to ../../build/robot_bringup/robot_bringup.egg-info/top_level.txt\n'}
+[4.289543] (robot_bringup) StdoutLine: {'line': b"reading manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'\n"}
+[4.293786] (robot_bringup) StdoutLine: {'line': b"writing manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'\n"}
+[4.294655] (robot_bringup) StdoutLine: {'line': b'running build\n'}
+[4.295296] (robot_bringup) StdoutLine: {'line': b'running build_py\n'}
+[4.296262] (robot_bringup) StdoutLine: {'line': b'running install\n'}
+[4.298095] (robot_bringup) StdoutLine: {'line': b'running install_lib\n'}
+[4.304816] (robot_bringup) StdoutLine: {'line': b'running install_data\n'}
+[4.305729] (robot_bringup) StdoutLine: {'line': b'running install_egg_info\n'}
+[4.314559] (robot_bringup) StdoutLine: {'line': b"removing '/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages/robot_bringup-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[4.316694] (robot_bringup) StdoutLine: {'line': b'Copying ../../build/robot_bringup/robot_bringup.egg-info to /home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages/robot_bringup-0.0.0-py3.10.egg-info\n'}
+[4.324219] (robot_bringup) StdoutLine: {'line': b'running install_scripts\n'}
+[4.336328] (-) TimerEvent: {}
+[4.415126] (robot_bringup) StdoutLine: {'line': b"writing list of installed files to '/home/hodanbao/auto_nav_ws/build/robot_bringup/install.log'\n"}
+[4.436577] (-) TimerEvent: {}
+[4.537895] (-) TimerEvent: {}
+[4.556700] (robot_bringup) CommandEnded: {'returncode': 0}
+[4.599529] (robot_bringup) JobEnded: {'identifier': 'robot_bringup', 'rc': 0}
+[4.638100] (-) TimerEvent: {}
+[4.738886] (-) TimerEvent: {}
+[4.839694] (-) TimerEvent: {}
+[4.940479] (-) TimerEvent: {}
+[5.041298] (-) TimerEvent: {}
+[5.142124] (-) TimerEvent: {}
+[5.242865] (-) TimerEvent: {}
+[5.343733] (-) TimerEvent: {}
+[5.444636] (-) TimerEvent: {}
+[5.545452] (-) TimerEvent: {}
+[5.646249] (-) TimerEvent: {}
+[5.747056] (-) TimerEvent: {}
+[5.847869] (-) TimerEvent: {}
+[5.948645] (-) TimerEvent: {}
+[6.049563] (-) TimerEvent: {}
+[6.150355] (-) TimerEvent: {}
+[6.251191] (-) TimerEvent: {}
+[6.352060] (-) TimerEvent: {}
+[6.452859] (-) TimerEvent: {}
+[6.553675] (-) TimerEvent: {}
+[6.654491] (-) TimerEvent: {}
+[6.755401] (-) TimerEvent: {}
+[6.856214] (-) TimerEvent: {}
+[6.957020] (-) TimerEvent: {}
+[7.057936] (-) TimerEvent: {}
+[7.158784] (-) TimerEvent: {}
+[7.259641] (-) TimerEvent: {}
+[7.360489] (-) TimerEvent: {}
+[7.461300] (-) TimerEvent: {}
+[7.562129] (-) TimerEvent: {}
+[7.662902] (-) TimerEvent: {}
+[7.763732] (-) TimerEvent: {}
+[7.864569] (-) TimerEvent: {}
+[7.965399] (-) TimerEvent: {}
+[8.066212] (-) TimerEvent: {}
+[8.167064] (-) TimerEvent: {}
+[8.267933] (-) TimerEvent: {}
+[8.368739] (-) TimerEvent: {}
+[8.469534] (-) TimerEvent: {}
+[8.570300] (-) TimerEvent: {}
+[8.671091] (-) TimerEvent: {}
+[8.772050] (-) TimerEvent: {}
+[8.872899] (-) TimerEvent: {}
+[8.973699] (-) TimerEvent: {}
+[9.074484] (-) TimerEvent: {}
+[9.175296] (-) TimerEvent: {}
+[9.276117] (-) TimerEvent: {}
+[9.376905] (-) TimerEvent: {}
+[9.477718] (-) TimerEvent: {}
+[9.578528] (-) TimerEvent: {}
+[9.679422] (-) TimerEvent: {}
+[9.780238] (-) TimerEvent: {}
+[9.881186] (-) TimerEvent: {}
+[9.982044] (-) TimerEvent: {}
+[10.082867] (-) TimerEvent: {}
+[10.183709] (-) TimerEvent: {}
+[10.284498] (-) TimerEvent: {}
+[10.385325] (-) TimerEvent: {}
+[10.486222] (-) TimerEvent: {}
+[10.587045] (-) TimerEvent: {}
+[10.687905] (-) TimerEvent: {}
+[10.788938] (-) TimerEvent: {}
+[10.890301] (-) TimerEvent: {}
+[10.991095] (-) TimerEvent: {}
+[11.092018] (-) TimerEvent: {}
+[11.192852] (-) TimerEvent: {}
+[11.293723] (-) TimerEvent: {}
+[11.394607] (-) TimerEvent: {}
+[11.495461] (-) TimerEvent: {}
+[11.596254] (-) TimerEvent: {}
+[11.697041] (-) TimerEvent: {}
+[11.797901] (-) TimerEvent: {}
+[11.898726] (-) TimerEvent: {}
+[11.999715] (-) TimerEvent: {}
+[12.100505] (-) TimerEvent: {}
+[12.201296] (-) TimerEvent: {}
+[12.302097] (-) TimerEvent: {}
+[12.402949] (-) TimerEvent: {}
+[12.503781] (-) TimerEvent: {}
+[12.604590] (-) TimerEvent: {}
+[12.705376] (-) TimerEvent: {}
+[12.806217] (-) TimerEvent: {}
+[12.907125] (-) TimerEvent: {}
+[13.008157] (-) TimerEvent: {}
+[13.108971] (-) TimerEvent: {}
+[13.209792] (-) TimerEvent: {}
+[13.310656] (-) TimerEvent: {}
+[13.411493] (-) TimerEvent: {}
+[13.512267] (-) TimerEvent: {}
+[13.613092] (-) TimerEvent: {}
+[13.713885] (-) TimerEvent: {}
+[13.814665] (-) TimerEvent: {}
+[13.915536] (-) TimerEvent: {}
+[14.016450] (-) TimerEvent: {}
+[14.117302] (-) TimerEvent: {}
+[14.218140] (-) TimerEvent: {}
+[14.318971] (-) TimerEvent: {}
+[14.419789] (-) TimerEvent: {}
+[14.520559] (-) TimerEvent: {}
+[14.621352] (-) TimerEvent: {}
+[14.722149] (-) TimerEvent: {}
+[14.822948] (-) TimerEvent: {}
+[14.923762] (-) TimerEvent: {}
+[15.024573] (-) TimerEvent: {}
+[15.125372] (-) TimerEvent: {}
+[15.226207] (-) TimerEvent: {}
+[15.327003] (-) TimerEvent: {}
+[15.427855] (-) TimerEvent: {}
+[15.528657] (-) TimerEvent: {}
+[15.629455] (-) TimerEvent: {}
+[15.730297] (-) TimerEvent: {}
+[15.831119] (-) TimerEvent: {}
+[15.931952] (-) TimerEvent: {}
+[16.032762] (-) TimerEvent: {}
+[16.133619] (-) TimerEvent: {}
+[16.234465] (-) TimerEvent: {}
+[16.335265] (-) TimerEvent: {}
+[16.436164] (-) TimerEvent: {}
+[16.536967] (-) TimerEvent: {}
+[16.637797] (-) TimerEvent: {}
+[16.738591] (-) TimerEvent: {}
+[16.839439] (-) TimerEvent: {}
+[16.940213] (-) TimerEvent: {}
+[17.041016] (-) TimerEvent: {}
+[17.141846] (-) TimerEvent: {}
+[17.242654] (-) TimerEvent: {}
+[17.343515] (-) TimerEvent: {}
+[17.444347] (-) TimerEvent: {}
+[17.545148] (-) TimerEvent: {}
+[17.645952] (-) TimerEvent: {}
+[17.746761] (-) TimerEvent: {}
+[17.847635] (-) TimerEvent: {}
+[17.948552] (-) TimerEvent: {}
+[18.049382] (-) TimerEvent: {}
+[18.150252] (-) TimerEvent: {}
+[18.251100] (-) TimerEvent: {}
+[18.352000] (-) TimerEvent: {}
+[18.452830] (-) TimerEvent: {}
+[18.553669] (-) TimerEvent: {}
+[18.654482] (-) TimerEvent: {}
+[18.755308] (-) TimerEvent: {}
+[18.856151] (-) TimerEvent: {}
+[18.957015] (-) TimerEvent: {}
+[19.057907] (-) TimerEvent: {}
+[19.158802] (-) TimerEvent: {}
+[19.259629] (-) TimerEvent: {}
+[19.360409] (-) TimerEvent: {}
+[19.461231] (-) TimerEvent: {}
+[19.562073] (-) TimerEvent: {}
+[19.662860] (-) TimerEvent: {}
+[19.763683] (-) TimerEvent: {}
+[19.864530] (-) TimerEvent: {}
+[19.965374] (-) TimerEvent: {}
+[20.066169] (-) TimerEvent: {}
+[20.167006] (-) TimerEvent: {}
+[20.267868] (-) TimerEvent: {}
+[20.368692] (-) TimerEvent: {}
+[20.469493] (-) TimerEvent: {}
+[20.570316] (-) TimerEvent: {}
+[20.671137] (-) TimerEvent: {}
+[20.772006] (-) TimerEvent: {}
+[20.872811] (-) TimerEvent: {}
+[20.973623] (-) TimerEvent: {}
+[21.074408] (-) TimerEvent: {}
+[21.175190] (-) TimerEvent: {}
+[21.276022] (-) TimerEvent: {}
+[21.376788] (-) TimerEvent: {}
+[21.477557] (-) TimerEvent: {}
+[21.578389] (-) TimerEvent: {}
+[21.679173] (-) TimerEvent: {}
+[21.780009] (-) TimerEvent: {}
+[21.880800] (-) TimerEvent: {}
+[21.981617] (-) TimerEvent: {}
+[22.082509] (-) TimerEvent: {}
+[22.183327] (-) TimerEvent: {}
+[22.284153] (-) TimerEvent: {}
+[22.384954] (-) TimerEvent: {}
+[22.485755] (-) TimerEvent: {}
+[22.586538] (-) TimerEvent: {}
+[22.687398] (-) TimerEvent: {}
+[22.788195] (-) TimerEvent: {}
+[22.889033] (-) TimerEvent: {}
+[22.990793] (-) TimerEvent: {}
+[23.091598] (-) TimerEvent: {}
+[23.192391] (-) TimerEvent: {}
+[23.293194] (-) TimerEvent: {}
+[23.393996] (-) TimerEvent: {}
+[23.494840] (-) TimerEvent: {}
+[23.595677] (-) TimerEvent: {}
+[23.696497] (-) TimerEvent: {}
+[23.797292] (-) TimerEvent: {}
+[23.898077] (-) TimerEvent: {}
+[23.998903] (-) TimerEvent: {}
+[24.099737] (-) TimerEvent: {}
+[24.200516] (-) TimerEvent: {}
+[24.301303] (-) TimerEvent: {}
+[24.402140] (-) TimerEvent: {}
+[24.502961] (-) TimerEvent: {}
+[24.603781] (-) TimerEvent: {}
+[24.704570] (-) TimerEvent: {}
+[24.806099] (-) TimerEvent: {}
+[24.907255] (-) TimerEvent: {}
+[25.008075] (-) TimerEvent: {}
+[25.108939] (-) TimerEvent: {}
+[25.209739] (-) TimerEvent: {}
+[25.310625] (-) TimerEvent: {}
+[25.411463] (-) TimerEvent: {}
+[25.512232] (-) TimerEvent: {}
+[25.612974] (-) TimerEvent: {}
+[25.713729] (-) TimerEvent: {}
+[25.814438] (-) TimerEvent: {}
+[25.915188] (-) TimerEvent: {}
+[26.015955] (-) TimerEvent: {}
+[26.116670] (-) TimerEvent: {}
+[26.217386] (-) TimerEvent: {}
+[26.318149] (-) TimerEvent: {}
+[26.418944] (-) TimerEvent: {}
+[26.519800] (-) TimerEvent: {}
+[26.620658] (-) TimerEvent: {}
+[26.721680] (-) TimerEvent: {}
+[26.822581] (-) TimerEvent: {}
+[26.923552] (-) TimerEvent: {}
+[27.024464] (-) TimerEvent: {}
+[27.125291] (-) TimerEvent: {}
+[27.226150] (-) TimerEvent: {}
+[27.327015] (-) TimerEvent: {}
+[27.427896] (-) TimerEvent: {}
+[27.528774] (-) TimerEvent: {}
+[27.629627] (-) TimerEvent: {}
+[27.730444] (-) TimerEvent: {}
+[27.831313] (-) TimerEvent: {}
+[27.932934] (-) TimerEvent: {}
+[28.034064] (-) TimerEvent: {}
+[28.134925] (-) TimerEvent: {}
+[28.235867] (-) TimerEvent: {}
+[28.336673] (-) TimerEvent: {}
+[28.437487] (-) TimerEvent: {}
+[28.538304] (-) TimerEvent: {}
+[28.639141] (-) TimerEvent: {}
+[28.739967] (-) TimerEvent: {}
+[28.840777] (-) TimerEvent: {}
+[28.941591] (-) TimerEvent: {}
+[29.042428] (-) TimerEvent: {}
+[29.143256] (-) TimerEvent: {}
+[29.244134] (-) TimerEvent: {}
+[29.344994] (-) TimerEvent: {}
+[29.445882] (-) TimerEvent: {}
+[29.546707] (-) TimerEvent: {}
+[29.647645] (-) TimerEvent: {}
+[29.748635] (-) TimerEvent: {}
+[29.849499] (-) TimerEvent: {}
+[29.950350] (-) TimerEvent: {}
+[30.051198] (-) TimerEvent: {}
+[30.152260] (-) TimerEvent: {}
+[30.253595] (-) TimerEvent: {}
+[30.354386] (-) TimerEvent: {}
+[30.455171] (-) TimerEvent: {}
+[30.556089] (-) TimerEvent: {}
+[30.657132] (-) TimerEvent: {}
+[30.758266] (-) TimerEvent: {}
+[30.859757] (-) TimerEvent: {}
+[30.960798] (-) TimerEvent: {}
+[31.061863] (-) TimerEvent: {}
+[31.162645] (-) TimerEvent: {}
+[31.263524] (-) TimerEvent: {}
+[31.364317] (-) TimerEvent: {}
+[31.465134] (-) TimerEvent: {}
+[31.566041] (-) TimerEvent: {}
+[31.666877] (-) TimerEvent: {}
+[31.767706] (-) TimerEvent: {}
+[31.868506] (-) TimerEvent: {}
+[31.969324] (-) TimerEvent: {}
+[32.070248] (-) TimerEvent: {}
+[32.171070] (-) TimerEvent: {}
+[32.271924] (-) TimerEvent: {}
+[32.372762] (-) TimerEvent: {}
+[32.473567] (-) TimerEvent: {}
+[32.574385] (-) TimerEvent: {}
+[32.675227] (-) TimerEvent: {}
+[32.775995] (-) TimerEvent: {}
+[32.876800] (-) TimerEvent: {}
+[32.977690] (-) TimerEvent: {}
+[33.078499] (-) TimerEvent: {}
+[33.179375] (-) TimerEvent: {}
+[33.280145] (-) TimerEvent: {}
+[33.380971] (-) TimerEvent: {}
+[33.481814] (-) TimerEvent: {}
+[33.582696] (-) TimerEvent: {}
+[33.683525] (-) TimerEvent: {}
+[33.784287] (-) TimerEvent: {}
+[33.885140] (-) TimerEvent: {}
+[33.985964] (-) TimerEvent: {}
+[34.086728] (-) TimerEvent: {}
+[34.187539] (-) TimerEvent: {}
+[34.288298] (-) TimerEvent: {}
+[34.389128] (-) TimerEvent: {}
+[34.489883] (-) TimerEvent: {}
+[34.590789] (-) TimerEvent: {}
+[34.691565] (-) TimerEvent: {}
+[34.792323] (-) TimerEvent: {}
+[34.893104] (-) TimerEvent: {}
+[34.993933] (-) TimerEvent: {}
+[35.094688] (-) TimerEvent: {}
+[35.195504] (-) TimerEvent: {}
+[35.296284] (-) TimerEvent: {}
+[35.397043] (-) TimerEvent: {}
+[35.497866] (-) TimerEvent: {}
+[35.598647] (-) TimerEvent: {}
+[35.699520] (-) TimerEvent: {}
+[35.800329] (-) TimerEvent: {}
+[35.901208] (-) TimerEvent: {}
+[36.001969] (-) TimerEvent: {}
+[36.102759] (-) TimerEvent: {}
+[36.203553] (-) TimerEvent: {}
+[36.304374] (-) TimerEvent: {}
+[36.405178] (-) TimerEvent: {}
+[36.505988] (-) TimerEvent: {}
+[36.606828] (-) TimerEvent: {}
+[36.707646] (-) TimerEvent: {}
+[36.808440] (-) TimerEvent: {}
+[36.909233] (-) TimerEvent: {}
+[37.010051] (-) TimerEvent: {}
+[37.110844] (-) TimerEvent: {}
+[37.211678] (-) TimerEvent: {}
+[37.312487] (-) TimerEvent: {}
+[37.413274] (-) TimerEvent: {}
+[37.514076] (-) TimerEvent: {}
+[37.614886] (-) TimerEvent: {}
+[37.715668] (-) TimerEvent: {}
+[37.816526] (-) TimerEvent: {}
+[37.917467] (-) TimerEvent: {}
+[38.018262] (-) TimerEvent: {}
+[38.119256] (-) TimerEvent: {}
+[38.220064] (-) TimerEvent: {}
+[38.320853] (-) TimerEvent: {}
+[38.421706] (-) TimerEvent: {}
+[38.522514] (-) TimerEvent: {}
+[38.623383] (-) TimerEvent: {}
+[38.724169] (-) TimerEvent: {}
+[38.824962] (-) TimerEvent: {}
+[38.925854] (-) TimerEvent: {}
+[39.026785] (-) TimerEvent: {}
+[39.127604] (-) TimerEvent: {}
+[39.228418] (-) TimerEvent: {}
+[39.329186] (-) TimerEvent: {}
+[39.429952] (-) TimerEvent: {}
+[39.530731] (-) TimerEvent: {}
+[39.631533] (-) TimerEvent: {}
+[39.732312] (-) TimerEvent: {}
+[39.833122] (-) TimerEvent: {}
+[39.933911] (-) TimerEvent: {}
+[40.034714] (-) TimerEvent: {}
+[40.135515] (-) TimerEvent: {}
+[40.236337] (-) TimerEvent: {}
+[40.337236] (-) TimerEvent: {}
+[40.438024] (-) TimerEvent: {}
+[40.538827] (-) TimerEvent: {}
+[40.639641] (-) TimerEvent: {}
+[40.740435] (-) TimerEvent: {}
+[40.841238] (-) TimerEvent: {}
+[40.942042] (-) TimerEvent: {}
+[41.042864] (-) TimerEvent: {}
+[41.143664] (-) TimerEvent: {}
+[41.244467] (-) TimerEvent: {}
+[41.345272] (-) TimerEvent: {}
+[41.446057] (-) TimerEvent: {}
+[41.546922] (-) TimerEvent: {}
+[41.647730] (-) TimerEvent: {}
+[41.748535] (-) TimerEvent: {}
+[41.849315] (-) TimerEvent: {}
+[41.950104] (-) TimerEvent: {}
+[42.050892] (-) TimerEvent: {}
+[42.151698] (-) TimerEvent: {}
+[42.252491] (-) TimerEvent: {}
+[42.353303] (-) TimerEvent: {}
+[42.454095] (-) TimerEvent: {}
+[42.554858] (-) TimerEvent: {}
+[42.655701] (-) TimerEvent: {}
+[42.756480] (-) TimerEvent: {}
+[42.857244] (-) TimerEvent: {}
+[42.958135] (-) TimerEvent: {}
+[43.058977] (-) TimerEvent: {}
+[43.159824] (-) TimerEvent: {}
+[43.260629] (-) TimerEvent: {}
+[43.361402] (-) TimerEvent: {}
+[43.462238] (-) TimerEvent: {}
+[43.563049] (-) TimerEvent: {}
+[43.663858] (-) TimerEvent: {}
+[43.764669] (-) TimerEvent: {}
+[43.865461] (-) TimerEvent: {}
+[43.966276] (-) TimerEvent: {}
+[44.067221] (-) TimerEvent: {}
+[44.168094] (-) TimerEvent: {}
+[44.268891] (-) TimerEvent: {}
+[44.369686] (-) TimerEvent: {}
+[44.470543] (-) TimerEvent: {}
+[44.571391] (-) TimerEvent: {}
+[44.672178] (-) TimerEvent: {}
+[44.772968] (-) TimerEvent: {}
+[44.873796] (-) TimerEvent: {}
+[44.974587] (-) TimerEvent: {}
+[45.075409] (-) TimerEvent: {}
+[45.176262] (-) TimerEvent: {}
+[45.277074] (-) TimerEvent: {}
+[45.377932] (-) TimerEvent: {}
+[45.478748] (-) TimerEvent: {}
+[45.579551] (-) TimerEvent: {}
+[45.680605] (-) TimerEvent: {}
+[45.781391] (-) TimerEvent: {}
+[45.882163] (-) TimerEvent: {}
+[45.982972] (-) TimerEvent: {}
+[46.083779] (-) TimerEvent: {}
+[46.184768] (-) TimerEvent: {}
+[46.285614] (-) TimerEvent: {}
+[46.386412] (-) TimerEvent: {}
+[46.487244] (-) TimerEvent: {}
+[46.588091] (-) TimerEvent: {}
+[46.688881] (-) TimerEvent: {}
+[46.789684] (-) TimerEvent: {}
+[46.890451] (-) TimerEvent: {}
+[46.991270] (-) TimerEvent: {}
+[47.092105] (-) TimerEvent: {}
+[47.192900] (-) TimerEvent: {}
+[47.293743] (-) TimerEvent: {}
+[47.394575] (-) TimerEvent: {}
+[47.495424] (-) TimerEvent: {}
+[47.596205] (-) TimerEvent: {}
+[47.696976] (-) TimerEvent: {}
+[47.797750] (-) TimerEvent: {}
+[47.898541] (-) TimerEvent: {}
+[47.999453] (-) TimerEvent: {}
+[48.100207] (-) TimerEvent: {}
+[48.201019] (-) TimerEvent: {}
+[48.301815] (-) TimerEvent: {}
+[48.402624] (-) TimerEvent: {}
+[48.503456] (-) TimerEvent: {}
+[48.604227] (-) TimerEvent: {}
+[48.705008] (-) TimerEvent: {}
+[48.805801] (-) TimerEvent: {}
+[48.906600] (-) TimerEvent: {}
+[49.007441] (-) TimerEvent: {}
+[49.108246] (-) TimerEvent: {}
+[49.209013] (-) TimerEvent: {}
+[49.309818] (-) TimerEvent: {}
+[49.410606] (-) TimerEvent: {}
+[49.511438] (-) TimerEvent: {}
+[49.612220] (-) TimerEvent: {}
+[49.713031] (-) TimerEvent: {}
+[49.813880] (-) TimerEvent: {}
+[49.914673] (-) TimerEvent: {}
+[50.015478] (-) TimerEvent: {}
+[50.116248] (-) TimerEvent: {}
+[50.217039] (-) TimerEvent: {}
+[50.317847] (-) TimerEvent: {}
+[50.418653] (-) TimerEvent: {}
+[50.519495] (-) TimerEvent: {}
+[50.620249] (-) TimerEvent: {}
+[50.721071] (-) TimerEvent: {}
+[50.821912] (-) TimerEvent: {}
+[50.922859] (-) TimerEvent: {}
+[51.023992] (-) TimerEvent: {}
+[51.124909] (-) TimerEvent: {}
+[51.225969] (-) TimerEvent: {}
+[51.327062] (-) TimerEvent: {}
+[51.427981] (-) TimerEvent: {}
+[51.529083] (-) TimerEvent: {}
+[51.630252] (-) TimerEvent: {}
+[51.731608] (-) TimerEvent: {}
+[51.832939] (-) TimerEvent: {}
+[51.934019] (-) TimerEvent: {}
+[52.034869] (-) TimerEvent: {}
+[52.135665] (-) TimerEvent: {}
+[52.236432] (-) TimerEvent: {}
+[52.337188] (-) TimerEvent: {}
+[52.437937] (-) TimerEvent: {}
+[52.538725] (-) TimerEvent: {}
+[52.639510] (-) TimerEvent: {}
+[52.740311] (-) TimerEvent: {}
+[52.841123] (-) TimerEvent: {}
+[52.941945] (-) TimerEvent: {}
+[53.042751] (-) TimerEvent: {}
+[53.143549] (-) TimerEvent: {}
+[53.244333] (-) TimerEvent: {}
+[53.345140] (-) TimerEvent: {}
+[53.445961] (-) TimerEvent: {}
+[53.546738] (-) TimerEvent: {}
+[53.647536] (-) TimerEvent: {}
+[53.748342] (-) TimerEvent: {}
+[53.849118] (-) TimerEvent: {}
+[53.949944] (-) TimerEvent: {}
+[54.051065] (-) TimerEvent: {}
+[54.151886] (-) TimerEvent: {}
+[54.252695] (-) TimerEvent: {}
+[54.353489] (-) TimerEvent: {}
+[54.454294] (-) TimerEvent: {}
+[54.555121] (-) TimerEvent: {}
+[54.655960] (-) TimerEvent: {}
+[54.756727] (-) TimerEvent: {}
+[54.857565] (-) TimerEvent: {}
+[54.958362] (-) TimerEvent: {}
+[55.059149] (-) TimerEvent: {}
+[55.159966] (-) TimerEvent: {}
+[55.260747] (-) TimerEvent: {}
+[55.361518] (-) TimerEvent: {}
+[55.462310] (-) TimerEvent: {}
+[55.563318] (-) TimerEvent: {}
+[55.665511] (-) TimerEvent: {}
+[55.767817] (-) TimerEvent: {}
+[55.868891] (-) TimerEvent: {}
+[55.969693] (-) TimerEvent: {}
+[56.070485] (-) TimerEvent: {}
+[56.171404] (-) TimerEvent: {}
+[56.272407] (-) TimerEvent: {}
+[56.373434] (-) TimerEvent: {}
+[56.474687] (-) TimerEvent: {}
+[56.576244] (-) TimerEvent: {}
+[56.677087] (-) TimerEvent: {}
+[56.777860] (-) TimerEvent: {}
+[56.878797] (-) TimerEvent: {}
+[56.979833] (-) TimerEvent: {}
+[56.993853] (my_robot_controller) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable robot_main_controller\x1b[0m\n'}
+[57.080012] (-) TimerEvent: {}
+[57.180933] (-) TimerEvent: {}
+[57.282392] (-) TimerEvent: {}
+[57.383309] (-) TimerEvent: {}
+[57.484303] (-) TimerEvent: {}
+[57.585418] (-) TimerEvent: {}
+[57.686493] (-) TimerEvent: {}
+[57.787741] (-) TimerEvent: {}
+[57.888841] (-) TimerEvent: {}
+[57.991415] (-) TimerEvent: {}
+[58.092709] (-) TimerEvent: {}
+[58.193862] (-) TimerEvent: {}
+[58.295288] (-) TimerEvent: {}
+[58.396829] (-) TimerEvent: {}
+[58.498047] (-) TimerEvent: {}
+[58.599606] (-) TimerEvent: {}
+[58.700749] (-) TimerEvent: {}
+[58.802217] (-) TimerEvent: {}
+[58.903166] (-) TimerEvent: {}
+[59.004197] (-) TimerEvent: {}
+[59.105907] (-) TimerEvent: {}
+[59.207603] (-) TimerEvent: {}
+[59.308928] (-) TimerEvent: {}
+[59.409879] (-) TimerEvent: {}
+[59.510824] (-) TimerEvent: {}
+[59.611634] (-) TimerEvent: {}
+[59.712441] (-) TimerEvent: {}
+[59.813871] (-) TimerEvent: {}
+[59.914569] (-) TimerEvent: {}
+[60.015252] (-) TimerEvent: {}
+[60.115949] (-) TimerEvent: {}
+[60.216717] (-) TimerEvent: {}
+[60.317897] (-) TimerEvent: {}
+[60.418583] (-) TimerEvent: {}
+[60.519299] (-) TimerEvent: {}
+[60.620212] (-) TimerEvent: {}
+[60.721027] (-) TimerEvent: {}
+[60.828312] (-) TimerEvent: {}
+[60.928959] (-) TimerEvent: {}
+[61.029931] (-) TimerEvent: {}
+[61.131935] (-) TimerEvent: {}
+[61.144210] (my_robot_controller) StdoutLine: {'line': b'[100%] Built target robot_main_controller\n'}
+[61.181230] (my_robot_controller) CommandEnded: {'returncode': 0}
+[61.183409] (my_robot_controller) JobProgress: {'identifier': 'my_robot_controller', 'progress': 'install'}
+[61.187491] (my_robot_controller) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hodanbao/auto_nav_ws/build/my_robot_controller'], 'cwd': '/home/hodanbao/auto_nav_ws/build/my_robot_controller', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'hodanbao'), ('SSH_CLIENT', '192.168.2.77 62723 22'), ('XDG_SESSION_TYPE', 'tty'), ('GIT_ASKPASS', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hodanbao'), ('TERM_PROGRAM_VERSION', '1.124.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-c22ef996-914d-4b52-9d7b-9cfcb26c06a5.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hodanbao'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '3'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/hodanbao/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/hodanbao/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e84f5a4fc.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install/robot_bringup:/home/hodanbao/auto_nav_ws/install/my_robot_sensors:/home/hodanbao/auto_nav_ws/install/my_robot_controller:/home/hodanbao/auto_nav_ws/install/my_robot_communication:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/hodanbao/auto_nav_ws/build/my_robot_controller'), ('LC_ALL', 'en_US.UTF-8'), ('COPILOT_DEBUG_NONCE', '8be1466d5223dfd63c9ecc60109e225c'), ('SSH_CONNECTION', '192.168.2.77 62723 192.168.2.93 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/hodanbao/auto_nav_ws/install/my_robot_sensors:/home/hodanbao/auto_nav_ws/install/my_robot_controller:/home/hodanbao/auto_nav_ws/install/my_robot_communication:/home/hodanbao/auto_nav_ws/install/robot_bringup:/opt/ros/humble')]), 'shell': False}
+[61.218205] (my_robot_controller) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[61.219884] (my_robot_controller) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[61.221391] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/lib/my_robot_controller/ekf_fusion_node\n'}
+[61.222245] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/lib/my_robot_controller/robot_main_controller\n'}
+[61.223498] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/ament_index/resource_index/package_run_dependencies/my_robot_controller\n'}
+[61.224640] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/ament_index/resource_index/parent_prefix_path/my_robot_controller\n'}
+[61.225642] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/environment/ament_prefix_path.sh\n'}
+[61.226550] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/environment/ament_prefix_path.dsv\n'}
+[61.227594] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/environment/path.sh\n'}
+[61.228512] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/environment/path.dsv\n'}
+[61.229431] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/local_setup.bash\n'}
+[61.230314] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/local_setup.sh\n'}
+[61.231191] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/local_setup.zsh\n'}
+[61.232024] (-) TimerEvent: {}
+[61.233207] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/local_setup.dsv\n'}
+[61.233838] (my_robot_controller) StdoutLine: {'line': b'-- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/package.dsv\n'}
+[61.264549] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/ament_index/resource_index/packages/my_robot_controller\n'}
+[61.265400] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/cmake/my_robot_controllerConfig.cmake\n'}
+[61.266192] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/cmake/my_robot_controllerConfig-version.cmake\n'}
+[61.267085] (my_robot_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/package.xml\n'}
+[61.272420] (my_robot_controller) CommandEnded: {'returncode': 0}
+[61.332194] (-) TimerEvent: {}
+[61.339613] (my_robot_controller) JobEnded: {'identifier': 'my_robot_controller', 'rc': 0}
+[61.343281] (-) EventReactorShutdown: {}

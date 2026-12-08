@@ -1,0 +1,4 @@
+[0.121s] Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_controller -- -j4 -l4
+[0.736s] [35m[1mConsolidate compiler generated dependencies of target robot_main_controller[0m
+[1.105s] [ 25%] [32mBuilding CXX object CMakeFiles/robot_main_controller.dir/src/robot_controller.cpp.o[0m
+[1.223s] [ 75%] Built target ekf_fusion_node

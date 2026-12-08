@@ -1,0 +1,74 @@
+[0.000000] (-) TimerEvent: {}
+[0.000342] (-) JobUnselected: {'identifier': 'my_robot_communication'}
+[0.000584] (-) JobUnselected: {'identifier': 'my_robot_controller'}
+[0.000938] (-) JobUnselected: {'identifier': 'my_robot_sensors'}
+[0.001190] (-) JobUnselected: {'identifier': 'my_robot_vision'}
+[0.001343] (robot_bringup) JobQueued: {'identifier': 'robot_bringup', 'dependencies': OrderedDict()}
+[0.001477] (robot_bringup) JobStarted: {'identifier': 'robot_bringup'}
+[0.094683] (-) TimerEvent: {}
+[0.195117] (-) TimerEvent: {}
+[0.295525] (-) TimerEvent: {}
+[0.395871] (-) TimerEvent: {}
+[0.496270] (-) TimerEvent: {}
+[0.596603] (-) TimerEvent: {}
+[0.696940] (-) TimerEvent: {}
+[0.797315] (-) TimerEvent: {}
+[0.897660] (-) TimerEvent: {}
+[0.998015] (-) TimerEvent: {}
+[1.099066] (-) TimerEvent: {}
+[1.200363] (-) TimerEvent: {}
+[1.300851] (-) TimerEvent: {}
+[1.401357] (-) TimerEvent: {}
+[1.501766] (-) TimerEvent: {}
+[1.602127] (-) TimerEvent: {}
+[1.702473] (-) TimerEvent: {}
+[1.802810] (-) TimerEvent: {}
+[1.903160] (-) TimerEvent: {}
+[2.003514] (-) TimerEvent: {}
+[2.103877] (-) TimerEvent: {}
+[2.204249] (-) TimerEvent: {}
+[2.304609] (-) TimerEvent: {}
+[2.405104] (-) TimerEvent: {}
+[2.505557] (-) TimerEvent: {}
+[2.605958] (-) TimerEvent: {}
+[2.706409] (-) TimerEvent: {}
+[2.806807] (-) TimerEvent: {}
+[2.907166] (-) TimerEvent: {}
+[3.007535] (-) TimerEvent: {}
+[3.107958] (-) TimerEvent: {}
+[3.175357] (robot_bringup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/robot_bringup', 'build', '--build-base', '/home/hodanbao/auto_nav_ws/build/robot_bringup/build', 'install', '--record', '/home/hodanbao/auto_nav_ws/build/robot_bringup/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/hodanbao/auto_nav_ws/src/robot_bringup', 'env': {'USER': 'hodanbao', 'SSH_CLIENT': '192.168.2.117 58944 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/hodanbao', 'OLDPWD': '/home/hodanbao', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'humble', 'LOGNAME': 'hodanbao', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'XDG_SESSION_ID': '23', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'PWD': '/home/hodanbao/auto_nav_ws/build/robot_bringup', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.2.117 58944 192.168.2.93 22', 'PYTHONPATH': '/home/hodanbao/auto_nav_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1'}, 'shell': False}
+[3.208150] (-) TimerEvent: {}
+[3.308508] (-) TimerEvent: {}
+[3.408877] (-) TimerEvent: {}
+[3.509251] (-) TimerEvent: {}
+[3.609588] (-) TimerEvent: {}
+[3.709925] (-) TimerEvent: {}
+[3.810255] (-) TimerEvent: {}
+[3.910605] (-) TimerEvent: {}
+[4.010963] (-) TimerEvent: {}
+[4.111295] (-) TimerEvent: {}
+[4.154288] (robot_bringup) StdoutLine: {'line': b'running egg_info\n'}
+[4.157047] (robot_bringup) StdoutLine: {'line': b'writing ../../build/robot_bringup/robot_bringup.egg-info/PKG-INFO\n'}
+[4.158232] (robot_bringup) StdoutLine: {'line': b'writing dependency_links to ../../build/robot_bringup/robot_bringup.egg-info/dependency_links.txt\n'}
+[4.159047] (robot_bringup) StdoutLine: {'line': b'writing entry points to ../../build/robot_bringup/robot_bringup.egg-info/entry_points.txt\n'}
+[4.159819] (robot_bringup) StdoutLine: {'line': b'writing requirements to ../../build/robot_bringup/robot_bringup.egg-info/requires.txt\n'}
+[4.160756] (robot_bringup) StdoutLine: {'line': b'writing top-level names to ../../build/robot_bringup/robot_bringup.egg-info/top_level.txt\n'}
+[4.168634] (robot_bringup) StdoutLine: {'line': b"reading manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'\n"}
+[4.174684] (robot_bringup) StdoutLine: {'line': b"writing manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'\n"}
+[4.175755] (robot_bringup) StdoutLine: {'line': b'running build\n'}
+[4.176141] (robot_bringup) StdoutLine: {'line': b'running build_py\n'}
+[4.176876] (robot_bringup) StdoutLine: {'line': b'running install\n'}
+[4.178103] (robot_bringup) StdoutLine: {'line': b'running install_lib\n'}
+[4.184223] (robot_bringup) StdoutLine: {'line': b'running install_data\n'}
+[4.185145] (robot_bringup) StdoutLine: {'line': b'copying launch/robot_launch.py -> /home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup/launch\n'}
+[4.185985] (robot_bringup) StdoutLine: {'line': b'running install_egg_info\n'}
+[4.193375] (robot_bringup) StdoutLine: {'line': b"removing '/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages/robot_bringup-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[4.194995] (robot_bringup) StdoutLine: {'line': b'Copying ../../build/robot_bringup/robot_bringup.egg-info to /home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages/robot_bringup-0.0.0-py3.10.egg-info\n'}
+[4.202933] (robot_bringup) StdoutLine: {'line': b'running install_scripts\n'}
+[4.211469] (-) TimerEvent: {}
+[4.284670] (robot_bringup) StdoutLine: {'line': b"writing list of installed files to '/home/hodanbao/auto_nav_ws/build/robot_bringup/install.log'\n"}
+[4.311802] (-) TimerEvent: {}
+[4.403006] (robot_bringup) CommandEnded: {'returncode': 0}
+[4.411881] (-) TimerEvent: {}
+[4.453358] (robot_bringup) JobEnded: {'identifier': 'robot_bringup', 'rc': 0}
+[4.455554] (-) EventReactorShutdown: {}

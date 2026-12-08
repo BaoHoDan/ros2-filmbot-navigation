@@ -1,0 +1,25 @@
+[4.341s] Invoking command in '/home/hodanbao/auto_nav_ws/build/robot_bringup': PYTHONPATH=/home/hodanbao/auto_nav_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/hodanbao/auto_nav_ws/build/robot_bringup/build --no-deps symlink_data
+[5.716s] running develop
+[6.775s] running egg_info
+[6.776s] creating robot_bringup.egg-info
+[6.781s] writing robot_bringup.egg-info/PKG-INFO
+[6.785s] writing dependency_links to robot_bringup.egg-info/dependency_links.txt
+[6.787s] writing entry points to robot_bringup.egg-info/entry_points.txt
+[6.791s] writing requirements to robot_bringup.egg-info/requires.txt
+[6.793s] writing top-level names to robot_bringup.egg-info/top_level.txt
+[6.797s] writing manifest file 'robot_bringup.egg-info/SOURCES.txt'
+[6.815s] reading manifest file 'robot_bringup.egg-info/SOURCES.txt'
+[6.827s] writing manifest file 'robot_bringup.egg-info/SOURCES.txt'
+[6.836s] running build_ext
+[6.837s] Creating /home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages/robot-bringup.egg-link (link to .)
+[6.843s] 
+[6.845s] Installed /home/hodanbao/auto_nav_ws/build/robot_bringup
+[6.847s] running symlink_data
+[6.850s] creating /home/hodanbao/auto_nav_ws/install/robot_bringup/share/ament_index
+[6.853s] creating /home/hodanbao/auto_nav_ws/install/robot_bringup/share/ament_index/resource_index
+[6.859s] creating /home/hodanbao/auto_nav_ws/install/robot_bringup/share/ament_index/resource_index/packages
+[6.861s] symbolically linking /home/hodanbao/auto_nav_ws/build/robot_bringup/resource/robot_bringup -> /home/hodanbao/auto_nav_ws/install/robot_bringup/share/ament_index/resource_index/packages
+[6.862s] symbolically linking /home/hodanbao/auto_nav_ws/build/robot_bringup/package.xml -> /home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup
+[6.864s] creating /home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup/launch
+[6.865s] symbolically linking /home/hodanbao/auto_nav_ws/build/robot_bringup/launch/robot_launch.py -> /home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup/launch
+[7.043s] Invoked command in '/home/hodanbao/auto_nav_ws/build/robot_bringup' returned '0': PYTHONPATH=/home/hodanbao/auto_nav_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/hodanbao/auto_nav_ws/build/robot_bringup/build --no-deps symlink_data

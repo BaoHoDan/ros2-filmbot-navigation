@@ -1,0 +1,9 @@
+/snap/scrcpy/479/bin/scrcpy-launch: Warning: The "raw-usb" snapd security confinement interface is not connected, the OTG mode will not work.
+/snap/scrcpy/479/bin/scrcpy-launch: Warning: The "joystick" snapd security confinement interface is not connected, the Gamepad mode will not work.
+[server] WARN: Camera disconnected
+[server] WARN: Camera capture failed: frame 5721
+[server] WARN: Camera capture failed: frame 5717
+[server] WARN: Camera capture failed: frame 5718
+[server] WARN: Camera capture failed: frame 5719
+[server] WARN: Camera capture failed: frame 5720
+WARN: Device disconnected

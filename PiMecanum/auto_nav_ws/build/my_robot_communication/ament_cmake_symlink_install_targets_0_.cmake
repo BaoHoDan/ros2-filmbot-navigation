@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/hodanbao/auto_nav_ws/build/my_robot_communication/tcp_node" "/home/hodanbao/auto_nav_ws/build/my_robot_communication/udp_node" "/home/hodanbao/auto_nav_ws/build/my_robot_communication/controller_node" "TARGETS" "tcp_node" "udp_node" "controller_node" "DESTINATION" "lib/my_robot_communication")
