@@ -1,0 +1,35 @@
+[0.179s] Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_vision': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_vision -- -j4 -l4
+[0.887s] [ 33%] Built target person_orbit_360_node
+[0.918s] [ 66%] Built target udp_webcam_sender_node
+[0.952s] [100%] Built target person_follow_p_node
+[1.385s] Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_vision' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_vision -- -j4 -l4
+[1.393s] Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_vision': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_vision
+[1.442s] -- Install configuration: ""
+[1.451s] -- Execute custom install script
+[1.459s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/lib/my_robot_vision/person_orbit_360_node
+[1.475s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/lib/my_robot_vision/udp_webcam_sender_node
+[1.479s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/lib/my_robot_vision/person_follow_p_node
+[1.481s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/launch/__pycache__/follow_person_udp.launch.cpython-315.pyc
+[1.490s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/launch/__pycache__/orbit_360_udp.launch.cpython-315.pyc
+[1.491s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/launch/follow_person_udp.launch.py
+[1.492s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/launch/orbit_360_udp.launch.py
+[1.498s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/config/camera_config.json
+[1.499s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/lib/my_robot_vision/tri_person_detector_bridge.py
+[1.500s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/lib/my_robot_vision/tri_udp_receiver_bridge.py
+[1.501s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/lib/my_robot_vision/tri_udp_person_detector.py
+[1.501s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/ament_index/resource_index/package_run_dependencies/my_robot_vision
+[1.504s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/ament_index/resource_index/parent_prefix_path/my_robot_vision
+[1.504s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/environment/ament_prefix_path.sh
+[1.505s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/environment/ament_prefix_path.dsv
+[1.506s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/environment/path.sh
+[1.507s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/environment/path.dsv
+[1.508s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/local_setup.bash
+[1.508s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/local_setup.sh
+[1.511s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/local_setup.zsh
+[1.511s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/local_setup.dsv
+[1.511s] -- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/package.dsv
+[1.572s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/ament_index/resource_index/packages/my_robot_vision
+[1.573s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/cmake/my_robot_visionConfig.cmake
+[1.574s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/cmake/my_robot_visionConfig-version.cmake
+[1.575s] -- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_vision/share/my_robot_vision/package.xml
+[2.923s] Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_vision' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/hodanbao/auto_nav_ws/build/my_robot_vision

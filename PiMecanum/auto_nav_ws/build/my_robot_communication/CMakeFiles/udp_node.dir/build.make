@@ -69,28 +69,28 @@ include CMakeFiles/udp_node.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/udp_node.dir/flags.make
 
-CMakeFiles/udp_node.dir/src/udp_node.cpp.o: CMakeFiles/udp_node.dir/flags.make
-CMakeFiles/udp_node.dir/src/udp_node.cpp.o: /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/udp_node.cpp
-CMakeFiles/udp_node.dir/src/udp_node.cpp.o: CMakeFiles/udp_node.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hodanbao/auto_nav_ws/build/my_robot_communication/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/udp_node.dir/src/udp_node.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/udp_node.dir/src/udp_node.cpp.o -MF CMakeFiles/udp_node.dir/src/udp_node.cpp.o.d -o CMakeFiles/udp_node.dir/src/udp_node.cpp.o -c /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/udp_node.cpp
+CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.o: CMakeFiles/udp_node.dir/flags.make
+CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.o: /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/nodes/udp_node.cpp
+CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.o: CMakeFiles/udp_node.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hodanbao/auto_nav_ws/build/my_robot_communication/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.o -MF CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.o.d -o CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.o -c /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/nodes/udp_node.cpp
 
-CMakeFiles/udp_node.dir/src/udp_node.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/udp_node.dir/src/udp_node.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/udp_node.cpp > CMakeFiles/udp_node.dir/src/udp_node.cpp.i
+CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/nodes/udp_node.cpp > CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.i
 
-CMakeFiles/udp_node.dir/src/udp_node.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/udp_node.dir/src/udp_node.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/udp_node.cpp -o CMakeFiles/udp_node.dir/src/udp_node.cpp.s
+CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/nodes/udp_node.cpp -o CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.s
 
 # Object files for target udp_node
 udp_node_OBJECTS = \
-"CMakeFiles/udp_node.dir/src/udp_node.cpp.o"
+"CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.o"
 
 # External object files for target udp_node
 udp_node_EXTERNAL_OBJECTS =
 
-udp_node: CMakeFiles/udp_node.dir/src/udp_node.cpp.o
+udp_node: CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.o
 udp_node: CMakeFiles/udp_node.dir/build.make
 udp_node: /opt/ros/humble/lib/librclcpp.so
 udp_node: /opt/ros/humble/lib/libstd_msgs__rosidl_typesupport_fastrtps_c.so

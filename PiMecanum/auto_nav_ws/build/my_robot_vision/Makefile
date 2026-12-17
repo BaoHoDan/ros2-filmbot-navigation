@@ -198,17 +198,17 @@ my_robot_vision_uninstall/fast:
 .PHONY : my_robot_vision_uninstall/fast
 
 #=============================================================================
-# Target rules for targets named phone_camera_control_node
+# Target rules for targets named target_perception_node
 
 # Build rule for target.
-phone_camera_control_node: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 phone_camera_control_node
-.PHONY : phone_camera_control_node
+target_perception_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 target_perception_node
+.PHONY : target_perception_node
 
 # fast build rule for target.
-phone_camera_control_node/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/phone_camera_control_node.dir/build.make CMakeFiles/phone_camera_control_node.dir/build
-.PHONY : phone_camera_control_node/fast
+target_perception_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/target_perception_node.dir/build.make CMakeFiles/target_perception_node.dir/build
+.PHONY : target_perception_node/fast
 
 #=============================================================================
 # Target rules for targets named person_orbit_360_node
@@ -297,29 +297,29 @@ src/person_orbit_360_node.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/person_orbit_360_node.dir/build.make CMakeFiles/person_orbit_360_node.dir/src/person_orbit_360_node.cpp.s
 .PHONY : src/person_orbit_360_node.cpp.s
 
-src/phone_camera_control_node.o: src/phone_camera_control_node.cpp.o
-.PHONY : src/phone_camera_control_node.o
+src/target_perception_node.o: src/target_perception_node.cpp.o
+.PHONY : src/target_perception_node.o
 
 # target to build an object file
-src/phone_camera_control_node.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/phone_camera_control_node.dir/build.make CMakeFiles/phone_camera_control_node.dir/src/phone_camera_control_node.cpp.o
-.PHONY : src/phone_camera_control_node.cpp.o
+src/target_perception_node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/target_perception_node.dir/build.make CMakeFiles/target_perception_node.dir/src/target_perception_node.cpp.o
+.PHONY : src/target_perception_node.cpp.o
 
-src/phone_camera_control_node.i: src/phone_camera_control_node.cpp.i
-.PHONY : src/phone_camera_control_node.i
+src/target_perception_node.i: src/target_perception_node.cpp.i
+.PHONY : src/target_perception_node.i
 
 # target to preprocess a source file
-src/phone_camera_control_node.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/phone_camera_control_node.dir/build.make CMakeFiles/phone_camera_control_node.dir/src/phone_camera_control_node.cpp.i
-.PHONY : src/phone_camera_control_node.cpp.i
+src/target_perception_node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/target_perception_node.dir/build.make CMakeFiles/target_perception_node.dir/src/target_perception_node.cpp.i
+.PHONY : src/target_perception_node.cpp.i
 
-src/phone_camera_control_node.s: src/phone_camera_control_node.cpp.s
-.PHONY : src/phone_camera_control_node.s
+src/target_perception_node.s: src/target_perception_node.cpp.s
+.PHONY : src/target_perception_node.s
 
 # target to generate assembly for a file
-src/phone_camera_control_node.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/phone_camera_control_node.dir/build.make CMakeFiles/phone_camera_control_node.dir/src/phone_camera_control_node.cpp.s
-.PHONY : src/phone_camera_control_node.cpp.s
+src/target_perception_node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/target_perception_node.dir/build.make CMakeFiles/target_perception_node.dir/src/target_perception_node.cpp.s
+.PHONY : src/target_perception_node.cpp.s
 
 src/udp_webcam_sender_node.o: src/udp_webcam_sender_node.cpp.o
 .PHONY : src/udp_webcam_sender_node.o
@@ -362,7 +362,7 @@ help:
 	@echo "... uninstall"
 	@echo "... person_follow_p_node"
 	@echo "... person_orbit_360_node"
-	@echo "... phone_camera_control_node"
+	@echo "... target_perception_node"
 	@echo "... udp_webcam_sender_node"
 	@echo "... src/person_follow_p_node.o"
 	@echo "... src/person_follow_p_node.i"
@@ -370,9 +370,9 @@ help:
 	@echo "... src/person_orbit_360_node.o"
 	@echo "... src/person_orbit_360_node.i"
 	@echo "... src/person_orbit_360_node.s"
-	@echo "... src/phone_camera_control_node.o"
-	@echo "... src/phone_camera_control_node.i"
-	@echo "... src/phone_camera_control_node.s"
+	@echo "... src/target_perception_node.o"
+	@echo "... src/target_perception_node.i"
+	@echo "... src/target_perception_node.s"
 	@echo "... src/udp_webcam_sender_node.o"
 	@echo "... src/udp_webcam_sender_node.i"
 	@echo "... src/udp_webcam_sender_node.s"

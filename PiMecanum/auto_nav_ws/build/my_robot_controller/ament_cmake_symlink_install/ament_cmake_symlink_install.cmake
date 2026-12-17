@@ -315,8 +315,11 @@ message(STATUS "Execute custom install script")
 
 # begin of custom install code
 
-# install("TARGETS" "ekf_fusion_node" "robot_main_controller" "DESTINATION" "lib/my_robot_controller")
+# install("TARGETS" "ekf_fusion_node" "robot_main_controller" "cinematic_controller_node" "DESTINATION" "lib/my_robot_controller")
 include("/home/hodanbao/auto_nav_ws/build/my_robot_controller/ament_cmake_symlink_install_targets_0_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
+
+# install(DIRECTORY "config" "DESTINATION" "share/my_robot_controller")
+ament_cmake_symlink_install_directory("/home/hodanbao/auto_nav_ws/src/my_robot_controller" DIRECTORY "config" "DESTINATION" "share/my_robot_controller")
 
 # install(FILES "/home/hodanbao/auto_nav_ws/build/my_robot_controller/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/my_robot_controller" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")
 ament_cmake_symlink_install_files("/home/hodanbao/auto_nav_ws/src/my_robot_controller" FILES "/home/hodanbao/auto_nav_ws/build/my_robot_controller/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/my_robot_controller" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")

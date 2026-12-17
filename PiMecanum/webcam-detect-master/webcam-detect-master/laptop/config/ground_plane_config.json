@@ -1,0 +1,32 @@
+{
+    "camera": {
+        "height_cm": 30.0,
+        "camera_to_front_cm": 33.0,
+        "pitch_deg": -2.4,
+        "roll_deg": 4.4,
+        "flip": -1,
+        "source": "stream",
+        "device_id": 0,
+        "stream_url": "http://192.168.2.93:8000/video",
+        "calibration_file": "calibration/camera_calibration.npz",
+        "width": 1280,
+        "height": 720
+    },
+    "detection": {
+        "model": "models/yolov8n-pose.pt",
+        "confidence_threshold": 0.5
+    },
+    "distance": {
+        "min_reliable_cm": 120,
+        "max_reliable_cm": 400,
+        "filter_window_size": 7
+    },
+    "result_port": 8001,
+    "display": {
+        "show_distance": true,
+        "show_bounding_box": true,
+        "show_foot_point": true,
+        "show_horizon_line": true,
+        "window_name": "Robot Follow - Ground Plane"
+    }
+}

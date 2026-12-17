@@ -642,7 +642,6 @@ set(CMAKE_MAKEFILE_PRODUCTS
 set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/uninstall.dir/DependInfo.cmake"
   "CMakeFiles/my_robot_communication_uninstall.dir/DependInfo.cmake"
-  "CMakeFiles/tcp_node.dir/DependInfo.cmake"
   "CMakeFiles/udp_node.dir/DependInfo.cmake"
-  "CMakeFiles/controller_node.dir/DependInfo.cmake"
+  "CMakeFiles/ble_hub_node.dir/DependInfo.cmake"
   )

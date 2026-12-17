@@ -8,17 +8,19 @@ find_package(geometry_msgs REQUIRED)
 find_package(nav_msgs REQUIRED)
 find_package(std_msgs REQUIRED)
 find_package(std_srvs REQUIRED)
+find_package(sensor_msgs REQUIRED)
 find_package(tf2 REQUIRED)
 find_package(OpenCV QUIET)
 
-# 1. Node điều khiển Phone Camera
-add_executable(phone_camera_control_node src/phone_camera_control_node.cpp)
-ament_target_dependencies(phone_camera_control_node 
-  rclcpp 
-  std_srvs
+# 0. Node nhận thức mục tiêu duy nhất (UDP 8001 -> /perception/target_state, sẵn sàng hook /scan LiDAR)
+add_executable(target_perception_node src/target_perception_node.cpp)
+ament_target_dependencies(target_perception_node
+  rclcpp
+  std_msgs
+  sensor_msgs
 )
 
-# 2. Node điều khiển Xoay 360 độ quanh người (360 Orbit Controller + tích hợp UDP 8001)
+# 1. Node điều khiển Xoay 360 độ quanh người (DEPRECATED - đã chuyển sang cinematic_controller_node)
 add_executable(person_orbit_360_node src/person_orbit_360_node.cpp)
 ament_target_dependencies(person_orbit_360_node
   rclcpp
@@ -53,7 +55,7 @@ ament_target_dependencies(person_follow_p_node
 
 # Cài đặt file thực thi nhị phân
 install(TARGETS
-  phone_camera_control_node
+  target_perception_node
   person_orbit_360_node
   udp_webcam_sender_node
   person_follow_p_node

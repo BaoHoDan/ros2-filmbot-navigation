@@ -223,6 +223,43 @@ robot_main_controller/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_main_controller.dir/build.make CMakeFiles/robot_main_controller.dir/build
 .PHONY : robot_main_controller/fast
 
+#=============================================================================
+# Target rules for targets named cinematic_controller_node
+
+# Build rule for target.
+cinematic_controller_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 cinematic_controller_node
+.PHONY : cinematic_controller_node
+
+# fast build rule for target.
+cinematic_controller_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cinematic_controller_node.dir/build.make CMakeFiles/cinematic_controller_node.dir/build
+.PHONY : cinematic_controller_node/fast
+
+src/cinematics/cinematic_controller_node.o: src/cinematics/cinematic_controller_node.cpp.o
+.PHONY : src/cinematics/cinematic_controller_node.o
+
+# target to build an object file
+src/cinematics/cinematic_controller_node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cinematic_controller_node.dir/build.make CMakeFiles/cinematic_controller_node.dir/src/cinematics/cinematic_controller_node.cpp.o
+.PHONY : src/cinematics/cinematic_controller_node.cpp.o
+
+src/cinematics/cinematic_controller_node.i: src/cinematics/cinematic_controller_node.cpp.i
+.PHONY : src/cinematics/cinematic_controller_node.i
+
+# target to preprocess a source file
+src/cinematics/cinematic_controller_node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cinematic_controller_node.dir/build.make CMakeFiles/cinematic_controller_node.dir/src/cinematics/cinematic_controller_node.cpp.i
+.PHONY : src/cinematics/cinematic_controller_node.cpp.i
+
+src/cinematics/cinematic_controller_node.s: src/cinematics/cinematic_controller_node.cpp.s
+.PHONY : src/cinematics/cinematic_controller_node.s
+
+# target to generate assembly for a file
+src/cinematics/cinematic_controller_node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cinematic_controller_node.dir/build.make CMakeFiles/cinematic_controller_node.dir/src/cinematics/cinematic_controller_node.cpp.s
+.PHONY : src/cinematics/cinematic_controller_node.cpp.s
+
 src/ekf_fusion_node.o: src/ekf_fusion_node.cpp.o
 .PHONY : src/ekf_fusion_node.o
 
@@ -286,8 +323,12 @@ help:
 	@echo "... test"
 	@echo "... my_robot_controller_uninstall"
 	@echo "... uninstall"
+	@echo "... cinematic_controller_node"
 	@echo "... ekf_fusion_node"
 	@echo "... robot_main_controller"
+	@echo "... src/cinematics/cinematic_controller_node.o"
+	@echo "... src/cinematics/cinematic_controller_node.i"
+	@echo "... src/cinematics/cinematic_controller_node.s"
 	@echo "... src/ekf_fusion_node.o"
 	@echo "... src/ekf_fusion_node.i"
 	@echo "... src/ekf_fusion_node.s"

@@ -65,6 +65,7 @@ CMAKE_BINARY_DIR = /home/hodanbao/auto_nav_ws/build/my_robot_controller
 # The main recursive "all" target.
 all: CMakeFiles/ekf_fusion_node.dir/all
 all: CMakeFiles/robot_main_controller.dir/all
+all: CMakeFiles/cinematic_controller_node.dir/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
@@ -76,6 +77,7 @@ clean: CMakeFiles/uninstall.dir/clean
 clean: CMakeFiles/my_robot_controller_uninstall.dir/clean
 clean: CMakeFiles/ekf_fusion_node.dir/clean
 clean: CMakeFiles/robot_main_controller.dir/clean
+clean: CMakeFiles/cinematic_controller_node.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -137,7 +139,7 @@ CMakeFiles/my_robot_controller_uninstall.dir/clean:
 CMakeFiles/ekf_fusion_node.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ekf_fusion_node.dir/build.make CMakeFiles/ekf_fusion_node.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ekf_fusion_node.dir/build.make CMakeFiles/ekf_fusion_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hodanbao/auto_nav_ws/build/my_robot_controller/CMakeFiles --progress-num=1,2 "Built target ekf_fusion_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hodanbao/auto_nav_ws/build/my_robot_controller/CMakeFiles --progress-num=3,4 "Built target ekf_fusion_node"
 .PHONY : CMakeFiles/ekf_fusion_node.dir/all
 
 # Build rule for subdir invocation for target.
@@ -163,7 +165,7 @@ CMakeFiles/ekf_fusion_node.dir/clean:
 CMakeFiles/robot_main_controller.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_main_controller.dir/build.make CMakeFiles/robot_main_controller.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_main_controller.dir/build.make CMakeFiles/robot_main_controller.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hodanbao/auto_nav_ws/build/my_robot_controller/CMakeFiles --progress-num=3,4 "Built target robot_main_controller"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hodanbao/auto_nav_ws/build/my_robot_controller/CMakeFiles --progress-num=5,6 "Built target robot_main_controller"
 .PHONY : CMakeFiles/robot_main_controller.dir/all
 
 # Build rule for subdir invocation for target.
@@ -181,6 +183,32 @@ robot_main_controller: CMakeFiles/robot_main_controller.dir/rule
 CMakeFiles/robot_main_controller.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robot_main_controller.dir/build.make CMakeFiles/robot_main_controller.dir/clean
 .PHONY : CMakeFiles/robot_main_controller.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/cinematic_controller_node.dir
+
+# All Build rule for target.
+CMakeFiles/cinematic_controller_node.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cinematic_controller_node.dir/build.make CMakeFiles/cinematic_controller_node.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cinematic_controller_node.dir/build.make CMakeFiles/cinematic_controller_node.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hodanbao/auto_nav_ws/build/my_robot_controller/CMakeFiles --progress-num=1,2 "Built target cinematic_controller_node"
+.PHONY : CMakeFiles/cinematic_controller_node.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/cinematic_controller_node.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hodanbao/auto_nav_ws/build/my_robot_controller/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/cinematic_controller_node.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/hodanbao/auto_nav_ws/build/my_robot_controller/CMakeFiles 0
+.PHONY : CMakeFiles/cinematic_controller_node.dir/rule
+
+# Convenience name for target.
+cinematic_controller_node: CMakeFiles/cinematic_controller_node.dir/rule
+.PHONY : cinematic_controller_node
+
+# clean rule for target.
+CMakeFiles/cinematic_controller_node.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/cinematic_controller_node.dir/build.make CMakeFiles/cinematic_controller_node.dir/clean
+.PHONY : CMakeFiles/cinematic_controller_node.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/hodanbao/auto_nav_ws/src/my_robot_communication/src/tcp_node.cpp" "CMakeFiles/tcp_node.dir/src/tcp_node.cpp.o" "gcc" "CMakeFiles/tcp_node.dir/src/tcp_node.cpp.o.d"
+  "/home/hodanbao/auto_nav_ws/src/my_robot_communication/src/nodes/tcp_node.cpp" "CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.o" "gcc" "CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.o.d"
   )
 
 # Targets to which this target links.

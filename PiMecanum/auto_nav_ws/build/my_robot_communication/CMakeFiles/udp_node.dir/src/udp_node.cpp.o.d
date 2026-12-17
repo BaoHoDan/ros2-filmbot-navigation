@@ -651,7 +651,20 @@ CMakeFiles/udp_node.dir/src/udp_node.cpp.o: \
  /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/int8__builder.hpp \
  /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/int8__traits.hpp \
  /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/int8__type_support.hpp \
- /usr/include/aarch64-linux-gnu/sys/socket.h \
+ /opt/ros/humble/include/std_msgs/std_msgs/msg/u_int8_multi_array.hpp \
+ /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/u_int8_multi_array__struct.hpp \
+ /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/u_int8_multi_array__builder.hpp \
+ /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/u_int8_multi_array__traits.hpp \
+ /opt/ros/humble/include/std_msgs/std_msgs/msg/detail/u_int8_multi_array__type_support.hpp \
+ /opt/ros/humble/include/std_srvs/std_srvs/srv/trigger.hpp \
+ /opt/ros/humble/include/std_srvs/std_srvs/srv/detail/trigger__struct.hpp \
+ /opt/ros/humble/include/std_srvs/std_srvs/srv/detail/trigger__builder.hpp \
+ /opt/ros/humble/include/std_srvs/std_srvs/srv/detail/trigger__traits.hpp \
+ /opt/ros/humble/include/std_srvs/std_srvs/srv/detail/trigger__type_support.hpp \
+ /opt/ros/humble/include/std_srvs/std_srvs/msg/rosidl_generator_cpp__visibility_control.hpp \
+ /home/hodanbao/auto_nav_ws/src/my_robot_communication/include/my_robot_communication/ble/protocol.hpp \
+ /usr/include/c++/11/cstddef /usr/include/arpa/inet.h \
+ /usr/include/netinet/in.h /usr/include/aarch64-linux-gnu/sys/socket.h \
  /usr/include/aarch64-linux-gnu/bits/types/struct_iovec.h \
  /usr/include/aarch64-linux-gnu/bits/socket.h \
  /usr/include/aarch64-linux-gnu/bits/socket_type.h \
@@ -661,11 +674,4 @@ CMakeFiles/udp_node.dir/src/udp_node.cpp.o: \
  /usr/include/aarch64-linux-gnu/asm/sockios.h \
  /usr/include/asm-generic/sockios.h \
  /usr/include/aarch64-linux-gnu/bits/types/struct_osockaddr.h \
- /usr/include/arpa/inet.h /usr/include/netinet/in.h \
- /usr/include/aarch64-linux-gnu/bits/in.h \
- /opt/ros/humble/include/std_srvs/std_srvs/srv/trigger.hpp \
- /opt/ros/humble/include/std_srvs/std_srvs/srv/detail/trigger__struct.hpp \
- /opt/ros/humble/include/std_srvs/std_srvs/srv/detail/trigger__builder.hpp \
- /opt/ros/humble/include/std_srvs/std_srvs/srv/detail/trigger__traits.hpp \
- /opt/ros/humble/include/std_srvs/std_srvs/srv/detail/trigger__type_support.hpp \
- /opt/ros/humble/include/std_srvs/std_srvs/msg/rosidl_generator_cpp__visibility_control.hpp
+ /usr/include/aarch64-linux-gnu/bits/in.h

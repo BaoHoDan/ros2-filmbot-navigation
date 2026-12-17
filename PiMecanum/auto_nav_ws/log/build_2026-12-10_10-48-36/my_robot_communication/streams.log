@@ -1,0 +1,48 @@
+[0.106s] Invoking command in '/home/hodanbao/auto_nav_ws/build/my_robot_communication': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_communication -- -j4 -l4
+[0.359s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.088s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.180s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[1.478s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.496s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.547s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.623s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.717s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.950s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.965s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.743s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.118s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[3.206s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[3.210s] -- Checking for modules 'gio-2.0;glib-2.0'
+[3.312s] --   Found gio-2.0, version 2.72.4
+[3.368s] --   Found glib-2.0, version 2.72.4
+[4.098s] -- Configuring done
+[4.289s] -- Generating done
+[4.364s] -- Build files have been written to: /home/hodanbao/auto_nav_ws/build/my_robot_communication
+[4.512s] [35m[1mConsolidate compiler generated dependencies of target tcp_node[0m
+[4.516s] [35m[1mConsolidate compiler generated dependencies of target udp_node[0m
+[4.607s] [ 11%] [32mBuilding CXX object CMakeFiles/ble_hub_node.dir/src/ble_hub_node.cpp.o[0m
+[4.627s] [ 22%] [32mBuilding CXX object CMakeFiles/ble_hub_node.dir/src/ble/duml.cpp.o[0m
+[4.959s] [ 33%] [32mBuilding CXX object CMakeFiles/tcp_node.dir/src/tcp_node.cpp.o[0m
+[5.010s] [ 44%] [32mBuilding CXX object CMakeFiles/udp_node.dir/src/udp_node.cpp.o[0m
+[11.578s] In file included from /home/hodanbao/auto_nav_ws/src/my_robot_communication/include/my_robot_communication/ble/ble_hub.hpp:3,
+[11.584s]                  from /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/ble_hub_node.cpp:1:
+[11.589s] /home/hodanbao/auto_nav_ws/src/my_robot_communication/include/my_robot_communication/ble/protocol.hpp:18:11: error: ‘size_t’ does not name a type
+[11.599s]    18 | constexpr size_t GIMBAL_CMD_FRAME_LEN  = 21;
+[11.601s]       |           ^~~~~~
+[11.609s] /home/hodanbao/auto_nav_ws/src/my_robot_communication/include/my_robot_communication/ble/protocol.hpp:4:1: note: ‘size_t’ is defined in header ‘<cstddef>’; did you forget to ‘#include <cstddef>’?
+[11.611s]     3 | #include <cstdint>
+[11.616s]   +++ |+#include <cstddef>
+[11.622s]     4 | 
+[11.624s] /home/hodanbao/auto_nav_ws/src/my_robot_communication/include/my_robot_communication/ble/protocol.hpp:19:11: error: ‘size_t’ does not name a type
+[11.634s]    19 | constexpr size_t GIMBAL_TELE_FRAME_LEN = 24;
+[11.692s]       |           ^~~~~~
+[11.706s] /home/hodanbao/auto_nav_ws/src/my_robot_communication/include/my_robot_communication/ble/protocol.hpp:19:11: note: ‘size_t’ is defined in header ‘<cstddef>’; did you forget to ‘#include <cstddef>’?
+[116.520s] gmake[2]: *** [CMakeFiles/ble_hub_node.dir/build.make:76: CMakeFiles/ble_hub_node.dir/src/ble_hub_node.cpp.o] Error 1
+[116.523s] gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/ble_hub_node.dir/all] Error 2
+[116.525s] gmake[1]: *** Waiting for unfinished jobs....
+[145.766s] [ 55%] [32m[1mLinking CXX executable tcp_node[0m
+[151.169s] [ 55%] Built target tcp_node
+[179.136s] [ 66%] [32m[1mLinking CXX executable udp_node[0m
+[185.489s] [ 66%] Built target udp_node
+[185.498s] gmake: *** [Makefile:146: all] Error 2
+[185.516s] Invoked command in '/home/hodanbao/auto_nav_ws/build/my_robot_communication' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/hodanbao/auto_nav_ws/build/my_robot_communication -- -j4 -l4

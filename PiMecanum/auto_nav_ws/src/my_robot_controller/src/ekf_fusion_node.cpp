@@ -1,188 +1,169 @@
+#include "my_robot_controller/mecanum_kinematics.hpp"
+
 #include <cmath>
-#include <stdexcept>
-#include <string>
 #include <functional>
-#include <rcl_interfaces/msg/parameter_descriptor.hpp>
+#include <memory>
+#include <string>
+
+#include <Eigen/Dense>
+#include <nav_msgs/msg/odometry.hpp>
 #include <rclcpp/rclcpp.hpp>
 #include <sensor_msgs/msg/imu.hpp>
 #include <std_msgs/msg/float32_multi_array.hpp>
-#include <nav_msgs/msg/odometry.hpp>
+#include <tf2/LinearMath/Matrix3x3.h>
 #include <tf2/LinearMath/Quaternion.h>
 #include <tf2_geometry_msgs/tf2_geometry_msgs.hpp>
-#include <tf2/LinearMath/Matrix3x3.h>
-#include <Eigen/Dense>
 
-using namespace std::chrono_literals;
+using my_robot_controller::BodyTwist2D;
+using my_robot_controller::MecanumGeometry;
+using my_robot_controller::WheelSpeeds;
+using my_robot_controller::compute_forward_kinematics;
+using my_robot_controller::declare_positive_parameter;
+using my_robot_controller::normalize_angle;
 
 class EKFFusionNode : public rclcpp::Node {
 public:
     EKFFusionNode() : Node("ekf_fusion_node") {
-        // Khoảng cách toàn phần giữa tâm bánh. Đặt cùng giá trị ở controller và EKF.
-        R = positive_parameter("wheel_radius_m", 0.0625);
-        const double wheelbase = positive_parameter("wheelbase_m", 0.440);
-        const double track = positive_parameter("track_width_m", 0.270);
-        L = (wheelbase + track) / 2.0;
+        // 1. Thông số hình học Mecanum dùng chung với robot_main_controller
+        geom_.wheel_radius_m = declare_positive_parameter(*this, "wheel_radius_m", 0.0625);
+        geom_.wheelbase_m    = declare_positive_parameter(*this, "wheelbase_m", 0.440);
+        geom_.track_width_m  = declare_positive_parameter(*this, "track_width_m", 0.270);
 
-        // --- Khởi tạo Ma trận EKF ---
-        X = Eigen::Vector3d::Zero(); // [x, y, theta]
-        P = Eigen::Matrix3d::Identity() * 0.1; // Hiệp phương sai ban đầu
-        Q = Eigen::Matrix3d::Identity() * 0.05; // Nhiễu Encoder
-        R_imu = 0.015; // Nhiễu IMU (Yaw)
+        // 2. Tham số bộ lọc EKF & Frame ID
+        const double initial_cov_p  = declare_positive_parameter(*this, "initial_cov_p", 0.1);
+        const double process_noise_q = declare_positive_parameter(*this, "process_noise_q", 0.05);
+        r_imu_      = declare_positive_parameter(*this, "imu_yaw_noise_r", 0.015);
+        max_dt_sec_ = declare_positive_parameter(*this, "max_dt_sec", 0.5);
+        odom_frame_id_ = this->declare_parameter<std::string>("odom_frame_id", "odom");
+        base_frame_id_ = this->declare_parameter<std::string>("base_frame_id", "base_link");
 
-        // --- Subscribers ---
-        sub_speeds = this->create_subscription<std_msgs::msg::Float32MultiArray>(
+        X_ = Eigen::Vector3d::Zero();
+        P_ = Eigen::Matrix3d::Identity() * initial_cov_p;
+        Q_ = Eigen::Matrix3d::Identity() * process_noise_q;
+
+        // 3. Subscribers & Publisher
+        sub_speeds_ = this->create_subscription<std_msgs::msg::Float32MultiArray>(
             "motor_speeds", 10, std::bind(&EKFFusionNode::speed_callback, this, std::placeholders::_1));
-        
-        sub_imu = this->create_subscription<sensor_msgs::msg::Imu>(
+
+        sub_imu_ = this->create_subscription<sensor_msgs::msg::Imu>(
             "/imu/data", 10, std::bind(&EKFFusionNode::imu_callback, this, std::placeholders::_1));
 
-        // --- Publisher ---
-        pub_odom = this->create_publisher<nav_msgs::msg::Odometry>("odom/filtered", 10);
+        pub_odom_ = this->create_publisher<nav_msgs::msg::Odometry>("odom/filtered", 10);
 
-        last_time = this->now();
-        RCLCPP_INFO(this->get_logger(), "Mecanum EKF Node đã sẵn sàng.");
+        last_time_ = this->now();
+        RCLCPP_INFO(this->get_logger(),
+                    "Mecanum EKF Node ready (R=%.4fm, L=%.4fm, frames=%s->%s).",
+                    geom_.wheel_radius_m, geom_.half_sum_l(),
+                    odom_frame_id_.c_str(), base_frame_id_.c_str());
     }
 
 private:
-    double positive_parameter(const std::string &name, double default_value) {
-        rcl_interfaces::msg::ParameterDescriptor descriptor;
-        descriptor.read_only = true;  // Áp dụng qua launch/YAML khi khởi động.
-        const double value = declare_parameter<double>(name, default_value, descriptor);
-        if (!std::isfinite(value) || value <= 0.0) {
-            throw std::invalid_argument(name + " must be finite and positive");
-        }
-        return value;
-    }
-
-    // --- Bước PREDICT (Dự đoán dựa trên Động học Mecanum) ---
     void speed_callback(const std_msgs::msg::Float32MultiArray::SharedPtr msg) {
-        
-        // Encoder cung cấp bước dự đoán cả trong lúc IMU đang hiệu chuẩn.
         if (msg->data.size() < 4) return;
 
         const auto now = this->now();
-        double dt = (now - last_time).seconds();
-        last_time = now;
-        if (dt <= 0) return;
+        double dt = (now - last_time_).seconds();
+        last_time_ = now;
+        if (!std::isfinite(dt) || dt <= 0.0) return;
+        if (dt > max_dt_sec_) {
+            RCLCPP_WARN_THROTTLE(this->get_logger(), *this->get_clock(), 2000,
+                                 "EKF dt=%.3fs > max_dt_sec=%.3fs -> kẹp an toàn.", dt, max_dt_sec_);
+            dt = max_dt_sec_;
+        }
 
-        // Gán biến theo đúng ghi chú của bạn
-        float w1 = msg->data[0]; // M1: Trái sau
-        float w2 = msg->data[1]; // M2: Trái trước
-        float w3 = msg->data[2]; // M3: Phải sau
-        float w4 = msg->data[3]; // M4: Phải trước
+        WheelSpeeds ws{msg->data[0], msg->data[1], msg->data[2], msg->data[3]};
+        if (!std::isfinite(ws.w1) || !std::isfinite(ws.w2) ||
+            !std::isfinite(ws.w3) || !std::isfinite(ws.w4)) {
+            return;
+        }
 
-        // --- 1. ĐỘNG HỌC THUẬN MECANUM (Dựa trên hình ảnh) ---
-        double vx_local = (R / 4.0) * ( w1 + w2 + w3 + w4);
-        double vy_local = (R / 4.0) * ( w1 - w2 - w3 + w4);
-        double omega    = (R / (4.0 * L)) * (-w1 - w2 + w3 + w4);
+        const BodyTwist2D twist = compute_forward_kinematics(ws, geom_);
+        current_vx_    = twist.vx;
+        current_vy_    = twist.vy;
+        current_omega_ = twist.omega;
 
-        // Lưu lại để publish odom twist
-        current_vx_ = vx_local;
-        current_vy_ = vy_local;
-        current_omega_ = omega;
+        const double theta     = X_(2);
+        const double vx_global = twist.vx * std::cos(theta) - twist.vy * std::sin(theta);
+        const double vy_global = twist.vx * std::sin(theta) + twist.vy * std::cos(theta);
 
-        // --- 2. CHUYỂN TỌA ĐỘ LOCAL -> GLOBAL ---
-        double theta = X(2);
-        double vx_global = vx_local * cos(theta) - vy_local * sin(theta);
-        double vy_global = vx_local * sin(theta) + vy_local * cos(theta);
+        X_(0) += vx_global * dt;
+        X_(1) += vy_global * dt;
+        X_(2) = normalize_angle(X_(2) + twist.omega * dt);
 
-        // --- 3. CẬP NHẬT TRẠNG THÁI DỰ ĐOÁN X ---
-        X(0) += vx_global * dt;
-        X(1) += vy_global * dt;
-        X(2) += omega * dt;
-        X(2) = normalize_angle(X(2));
-
-        // --- 4. MA TRẬN JACOBIAN F (Cho Mecanum có vy) ---
         Eigen::Matrix3d F = Eigen::Matrix3d::Identity();
-        // Đạo hàm của X(0) theo theta: -vx_local*sin(theta) - vy_local*cos(theta)
-        F(0, 2) = (-vx_local * sin(theta) - vy_local * cos(theta)) * dt;
-        // Đạo hàm của X(1) theo theta: vx_local*cos(theta) - vy_local*sin(theta)
-        F(1, 2) = ( vx_local * cos(theta) - vy_local * sin(theta)) * dt;
+        F(0, 2) = (-twist.vx * std::sin(theta) - twist.vy * std::cos(theta)) * dt;
+        F(1, 2) = ( twist.vx * std::cos(theta) - twist.vy * std::sin(theta)) * dt;
 
-        // Dự đoán hiệp phương sai sai số
-        P = F * P * F.transpose() + Q;
+        P_ = F * P_ * F.transpose() + Q_;
 
-        // Publish Odometry liên tục để RViz / Nav2 đọc được
-        publish_odometry();
+        publish_odometry(now);
     }
 
-    // --- Bước UPDATE (Hiệu chỉnh dựa trên IMU) ---
     void imu_callback(const sensor_msgs::msg::Imu::SharedPtr msg) {
         tf2::Quaternion q(
             msg->orientation.x, msg->orientation.y,
             msg->orientation.z, msg->orientation.w);
         tf2::Matrix3x3 m(q);
-        double roll, pitch, yaw_raw;
+        double roll = 0.0, pitch = 0.0, yaw_raw = 0.0;
         m.getRPY(roll, pitch, yaw_raw);
+        if (!std::isfinite(yaw_raw)) return;
 
-        if (!imu_initialized) {
-            imu_initialized = true;
-            X(2) = yaw_raw; 
-            RCLCPP_INFO(this->get_logger(), "EKF đã đồng bộ góc Yaw với IMU MPU9250!");
+        if (!imu_initialized_) {
+            imu_initialized_ = true;
+            X_(2) = yaw_raw;
+            RCLCPP_INFO(this->get_logger(), "EKF đã đồng bộ góc Yaw với IMU!");
         }
 
-        double z = yaw_raw; 
-        double h = X(2); 
-        double y = normalize_angle(z - h);
+        const double y = normalize_angle(yaw_raw - X_(2));
+        const Eigen::Vector3d H(0.0, 0.0, 1.0);
+        const double S = H.dot(P_ * H) + r_imu_;
+        if (S <= 1e-9) return;
 
-        // Kalman Gain
-        Eigen::Vector3d H(0, 0, 1);
-        double S = H.dot(P * H) + R_imu;
-        Eigen::Vector3d K = (P * H) / S;
-
-        // Cập nhật trạng thái
-        X = X + K * y;
-        X(2) = normalize_angle(X(2));
-
-        // Cập nhật hiệp phương sai
-        P = (Eigen::Matrix3d::Identity() - K * H.transpose()) * P;
+        const Eigen::Vector3d K = (P_ * H) / S;
+        X_ = X_ + K * y;
+        X_(2) = normalize_angle(X_(2));
+        P_ = (Eigen::Matrix3d::Identity() - K * H.transpose()) * P_;
     }
 
-    double normalize_angle(double angle) {
-        while (angle > M_PI) angle -= 2.0 * M_PI;
-        while (angle < -M_PI) angle += 2.0 * M_PI;
-        return angle;
-    }
-
-    void publish_odometry() {
+    void publish_odometry(const rclcpp::Time& stamp) {
         nav_msgs::msg::Odometry odom;
-        odom.header.stamp = this->now();
-        odom.header.frame_id = "odom";
-        odom.child_frame_id = "base_footprint"; // Thường dùng base_footprint cho xe di chuyển
+        odom.header.stamp    = stamp;
+        odom.header.frame_id = odom_frame_id_;
+        odom.child_frame_id  = base_frame_id_;
 
-        // 1. Pose (Tọa độ X, Y, Góc Yaw)
-        odom.pose.pose.position.x = X(0);
-        odom.pose.pose.position.y = X(1);
-        
+        odom.pose.pose.position.x = X_(0);
+        odom.pose.pose.position.y = X_(1);
+
         tf2::Quaternion q;
-        q.setRPY(0, 0, X(2));
+        q.setRPY(0.0, 0.0, X_(2));
         odom.pose.pose.orientation = tf2::toMsg(q);
 
-        // 2. Twist (Vận tốc Local của xe - Rất quan trọng cho Navigation/AMCL)
-        odom.twist.twist.linear.x = current_vx_;
-        odom.twist.twist.linear.y = current_vy_;
+        odom.twist.twist.linear.x  = current_vx_;
+        odom.twist.twist.linear.y  = current_vy_;
         odom.twist.twist.angular.z = current_omega_;
 
-        pub_odom->publish(odom);
+        pub_odom_->publish(odom);
     }
 
-    // Biến thành viên
-    double R, L;
-    double R_imu;
-    bool imu_initialized = false;
-    Eigen::Vector3d X; 
-    Eigen::Matrix3d P, Q;
-    rclcpp::Time last_time;
+    MecanumGeometry geom_;
+    double r_imu_ = 0.015;
+    double max_dt_sec_ = 0.5;
+    std::string odom_frame_id_ = "odom";
+    std::string base_frame_id_ = "base_link";
+    bool imu_initialized_ = false;
 
-    // Lưu lại vận tốc local để đưa vào gói nav_msgs::Odometry
+    Eigen::Vector3d X_;
+    Eigen::Matrix3d P_, Q_;
+    rclcpp::Time last_time_;
+
     double current_vx_ = 0.0, current_vy_ = 0.0, current_omega_ = 0.0;
-    
-    rclcpp::Subscription<std_msgs::msg::Float32MultiArray>::SharedPtr sub_speeds;
-    rclcpp::Subscription<sensor_msgs::msg::Imu>::SharedPtr sub_imu;
-    rclcpp::Publisher<nav_msgs::msg::Odometry>::SharedPtr pub_odom;
+
+    rclcpp::Subscription<std_msgs::msg::Float32MultiArray>::SharedPtr sub_speeds_;
+    rclcpp::Subscription<sensor_msgs::msg::Imu>::SharedPtr            sub_imu_;
+    rclcpp::Publisher<nav_msgs::msg::Odometry>::SharedPtr             pub_odom_;
 };
 
-int main(int argc, char **argv) {
+int main(int argc, char** argv) {
     rclcpp::init(argc, argv);
     rclcpp::spin(std::make_shared<EKFFusionNode>());
     rclcpp::shutdown();

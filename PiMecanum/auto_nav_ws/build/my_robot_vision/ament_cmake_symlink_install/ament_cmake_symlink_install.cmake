@@ -315,7 +315,7 @@ message(STATUS "Execute custom install script")
 
 # begin of custom install code
 
-# install("TARGETS" "phone_camera_control_node" "person_orbit_360_node" "udp_webcam_sender_node" "person_follow_p_node" "DESTINATION" "lib/my_robot_vision")
+# install("TARGETS" "target_perception_node" "person_orbit_360_node" "udp_webcam_sender_node" "person_follow_p_node" "DESTINATION" "lib/my_robot_vision")
 include("/home/hodanbao/auto_nav_ws/build/my_robot_vision/ament_cmake_symlink_install_targets_0_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
 
 # install(DIRECTORY "launch" "config" "DESTINATION" "share/my_robot_vision")

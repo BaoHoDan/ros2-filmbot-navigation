@@ -198,19 +198,6 @@ my_robot_communication_uninstall/fast:
 .PHONY : my_robot_communication_uninstall/fast
 
 #=============================================================================
-# Target rules for targets named tcp_node
-
-# Build rule for target.
-tcp_node: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 tcp_node
-.PHONY : tcp_node
-
-# fast build rule for target.
-tcp_node/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tcp_node.dir/build.make CMakeFiles/tcp_node.dir/build
-.PHONY : tcp_node/fast
-
-#=============================================================================
 # Target rules for targets named udp_node
 
 # Build rule for target.
@@ -224,89 +211,161 @@ udp_node/fast:
 .PHONY : udp_node/fast
 
 #=============================================================================
-# Target rules for targets named controller_node
+# Target rules for targets named ble_hub_node
 
 # Build rule for target.
-controller_node: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 controller_node
-.PHONY : controller_node
+ble_hub_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ble_hub_node
+.PHONY : ble_hub_node
 
 # fast build rule for target.
-controller_node/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/controller_node.dir/build.make CMakeFiles/controller_node.dir/build
-.PHONY : controller_node/fast
+ble_hub_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/build
+.PHONY : ble_hub_node/fast
 
-src/controller.o: src/controller.cpp.o
-.PHONY : src/controller.o
-
-# target to build an object file
-src/controller.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/controller_node.dir/build.make CMakeFiles/controller_node.dir/src/controller.cpp.o
-.PHONY : src/controller.cpp.o
-
-src/controller.i: src/controller.cpp.i
-.PHONY : src/controller.i
-
-# target to preprocess a source file
-src/controller.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/controller_node.dir/build.make CMakeFiles/controller_node.dir/src/controller.cpp.i
-.PHONY : src/controller.cpp.i
-
-src/controller.s: src/controller.cpp.s
-.PHONY : src/controller.s
-
-# target to generate assembly for a file
-src/controller.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/controller_node.dir/build.make CMakeFiles/controller_node.dir/src/controller.cpp.s
-.PHONY : src/controller.cpp.s
-
-src/tcp_node.o: src/tcp_node.cpp.o
-.PHONY : src/tcp_node.o
+src/ble/ble_core.o: src/ble/ble_core.cpp.o
+.PHONY : src/ble/ble_core.o
 
 # target to build an object file
-src/tcp_node.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tcp_node.dir/build.make CMakeFiles/tcp_node.dir/src/tcp_node.cpp.o
-.PHONY : src/tcp_node.cpp.o
+src/ble/ble_core.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/src/ble/ble_core.cpp.o
+.PHONY : src/ble/ble_core.cpp.o
 
-src/tcp_node.i: src/tcp_node.cpp.i
-.PHONY : src/tcp_node.i
+src/ble/ble_core.i: src/ble/ble_core.cpp.i
+.PHONY : src/ble/ble_core.i
 
 # target to preprocess a source file
-src/tcp_node.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tcp_node.dir/build.make CMakeFiles/tcp_node.dir/src/tcp_node.cpp.i
-.PHONY : src/tcp_node.cpp.i
+src/ble/ble_core.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/src/ble/ble_core.cpp.i
+.PHONY : src/ble/ble_core.cpp.i
 
-src/tcp_node.s: src/tcp_node.cpp.s
-.PHONY : src/tcp_node.s
+src/ble/ble_core.s: src/ble/ble_core.cpp.s
+.PHONY : src/ble/ble_core.s
 
 # target to generate assembly for a file
-src/tcp_node.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/tcp_node.dir/build.make CMakeFiles/tcp_node.dir/src/tcp_node.cpp.s
-.PHONY : src/tcp_node.cpp.s
+src/ble/ble_core.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/src/ble/ble_core.cpp.s
+.PHONY : src/ble/ble_core.cpp.s
 
-src/udp_node.o: src/udp_node.cpp.o
-.PHONY : src/udp_node.o
+src/ble/devices/dji_rs3_mini/duml_codec.o: src/ble/devices/dji_rs3_mini/duml_codec.cpp.o
+.PHONY : src/ble/devices/dji_rs3_mini/duml_codec.o
 
 # target to build an object file
-src/udp_node.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/udp_node.dir/build.make CMakeFiles/udp_node.dir/src/udp_node.cpp.o
-.PHONY : src/udp_node.cpp.o
+src/ble/devices/dji_rs3_mini/duml_codec.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/src/ble/devices/dji_rs3_mini/duml_codec.cpp.o
+.PHONY : src/ble/devices/dji_rs3_mini/duml_codec.cpp.o
 
-src/udp_node.i: src/udp_node.cpp.i
-.PHONY : src/udp_node.i
+src/ble/devices/dji_rs3_mini/duml_codec.i: src/ble/devices/dji_rs3_mini/duml_codec.cpp.i
+.PHONY : src/ble/devices/dji_rs3_mini/duml_codec.i
 
 # target to preprocess a source file
-src/udp_node.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/udp_node.dir/build.make CMakeFiles/udp_node.dir/src/udp_node.cpp.i
-.PHONY : src/udp_node.cpp.i
+src/ble/devices/dji_rs3_mini/duml_codec.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/src/ble/devices/dji_rs3_mini/duml_codec.cpp.i
+.PHONY : src/ble/devices/dji_rs3_mini/duml_codec.cpp.i
 
-src/udp_node.s: src/udp_node.cpp.s
-.PHONY : src/udp_node.s
+src/ble/devices/dji_rs3_mini/duml_codec.s: src/ble/devices/dji_rs3_mini/duml_codec.cpp.s
+.PHONY : src/ble/devices/dji_rs3_mini/duml_codec.s
 
 # target to generate assembly for a file
-src/udp_node.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/udp_node.dir/build.make CMakeFiles/udp_node.dir/src/udp_node.cpp.s
-.PHONY : src/udp_node.cpp.s
+src/ble/devices/dji_rs3_mini/duml_codec.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/src/ble/devices/dji_rs3_mini/duml_codec.cpp.s
+.PHONY : src/ble/devices/dji_rs3_mini/duml_codec.cpp.s
+
+src/ble/devices/dji_rs3_mini/gimbal_driver.o: src/ble/devices/dji_rs3_mini/gimbal_driver.cpp.o
+.PHONY : src/ble/devices/dji_rs3_mini/gimbal_driver.o
+
+# target to build an object file
+src/ble/devices/dji_rs3_mini/gimbal_driver.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/src/ble/devices/dji_rs3_mini/gimbal_driver.cpp.o
+.PHONY : src/ble/devices/dji_rs3_mini/gimbal_driver.cpp.o
+
+src/ble/devices/dji_rs3_mini/gimbal_driver.i: src/ble/devices/dji_rs3_mini/gimbal_driver.cpp.i
+.PHONY : src/ble/devices/dji_rs3_mini/gimbal_driver.i
+
+# target to preprocess a source file
+src/ble/devices/dji_rs3_mini/gimbal_driver.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/src/ble/devices/dji_rs3_mini/gimbal_driver.cpp.i
+.PHONY : src/ble/devices/dji_rs3_mini/gimbal_driver.cpp.i
+
+src/ble/devices/dji_rs3_mini/gimbal_driver.s: src/ble/devices/dji_rs3_mini/gimbal_driver.cpp.s
+.PHONY : src/ble/devices/dji_rs3_mini/gimbal_driver.s
+
+# target to generate assembly for a file
+src/ble/devices/dji_rs3_mini/gimbal_driver.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/src/ble/devices/dji_rs3_mini/gimbal_driver.cpp.s
+.PHONY : src/ble/devices/dji_rs3_mini/gimbal_driver.cpp.s
+
+src/ble/devices/gamesir_t1d/gamesir_driver.o: src/ble/devices/gamesir_t1d/gamesir_driver.cpp.o
+.PHONY : src/ble/devices/gamesir_t1d/gamesir_driver.o
+
+# target to build an object file
+src/ble/devices/gamesir_t1d/gamesir_driver.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/src/ble/devices/gamesir_t1d/gamesir_driver.cpp.o
+.PHONY : src/ble/devices/gamesir_t1d/gamesir_driver.cpp.o
+
+src/ble/devices/gamesir_t1d/gamesir_driver.i: src/ble/devices/gamesir_t1d/gamesir_driver.cpp.i
+.PHONY : src/ble/devices/gamesir_t1d/gamesir_driver.i
+
+# target to preprocess a source file
+src/ble/devices/gamesir_t1d/gamesir_driver.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/src/ble/devices/gamesir_t1d/gamesir_driver.cpp.i
+.PHONY : src/ble/devices/gamesir_t1d/gamesir_driver.cpp.i
+
+src/ble/devices/gamesir_t1d/gamesir_driver.s: src/ble/devices/gamesir_t1d/gamesir_driver.cpp.s
+.PHONY : src/ble/devices/gamesir_t1d/gamesir_driver.s
+
+# target to generate assembly for a file
+src/ble/devices/gamesir_t1d/gamesir_driver.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/src/ble/devices/gamesir_t1d/gamesir_driver.cpp.s
+.PHONY : src/ble/devices/gamesir_t1d/gamesir_driver.cpp.s
+
+src/nodes/ble_hub_node.o: src/nodes/ble_hub_node.cpp.o
+.PHONY : src/nodes/ble_hub_node.o
+
+# target to build an object file
+src/nodes/ble_hub_node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/src/nodes/ble_hub_node.cpp.o
+.PHONY : src/nodes/ble_hub_node.cpp.o
+
+src/nodes/ble_hub_node.i: src/nodes/ble_hub_node.cpp.i
+.PHONY : src/nodes/ble_hub_node.i
+
+# target to preprocess a source file
+src/nodes/ble_hub_node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/src/nodes/ble_hub_node.cpp.i
+.PHONY : src/nodes/ble_hub_node.cpp.i
+
+src/nodes/ble_hub_node.s: src/nodes/ble_hub_node.cpp.s
+.PHONY : src/nodes/ble_hub_node.s
+
+# target to generate assembly for a file
+src/nodes/ble_hub_node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ble_hub_node.dir/build.make CMakeFiles/ble_hub_node.dir/src/nodes/ble_hub_node.cpp.s
+.PHONY : src/nodes/ble_hub_node.cpp.s
+
+src/nodes/udp_node.o: src/nodes/udp_node.cpp.o
+.PHONY : src/nodes/udp_node.o
+
+# target to build an object file
+src/nodes/udp_node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/udp_node.dir/build.make CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.o
+.PHONY : src/nodes/udp_node.cpp.o
+
+src/nodes/udp_node.i: src/nodes/udp_node.cpp.i
+.PHONY : src/nodes/udp_node.i
+
+# target to preprocess a source file
+src/nodes/udp_node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/udp_node.dir/build.make CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.i
+.PHONY : src/nodes/udp_node.cpp.i
+
+src/nodes/udp_node.s: src/nodes/udp_node.cpp.s
+.PHONY : src/nodes/udp_node.s
+
+# target to generate assembly for a file
+src/nodes/udp_node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/udp_node.dir/build.make CMakeFiles/udp_node.dir/src/nodes/udp_node.cpp.s
+.PHONY : src/nodes/udp_node.cpp.s
 
 # Help Target
 help:
@@ -323,18 +382,26 @@ help:
 	@echo "... test"
 	@echo "... my_robot_communication_uninstall"
 	@echo "... uninstall"
-	@echo "... controller_node"
-	@echo "... tcp_node"
+	@echo "... ble_hub_node"
 	@echo "... udp_node"
-	@echo "... src/controller.o"
-	@echo "... src/controller.i"
-	@echo "... src/controller.s"
-	@echo "... src/tcp_node.o"
-	@echo "... src/tcp_node.i"
-	@echo "... src/tcp_node.s"
-	@echo "... src/udp_node.o"
-	@echo "... src/udp_node.i"
-	@echo "... src/udp_node.s"
+	@echo "... src/ble/ble_core.o"
+	@echo "... src/ble/ble_core.i"
+	@echo "... src/ble/ble_core.s"
+	@echo "... src/ble/devices/dji_rs3_mini/duml_codec.o"
+	@echo "... src/ble/devices/dji_rs3_mini/duml_codec.i"
+	@echo "... src/ble/devices/dji_rs3_mini/duml_codec.s"
+	@echo "... src/ble/devices/dji_rs3_mini/gimbal_driver.o"
+	@echo "... src/ble/devices/dji_rs3_mini/gimbal_driver.i"
+	@echo "... src/ble/devices/dji_rs3_mini/gimbal_driver.s"
+	@echo "... src/ble/devices/gamesir_t1d/gamesir_driver.o"
+	@echo "... src/ble/devices/gamesir_t1d/gamesir_driver.i"
+	@echo "... src/ble/devices/gamesir_t1d/gamesir_driver.s"
+	@echo "... src/nodes/ble_hub_node.o"
+	@echo "... src/nodes/ble_hub_node.i"
+	@echo "... src/nodes/ble_hub_node.s"
+	@echo "... src/nodes/udp_node.o"
+	@echo "... src/nodes/udp_node.i"
+	@echo "... src/nodes/udp_node.s"
 .PHONY : help
 
 

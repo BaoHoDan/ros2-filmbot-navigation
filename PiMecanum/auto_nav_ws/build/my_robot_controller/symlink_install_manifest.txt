@@ -1,5 +1,8 @@
 /home/hodanbao/auto_nav_ws/install/my_robot_controller/lib/my_robot_controller/ekf_fusion_node
 /home/hodanbao/auto_nav_ws/install/my_robot_controller/lib/my_robot_controller/robot_main_controller
+/home/hodanbao/auto_nav_ws/install/my_robot_controller/lib/my_robot_controller/cinematic_controller_node
+/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/config/cinematic_params.yaml
+/home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/config/robot_controller_params.yaml
 /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/ament_index/resource_index/package_run_dependencies/my_robot_controller
 /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/ament_index/resource_index/parent_prefix_path/my_robot_controller
 /home/hodanbao/auto_nav_ws/install/my_robot_controller/share/my_robot_controller/environment/ament_prefix_path.sh

@@ -1,6 +1,5 @@
-/home/hodanbao/auto_nav_ws/install/my_robot_communication/lib/my_robot_communication/tcp_node
 /home/hodanbao/auto_nav_ws/install/my_robot_communication/lib/my_robot_communication/udp_node
-/home/hodanbao/auto_nav_ws/install/my_robot_communication/lib/my_robot_communication/controller_node
+/home/hodanbao/auto_nav_ws/install/my_robot_communication/lib/my_robot_communication/ble_hub_node
 /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/ament_index/resource_index/package_run_dependencies/my_robot_communication
 /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/ament_index/resource_index/parent_prefix_path/my_robot_communication
 /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/environment/ament_prefix_path.sh

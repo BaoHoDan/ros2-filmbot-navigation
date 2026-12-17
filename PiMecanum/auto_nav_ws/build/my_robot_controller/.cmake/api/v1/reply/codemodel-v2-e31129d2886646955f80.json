@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-5b63d426e6cf7f185f42.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "my_robot_controller",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "cinematic_controller_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-cinematic_controller_node-945f066c1a50aa54f6ed.json",
+					"name" : "cinematic_controller_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ekf_fusion_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ekf_fusion_node-75f009111be37a1177f3.json",
+					"name" : "ekf_fusion_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "my_robot_controller_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-my_robot_controller_uninstall-763c8c1db0cd0e4037bf.json",
+					"name" : "my_robot_controller_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_main_controller::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_main_controller-ec19bea22c205160b418.json",
+					"name" : "robot_main_controller",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-8df2b95f4882d36bc991.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/hodanbao/auto_nav_ws/build/my_robot_controller",
+		"source" : "/home/hodanbao/auto_nav_ws/src/my_robot_controller"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

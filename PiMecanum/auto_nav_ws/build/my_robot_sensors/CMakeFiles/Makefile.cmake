@@ -598,10 +598,6 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/usr/lib/aarch64-linux-gnu/cmake/fmt/fmt-config.cmake"
   "/usr/lib/aarch64-linux-gnu/cmake/fmt/fmt-targets-none.cmake"
   "/usr/lib/aarch64-linux-gnu/cmake/fmt/fmt-targets.cmake"
-  "/usr/lib/aarch64-linux-gnu/cmake/opencv4/OpenCVConfig-version.cmake"
-  "/usr/lib/aarch64-linux-gnu/cmake/opencv4/OpenCVConfig.cmake"
-  "/usr/lib/aarch64-linux-gnu/cmake/opencv4/OpenCVModules-release.cmake"
-  "/usr/lib/aarch64-linux-gnu/cmake/opencv4/OpenCVModules.cmake"
   "/usr/lib/aarch64-linux-gnu/cmake/spdlog/spdlogConfig.cmake"
   "/usr/lib/aarch64-linux-gnu/cmake/spdlog/spdlogConfigTargets-none.cmake"
   "/usr/lib/aarch64-linux-gnu/cmake/spdlog/spdlogConfigTargets.cmake"
@@ -675,5 +671,4 @@ set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/my_robot_sensors_uninstall.dir/DependInfo.cmake"
   "CMakeFiles/imu_node.dir/DependInfo.cmake"
   "CMakeFiles/uart_node.dir/DependInfo.cmake"
-  "CMakeFiles/camera_udp_node.dir/DependInfo.cmake"
   )

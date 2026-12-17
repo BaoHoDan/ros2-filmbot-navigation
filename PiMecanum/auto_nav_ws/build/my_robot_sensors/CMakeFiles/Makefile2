@@ -65,7 +65,6 @@ CMAKE_BINARY_DIR = /home/hodanbao/auto_nav_ws/build/my_robot_sensors
 # The main recursive "all" target.
 all: CMakeFiles/imu_node.dir/all
 all: CMakeFiles/uart_node.dir/all
-all: CMakeFiles/camera_udp_node.dir/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
@@ -77,7 +76,6 @@ clean: CMakeFiles/uninstall.dir/clean
 clean: CMakeFiles/my_robot_sensors_uninstall.dir/clean
 clean: CMakeFiles/imu_node.dir/clean
 clean: CMakeFiles/uart_node.dir/clean
-clean: CMakeFiles/camera_udp_node.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -139,7 +137,7 @@ CMakeFiles/my_robot_sensors_uninstall.dir/clean:
 CMakeFiles/imu_node.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/imu_node.dir/build.make CMakeFiles/imu_node.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/imu_node.dir/build.make CMakeFiles/imu_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hodanbao/auto_nav_ws/build/my_robot_sensors/CMakeFiles --progress-num=3,4 "Built target imu_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hodanbao/auto_nav_ws/build/my_robot_sensors/CMakeFiles --progress-num=1,2 "Built target imu_node"
 .PHONY : CMakeFiles/imu_node.dir/all
 
 # Build rule for subdir invocation for target.
@@ -165,7 +163,7 @@ CMakeFiles/imu_node.dir/clean:
 CMakeFiles/uart_node.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/uart_node.dir/build.make CMakeFiles/uart_node.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/uart_node.dir/build.make CMakeFiles/uart_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hodanbao/auto_nav_ws/build/my_robot_sensors/CMakeFiles --progress-num=5,6 "Built target uart_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hodanbao/auto_nav_ws/build/my_robot_sensors/CMakeFiles --progress-num=3,4 "Built target uart_node"
 .PHONY : CMakeFiles/uart_node.dir/all
 
 # Build rule for subdir invocation for target.
@@ -183,32 +181,6 @@ uart_node: CMakeFiles/uart_node.dir/rule
 CMakeFiles/uart_node.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/uart_node.dir/build.make CMakeFiles/uart_node.dir/clean
 .PHONY : CMakeFiles/uart_node.dir/clean
-
-#=============================================================================
-# Target rules for target CMakeFiles/camera_udp_node.dir
-
-# All Build rule for target.
-CMakeFiles/camera_udp_node.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/camera_udp_node.dir/build.make CMakeFiles/camera_udp_node.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/camera_udp_node.dir/build.make CMakeFiles/camera_udp_node.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/hodanbao/auto_nav_ws/build/my_robot_sensors/CMakeFiles --progress-num=1,2 "Built target camera_udp_node"
-.PHONY : CMakeFiles/camera_udp_node.dir/all
-
-# Build rule for subdir invocation for target.
-CMakeFiles/camera_udp_node.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hodanbao/auto_nav_ws/build/my_robot_sensors/CMakeFiles 2
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/camera_udp_node.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/hodanbao/auto_nav_ws/build/my_robot_sensors/CMakeFiles 0
-.PHONY : CMakeFiles/camera_udp_node.dir/rule
-
-# Convenience name for target.
-camera_udp_node: CMakeFiles/camera_udp_node.dir/rule
-.PHONY : camera_udp_node
-
-# clean rule for target.
-CMakeFiles/camera_udp_node.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/camera_udp_node.dir/build.make CMakeFiles/camera_udp_node.dir/clean
-.PHONY : CMakeFiles/camera_udp_node.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

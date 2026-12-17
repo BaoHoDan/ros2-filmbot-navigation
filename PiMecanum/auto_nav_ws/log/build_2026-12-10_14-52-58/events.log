@@ -1,0 +1,134 @@
+[0.000000] (-) TimerEvent: {}
+[0.002226] (-) JobUnselected: {'identifier': 'my_robot_controller'}
+[0.002446] (-) JobUnselected: {'identifier': 'my_robot_sensors'}
+[0.002551] (-) JobUnselected: {'identifier': 'my_robot_vision'}
+[0.002642] (my_robot_communication) JobQueued: {'identifier': 'my_robot_communication', 'dependencies': OrderedDict()}
+[0.002755] (robot_bringup) JobQueued: {'identifier': 'robot_bringup', 'dependencies': OrderedDict()}
+[0.002835] (my_robot_communication) JobStarted: {'identifier': 'my_robot_communication'}
+[0.048742] (robot_bringup) JobStarted: {'identifier': 'robot_bringup'}
+[0.084251] (my_robot_communication) JobProgress: {'identifier': 'my_robot_communication', 'progress': 'cmake'}
+[0.090719] (my_robot_communication) JobProgress: {'identifier': 'my_robot_communication', 'progress': 'build'}
+[0.095068] (my_robot_communication) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hodanbao/auto_nav_ws/build/my_robot_communication', '--', '-j4', '-l4'], 'cwd': '/home/hodanbao/auto_nav_ws/build/my_robot_communication', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/hodanbao'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('NODE_EXTRA_CA_CERTS', '/etc/ssl/certs/ca-certificates.crt'), ('USER', 'hodanbao'), ('ANTIGRAVITY_SOURCE_METADATA', '{"tool":{"conversationId":"02cb4b4e-9e0a-4b02-a166-95794ac56548", "stepIndex":354, "toolCall":{"id":"call_775290673795430476", "name":"run_command", "argumentsJson":"{\\"CommandLine\\":\\"bash -c \\\\\\"source /opt/ros/humble/setup.bash \\\\u0026\\\\u0026 colcon build --packages-select my_robot_communication robot_bringup\\\\\\"\\",\\"WaitMsBeforeAsync\\":10000,\\"toolSummary\\":\\"Build my_robot_communication and robot_bringup after removing tcp_node\\"}"}}, "conversationId":"02cb4b4e-9e0a-4b02-a166-95794ac56548", "stepIndex":354, "rootConversationId":"02cb4b4e-9e0a-4b02-a166-95794ac56548", "contentKind":"CONTENT_KIND_CONVERSATION"}'), ('SSH_CLIENT', '100.88.199.68 51784 22'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en","osLocale":"en","resolvedLanguage":"en","defaultMessagesFile":"/home/hodanbao/.antigravity-ide-server/bin/2.10.0-e712547946e22d9e25f4b8d2c262da5f6862ac8b/out/nls.messages.json","locale":"en","availableLanguages":{}}'), ('GIT_EDITOR', 'false'), ('ANTIGRAVITY_VSCODE_HOST', '1'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'tty'), ('ANTIGRAVITY_AGENTAPI_EXE', '/home/hodanbao/.gemini/bin/agy'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/hodanbao/.antigravity-ide-server/bin/2.10.0-e712547946e22d9e25f4b8d2c262da5f6862ac8b/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hodanbao'), ('ANTIGRAVITY_AUTH_SUCCESS_APP', 'antigravity-ide'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-73498a7c-d5d7-4c29-8220-3be7dd27a3ab.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ANTIGRAVITY_AGENT', '1'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hodanbao'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'dumb'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('ANTIGRAVITY_APP_DATA_DIR', '/home/hodanbao/.gemini/antigravity'), ('ANTIGRAVITY_LS_VERSION', 'cli-2.39.0'), ('PATH', '/home/hodanbao/.gemini/antigravity/bin:/home/hodanbao/.antigravity-ide-server/bin/2.10.0-e712547946e22d9e25f4b8d2c262da5f6862ac8b/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('USERPROFILE', '/home/hodanbao'), ('LANG', 'en_US.UTF-8'), ('ANTIGRAVITY_CONVERSATION_ID', '02cb4b4e-9e0a-4b02-a166-95794ac56548'), ('LS_COLORS', ''), ('SSH_AUTH_SOCK', '/tmp/.antigravity-ide-server/.e712547946e22d9e25f4b8d2c262da5f6862ac8b-ssh-auth.sock'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ANTIGRAVITY_PROJECT_ID', '51832c80-59dd-4dcf-9b55-6f6dacbcf7c1'), ('SHELL', '/bin/bash'), ('ANTIGRAVITY_LS_ADDRESS', 'localhost:45529'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP', '1'), ('GIT_PAGER', 'cat'), ('ANTIGRAVITY_TRAJECTORY_ID', 'b00042b9-b149-4398-8f07-649151b691fd'), ('PWD', '/home/hodanbao/auto_nav_ws/build/my_robot_communication'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '100.88.199.68 51784 100.101.147.62 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('AGY_ENABLE_HUB', '1'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('ANTIGRAVITY_CSRF_TOKEN', '62d86a1c-3ec7-4b04-8733-2373ac3e4344'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.110813] (-) TimerEvent: {}
+[0.213921] (-) TimerEvent: {}
+[0.317118] (-) TimerEvent: {}
+[0.363552] (my_robot_communication) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.417394] (-) TimerEvent: {}
+[0.519051] (-) TimerEvent: {}
+[0.620523] (-) TimerEvent: {}
+[0.721484] (-) TimerEvent: {}
+[0.823855] (-) TimerEvent: {}
+[0.924612] (-) TimerEvent: {}
+[1.025787] (-) TimerEvent: {}
+[1.126895] (-) TimerEvent: {}
+[1.220925] (my_robot_communication) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.227085] (-) TimerEvent: {}
+[1.316016] (my_robot_communication) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.327313] (-) TimerEvent: {}
+[1.429724] (-) TimerEvent: {}
+[1.533591] (-) TimerEvent: {}
+[1.626673] (my_robot_communication) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.633827] (-) TimerEvent: {}
+[1.653991] (my_robot_communication) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.706967] (my_robot_communication) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.733992] (-) TimerEvent: {}
+[1.778061] (my_robot_communication) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.835320] (-) TimerEvent: {}
+[1.864763] (my_robot_communication) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.935515] (-) TimerEvent: {}
+[2.036444] (-) TimerEvent: {}
+[2.120600] (my_robot_communication) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[2.135582] (my_robot_communication) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.138556] (-) TimerEvent: {}
+[2.239184] (-) TimerEvent: {}
+[2.340047] (-) TimerEvent: {}
+[2.440905] (-) TimerEvent: {}
+[2.541852] (-) TimerEvent: {}
+[2.642651] (-) TimerEvent: {}
+[2.743546] (-) TimerEvent: {}
+[2.844997] (-) TimerEvent: {}
+[2.927034] (my_robot_communication) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.945195] (-) TimerEvent: {}
+[3.046691] (-) TimerEvent: {}
+[3.147579] (-) TimerEvent: {}
+[3.250369] (-) TimerEvent: {}
+[3.312932] (my_robot_communication) StdoutLine: {'line': b'-- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[3.350566] (-) TimerEvent: {}
+[3.452173] (-) TimerEvent: {}
+[3.552919] (-) TimerEvent: {}
+[3.653651] (-) TimerEvent: {}
+[3.756360] (-) TimerEvent: {}
+[3.793712] (my_robot_communication) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.856546] (-) TimerEvent: {}
+[3.928450] (my_robot_communication) StdoutLine: {'line': b'-- Generating done\n'}
+[3.956771] (-) TimerEvent: {}
+[3.964353] (my_robot_communication) StdoutLine: {'line': b'-- Build files have been written to: /home/hodanbao/auto_nav_ws/build/my_robot_communication\n'}
+[4.058617] (-) TimerEvent: {}
+[4.112643] (my_robot_communication) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target udp_node\x1b[0m\n'}
+[4.119926] (my_robot_communication) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target ble_hub_node\x1b[0m\n'}
+[4.158895] (-) TimerEvent: {}
+[4.260326] (-) TimerEvent: {}
+[4.302764] (robot_bringup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/robot_bringup', 'build', '--build-base', '/home/hodanbao/auto_nav_ws/build/robot_bringup/build', 'install', '--record', '/home/hodanbao/auto_nav_ws/build/robot_bringup/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/hodanbao/auto_nav_ws/src/robot_bringup', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/hodanbao', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'NODE_EXTRA_CA_CERTS': '/etc/ssl/certs/ca-certificates.crt', 'USER': 'hodanbao', 'ANTIGRAVITY_SOURCE_METADATA': '{"tool":{"conversationId":"02cb4b4e-9e0a-4b02-a166-95794ac56548", "stepIndex":354, "toolCall":{"id":"call_775290673795430476", "name":"run_command", "argumentsJson":"{\\"CommandLine\\":\\"bash -c \\\\\\"source /opt/ros/humble/setup.bash \\\\u0026\\\\u0026 colcon build --packages-select my_robot_communication robot_bringup\\\\\\"\\",\\"WaitMsBeforeAsync\\":10000,\\"toolSummary\\":\\"Build my_robot_communication and robot_bringup after removing tcp_node\\"}"}}, "conversationId":"02cb4b4e-9e0a-4b02-a166-95794ac56548", "stepIndex":354, "rootConversationId":"02cb4b4e-9e0a-4b02-a166-95794ac56548", "contentKind":"CONTENT_KIND_CONVERSATION"}', 'SSH_CLIENT': '100.88.199.68 51784 22', 'VSCODE_NLS_CONFIG': '{"userLocale":"en","osLocale":"en","resolvedLanguage":"en","defaultMessagesFile":"/home/hodanbao/.antigravity-ide-server/bin/2.10.0-e712547946e22d9e25f4b8d2c262da5f6862ac8b/out/nls.messages.json","locale":"en","availableLanguages":{}}', 'GIT_EDITOR': 'false', 'ANTIGRAVITY_VSCODE_HOST': '1', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'tty', 'ANTIGRAVITY_AGENTAPI_EXE': '/home/hodanbao/.gemini/bin/agy', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'BROWSER': '/home/hodanbao/.antigravity-ide-server/bin/2.10.0-e712547946e22d9e25f4b8d2c262da5f6862ac8b/bin/helpers/browser.sh', 'MOTD_SHOWN': 'pam', 'HOME': '/home/hodanbao', 'ANTIGRAVITY_AUTH_SUCCESS_APP': 'antigravity-ide', 'VSCODE_RECONNECTION_GRACE_TIME': '10800000', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-73498a7c-d5d7-4c29-8220-3be7dd27a3ab.sock', 'ROS_PYTHON_VERSION': '3', 'PAGER': 'cat', 'SSL_CERT_FILE': '/etc/ssl/certs/ca-certificates.crt', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ANTIGRAVITY_AGENT': '1', 'ROS_DISTRO': 'humble', 'LOGNAME': 'hodanbao', 'VSCODE_HANDLES_SIGPIPE': 'true', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'dumb', 'XDG_SESSION_ID': '1', 'ROS_LOCALHOST_ONLY': '0', 'ANTIGRAVITY_APP_DATA_DIR': '/home/hodanbao/.gemini/antigravity', 'ANTIGRAVITY_LS_VERSION': 'cli-2.39.0', 'PATH': '/home/hodanbao/.gemini/antigravity/bin:/home/hodanbao/.antigravity-ide-server/bin/2.10.0-e712547946e22d9e25f4b8d2c262da5f6862ac8b/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'USERPROFILE': '/home/hodanbao', 'LANG': 'en_US.UTF-8', 'ANTIGRAVITY_CONVERSATION_ID': '02cb4b4e-9e0a-4b02-a166-95794ac56548', 'LS_COLORS': '', 'SSH_AUTH_SOCK': '/tmp/.antigravity-ide-server/.e712547946e22d9e25f4b8d2c262da5f6862ac8b-ssh-auth.sock', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'ANTIGRAVITY_PROJECT_ID': '51832c80-59dd-4dcf-9b55-6f6dacbcf7c1', 'SHELL': '/bin/bash', 'ANTIGRAVITY_LS_ADDRESS': 'localhost:45529', 'ELECTRON_RUN_AS_NODE': '1', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP': '1', 'GIT_PAGER': 'cat', 'ANTIGRAVITY_TRAJECTORY_ID': 'b00042b9-b149-4398-8f07-649151b691fd', 'PWD': '/home/hodanbao/auto_nav_ws/build/robot_bringup', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '100.88.199.68 51784 100.101.147.62 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'AGY_ENABLE_HUB': '1', 'PYTHONPATH': '/home/hodanbao/auto_nav_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'ANTIGRAVITY_CSRF_TOKEN': '62d86a1c-3ec7-4b04-8733-2373ac3e4344'}, 'shell': False}
+[4.360614] (-) TimerEvent: {}
+[4.379854] (my_robot_communication) StdoutLine: {'line': b'[ 25%] Built target udp_node\n'}
+[4.393583] (my_robot_communication) StdoutLine: {'line': b'[100%] Built target ble_hub_node\n'}
+[4.441702] (my_robot_communication) CommandEnded: {'returncode': 0}
+[4.444966] (my_robot_communication) JobProgress: {'identifier': 'my_robot_communication', 'progress': 'install'}
+[4.460812] (-) TimerEvent: {}
+[4.492702] (my_robot_communication) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/hodanbao/auto_nav_ws/build/my_robot_communication'], 'cwd': '/home/hodanbao/auto_nav_ws/build/my_robot_communication', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/hodanbao'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('NODE_EXTRA_CA_CERTS', '/etc/ssl/certs/ca-certificates.crt'), ('USER', 'hodanbao'), ('ANTIGRAVITY_SOURCE_METADATA', '{"tool":{"conversationId":"02cb4b4e-9e0a-4b02-a166-95794ac56548", "stepIndex":354, "toolCall":{"id":"call_775290673795430476", "name":"run_command", "argumentsJson":"{\\"CommandLine\\":\\"bash -c \\\\\\"source /opt/ros/humble/setup.bash \\\\u0026\\\\u0026 colcon build --packages-select my_robot_communication robot_bringup\\\\\\"\\",\\"WaitMsBeforeAsync\\":10000,\\"toolSummary\\":\\"Build my_robot_communication and robot_bringup after removing tcp_node\\"}"}}, "conversationId":"02cb4b4e-9e0a-4b02-a166-95794ac56548", "stepIndex":354, "rootConversationId":"02cb4b4e-9e0a-4b02-a166-95794ac56548", "contentKind":"CONTENT_KIND_CONVERSATION"}'), ('SSH_CLIENT', '100.88.199.68 51784 22'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en","osLocale":"en","resolvedLanguage":"en","defaultMessagesFile":"/home/hodanbao/.antigravity-ide-server/bin/2.10.0-e712547946e22d9e25f4b8d2c262da5f6862ac8b/out/nls.messages.json","locale":"en","availableLanguages":{}}'), ('GIT_EDITOR', 'false'), ('ANTIGRAVITY_VSCODE_HOST', '1'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'tty'), ('ANTIGRAVITY_AGENTAPI_EXE', '/home/hodanbao/.gemini/bin/agy'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/hodanbao/.antigravity-ide-server/bin/2.10.0-e712547946e22d9e25f4b8d2c262da5f6862ac8b/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/hodanbao'), ('ANTIGRAVITY_AUTH_SUCCESS_APP', 'antigravity-ide'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-73498a7c-d5d7-4c29-8220-3be7dd27a3ab.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('SSL_CERT_FILE', '/etc/ssl/certs/ca-certificates.crt'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ANTIGRAVITY_AGENT', '1'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hodanbao'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'dumb'), ('XDG_SESSION_ID', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('ANTIGRAVITY_APP_DATA_DIR', '/home/hodanbao/.gemini/antigravity'), ('ANTIGRAVITY_LS_VERSION', 'cli-2.39.0'), ('PATH', '/home/hodanbao/.gemini/antigravity/bin:/home/hodanbao/.antigravity-ide-server/bin/2.10.0-e712547946e22d9e25f4b8d2c262da5f6862ac8b/bin/remote-cli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('USERPROFILE', '/home/hodanbao'), ('LANG', 'en_US.UTF-8'), ('ANTIGRAVITY_CONVERSATION_ID', '02cb4b4e-9e0a-4b02-a166-95794ac56548'), ('LS_COLORS', ''), ('SSH_AUTH_SOCK', '/tmp/.antigravity-ide-server/.e712547946e22d9e25f4b8d2c262da5f6862ac8b-ssh-auth.sock'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ANTIGRAVITY_PROJECT_ID', '51832c80-59dd-4dcf-9b55-6f6dacbcf7c1'), ('SHELL', '/bin/bash'), ('ANTIGRAVITY_LS_ADDRESS', 'localhost:45529'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('AGY_REQUIRE_AUTHENTICATED_UI_BOOTSTRAP', '1'), ('GIT_PAGER', 'cat'), ('ANTIGRAVITY_TRAJECTORY_ID', 'b00042b9-b149-4398-8f07-649151b691fd'), ('PWD', '/home/hodanbao/auto_nav_ws/build/my_robot_communication'), ('LC_ALL', 'en_US.UTF-8'), ('SSH_CONNECTION', '100.88.199.68 51784 100.101.147.62 22'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('AGY_ENABLE_HUB', '1'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('ANTIGRAVITY_CSRF_TOKEN', '62d86a1c-3ec7-4b04-8733-2373ac3e4344'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[4.541471] (my_robot_communication) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[4.545886] (my_robot_communication) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[4.552511] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/lib/my_robot_communication/udp_node\n'}
+[4.558632] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/lib/my_robot_communication/ble_hub_node\n'}
+[4.560379] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/ament_index/resource_index/package_run_dependencies/my_robot_communication\n'}
+[4.560924] (-) TimerEvent: {}
+[4.564288] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/ament_index/resource_index/parent_prefix_path/my_robot_communication\n'}
+[4.567915] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/environment/ament_prefix_path.sh\n'}
+[4.569042] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/environment/ament_prefix_path.dsv\n'}
+[4.569926] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/environment/path.sh\n'}
+[4.571945] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/environment/path.dsv\n'}
+[4.573977] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/local_setup.bash\n'}
+[4.575828] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/local_setup.sh\n'}
+[4.579377] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/local_setup.zsh\n'}
+[4.580594] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/local_setup.dsv\n'}
+[4.581435] (my_robot_communication) StdoutLine: {'line': b'-- Symlinking: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.dsv\n'}
+[4.625133] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/ament_index/resource_index/packages/my_robot_communication\n'}
+[4.627529] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/cmake/my_robot_communicationConfig.cmake\n'}
+[4.630595] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/cmake/my_robot_communicationConfig-version.cmake\n'}
+[4.636223] (my_robot_communication) StdoutLine: {'line': b'-- Up-to-date symlink: /home/hodanbao/auto_nav_ws/install/my_robot_communication/share/my_robot_communication/package.xml\n'}
+[4.640671] (my_robot_communication) CommandEnded: {'returncode': 0}
+[4.661244] (-) TimerEvent: {}
+[4.762167] (-) TimerEvent: {}
+[4.813949] (my_robot_communication) JobEnded: {'identifier': 'my_robot_communication', 'rc': 0}
+[4.862344] (-) TimerEvent: {}
+[4.962976] (-) TimerEvent: {}
+[5.063672] (-) TimerEvent: {}
+[5.164327] (-) TimerEvent: {}
+[5.264994] (-) TimerEvent: {}
+[5.365661] (-) TimerEvent: {}
+[5.466374] (-) TimerEvent: {}
+[5.486156] (robot_bringup) StdoutLine: {'line': b'running egg_info\n'}
+[5.487917] (robot_bringup) StdoutLine: {'line': b'writing ../../build/robot_bringup/robot_bringup.egg-info/PKG-INFO\n'}
+[5.488544] (robot_bringup) StdoutLine: {'line': b'writing dependency_links to ../../build/robot_bringup/robot_bringup.egg-info/dependency_links.txt\n'}
+[5.489215] (robot_bringup) StdoutLine: {'line': b'writing entry points to ../../build/robot_bringup/robot_bringup.egg-info/entry_points.txt\n'}
+[5.490090] (robot_bringup) StdoutLine: {'line': b'writing requirements to ../../build/robot_bringup/robot_bringup.egg-info/requires.txt\n'}
+[5.492074] (robot_bringup) StdoutLine: {'line': b'writing top-level names to ../../build/robot_bringup/robot_bringup.egg-info/top_level.txt\n'}
+[5.501596] (robot_bringup) StdoutLine: {'line': b"reading manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'\n"}
+[5.508109] (robot_bringup) StdoutLine: {'line': b"writing manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'\n"}
+[5.509793] (robot_bringup) StdoutLine: {'line': b'running build\n'}
+[5.510469] (robot_bringup) StdoutLine: {'line': b'running build_py\n'}
+[5.511924] (robot_bringup) StdoutLine: {'line': b'running install\n'}
+[5.513384] (robot_bringup) StdoutLine: {'line': b'running install_lib\n'}
+[5.518555] (robot_bringup) StdoutLine: {'line': b'running install_data\n'}
+[5.519502] (robot_bringup) StdoutLine: {'line': b'copying launch/robot_launch.py -> /home/hodanbao/auto_nav_ws/install/robot_bringup/share/robot_bringup/launch\n'}
+[5.520395] (robot_bringup) StdoutLine: {'line': b'running install_egg_info\n'}
+[5.528904] (robot_bringup) StdoutLine: {'line': b"removing '/home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages/robot_bringup-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[5.530257] (robot_bringup) StdoutLine: {'line': b'Copying ../../build/robot_bringup/robot_bringup.egg-info to /home/hodanbao/auto_nav_ws/install/robot_bringup/lib/python3.10/site-packages/robot_bringup-0.0.0-py3.10.egg-info\n'}
+[5.540038] (robot_bringup) StdoutLine: {'line': b'running install_scripts\n'}
+[5.566551] (-) TimerEvent: {}
+[5.627598] (robot_bringup) StdoutLine: {'line': b"writing list of installed files to '/home/hodanbao/auto_nav_ws/build/robot_bringup/install.log'\n"}
+[5.666912] (-) TimerEvent: {}
+[5.756703] (robot_bringup) CommandEnded: {'returncode': 0}
+[5.767526] (-) TimerEvent: {}
+[5.804413] (robot_bringup) JobEnded: {'identifier': 'robot_bringup', 'rc': 0}
+[5.812036] (-) EventReactorShutdown: {}

@@ -315,7 +315,7 @@ message(STATUS "Execute custom install script")
 
 # begin of custom install code
 
-# install("TARGETS" "imu_node" "uart_node" "camera_udp_node" "DESTINATION" "lib/my_robot_sensors")
+# install("TARGETS" "imu_node" "uart_node" "DESTINATION" "lib/my_robot_sensors")
 include("/home/hodanbao/auto_nav_ws/build/my_robot_sensors/ament_cmake_symlink_install_targets_0_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
 
 # install(FILES "/home/hodanbao/auto_nav_ws/build/my_robot_sensors/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/my_robot_sensors" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")

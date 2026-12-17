@@ -1,0 +1,17 @@
+In file included from /home/hodanbao/auto_nav_ws/src/my_robot_communication/include/my_robot_communication/ble/ble_hub.hpp:3,
+                 from /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/ble_hub_node.cpp:1:
+/home/hodanbao/auto_nav_ws/src/my_robot_communication/include/my_robot_communication/ble/protocol.hpp:18:11: error: ‘size_t’ does not name a type
+   18 | constexpr size_t GIMBAL_CMD_FRAME_LEN  = 21;
+      |           ^~~~~~
+/home/hodanbao/auto_nav_ws/src/my_robot_communication/include/my_robot_communication/ble/protocol.hpp:4:1: note: ‘size_t’ is defined in header ‘<cstddef>’; did you forget to ‘#include <cstddef>’?
+    3 | #include <cstdint>
+  +++ |+#include <cstddef>
+    4 | 
+/home/hodanbao/auto_nav_ws/src/my_robot_communication/include/my_robot_communication/ble/protocol.hpp:19:11: error: ‘size_t’ does not name a type
+   19 | constexpr size_t GIMBAL_TELE_FRAME_LEN = 24;
+      |           ^~~~~~
+/home/hodanbao/auto_nav_ws/src/my_robot_communication/include/my_robot_communication/ble/protocol.hpp:19:11: note: ‘size_t’ is defined in header ‘<cstddef>’; did you forget to ‘#include <cstddef>’?
+gmake[2]: *** [CMakeFiles/ble_hub_node.dir/build.make:76: CMakeFiles/ble_hub_node.dir/src/ble_hub_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:193: CMakeFiles/ble_hub_node.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2

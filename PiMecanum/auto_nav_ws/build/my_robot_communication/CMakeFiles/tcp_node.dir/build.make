@@ -69,28 +69,28 @@ include CMakeFiles/tcp_node.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/tcp_node.dir/flags.make
 
-CMakeFiles/tcp_node.dir/src/tcp_node.cpp.o: CMakeFiles/tcp_node.dir/flags.make
-CMakeFiles/tcp_node.dir/src/tcp_node.cpp.o: /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/tcp_node.cpp
-CMakeFiles/tcp_node.dir/src/tcp_node.cpp.o: CMakeFiles/tcp_node.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hodanbao/auto_nav_ws/build/my_robot_communication/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/tcp_node.dir/src/tcp_node.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tcp_node.dir/src/tcp_node.cpp.o -MF CMakeFiles/tcp_node.dir/src/tcp_node.cpp.o.d -o CMakeFiles/tcp_node.dir/src/tcp_node.cpp.o -c /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/tcp_node.cpp
+CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.o: CMakeFiles/tcp_node.dir/flags.make
+CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.o: /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/nodes/tcp_node.cpp
+CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.o: CMakeFiles/tcp_node.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/hodanbao/auto_nav_ws/build/my_robot_communication/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.o -MF CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.o.d -o CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.o -c /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/nodes/tcp_node.cpp
 
-CMakeFiles/tcp_node.dir/src/tcp_node.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/tcp_node.dir/src/tcp_node.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/tcp_node.cpp > CMakeFiles/tcp_node.dir/src/tcp_node.cpp.i
+CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/nodes/tcp_node.cpp > CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.i
 
-CMakeFiles/tcp_node.dir/src/tcp_node.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/tcp_node.dir/src/tcp_node.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/tcp_node.cpp -o CMakeFiles/tcp_node.dir/src/tcp_node.cpp.s
+CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/hodanbao/auto_nav_ws/src/my_robot_communication/src/nodes/tcp_node.cpp -o CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.s
 
 # Object files for target tcp_node
 tcp_node_OBJECTS = \
-"CMakeFiles/tcp_node.dir/src/tcp_node.cpp.o"
+"CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.o"
 
 # External object files for target tcp_node
 tcp_node_EXTERNAL_OBJECTS =
 
-tcp_node: CMakeFiles/tcp_node.dir/src/tcp_node.cpp.o
+tcp_node: CMakeFiles/tcp_node.dir/src/nodes/tcp_node.cpp.o
 tcp_node: CMakeFiles/tcp_node.dir/build.make
 tcp_node: /opt/ros/humble/lib/librclcpp.so
 tcp_node: /opt/ros/humble/lib/libstd_msgs__rosidl_typesupport_fastrtps_c.so

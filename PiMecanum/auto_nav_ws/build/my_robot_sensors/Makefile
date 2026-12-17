@@ -223,43 +223,6 @@ uart_node/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/uart_node.dir/build.make CMakeFiles/uart_node.dir/build
 .PHONY : uart_node/fast
 
-#=============================================================================
-# Target rules for targets named camera_udp_node
-
-# Build rule for target.
-camera_udp_node: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 camera_udp_node
-.PHONY : camera_udp_node
-
-# fast build rule for target.
-camera_udp_node/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/camera_udp_node.dir/build.make CMakeFiles/camera_udp_node.dir/build
-.PHONY : camera_udp_node/fast
-
-src/camera_udp_node.o: src/camera_udp_node.cpp.o
-.PHONY : src/camera_udp_node.o
-
-# target to build an object file
-src/camera_udp_node.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/camera_udp_node.dir/build.make CMakeFiles/camera_udp_node.dir/src/camera_udp_node.cpp.o
-.PHONY : src/camera_udp_node.cpp.o
-
-src/camera_udp_node.i: src/camera_udp_node.cpp.i
-.PHONY : src/camera_udp_node.i
-
-# target to preprocess a source file
-src/camera_udp_node.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/camera_udp_node.dir/build.make CMakeFiles/camera_udp_node.dir/src/camera_udp_node.cpp.i
-.PHONY : src/camera_udp_node.cpp.i
-
-src/camera_udp_node.s: src/camera_udp_node.cpp.s
-.PHONY : src/camera_udp_node.s
-
-# target to generate assembly for a file
-src/camera_udp_node.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/camera_udp_node.dir/build.make CMakeFiles/camera_udp_node.dir/src/camera_udp_node.cpp.s
-.PHONY : src/camera_udp_node.cpp.s
-
 src/imu_node.o: src/imu_node.cpp.o
 .PHONY : src/imu_node.o
 
@@ -323,12 +286,8 @@ help:
 	@echo "... test"
 	@echo "... my_robot_sensors_uninstall"
 	@echo "... uninstall"
-	@echo "... camera_udp_node"
 	@echo "... imu_node"
 	@echo "... uart_node"
-	@echo "... src/camera_udp_node.o"
-	@echo "... src/camera_udp_node.i"
-	@echo "... src/camera_udp_node.s"
 	@echo "... src/imu_node.o"
 	@echo "... src/imu_node.i"
 	@echo "... src/imu_node.s"
